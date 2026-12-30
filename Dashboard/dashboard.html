@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pro Kabaddi League Dashboard | Nabamit Dutta</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23257de0'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
+<style>
+:root {
+  --blue: #257de0; --blue-dark: #0e3d7e; --blue-light: #c5dcf7; --orange: #f47230; --orange-light: #fbd3bf;
+  --grey: #b8bcc2; --grey-light: #e6e8eb; --ink: #1f2937; --ink-soft: #5b6472; --line: #e3e6ea; --page: #f1f4f8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; color: var(--ink); background: var(--page);
+  display: grid; grid-template-rows: auto 1fr; height: 100vh; }
+button, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 1px; }
+
+/* Top bar */
+header { background: var(--blue-dark); color: white; display: flex; align-items: center; gap: 24px; padding: 0 16px; min-height: 48px; }
+header h1 { font-size: 17px; margin: 0; font-weight: 600; white-space: nowrap; }
+nav { display: flex; gap: 2px; align-self: stretch; }
+nav button { background: none; border: 0; border-bottom: 3px solid transparent; color: #d3e3f8; padding: 0 16px; font-size: 14px; white-space: nowrap; min-height: 44px; }
+nav button:hover { background: rgba(255,255,255,.1); }
+nav button[aria-selected=true] { color: white; border-bottom-color: white; font-weight: 600; background: rgba(255,255,255,.12); }
+header .author { margin-left: auto; color: #d3e3f8; font-size: 12px; white-space: nowrap; }
+
+/* Slicers */
+#layout { display: grid; grid-template-columns: 196px 1fr; min-height: 0; }
+aside { background: white; border-right: 1px solid var(--line); padding: 10px 12px; overflow-y: auto; }
+aside h2 { font-size: 14px; margin: 0 0 6px; }
+.slicer { border: 0; padding: 0; margin: 0 0 10px; min-width: 0; }
+.slicer legend, .slicer label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; padding: 0; }
+.slicer select { width: 100%; height: 30px; border: 1px solid var(--grey); border-radius: 4px; background: white; }
+.slicer.off { opacity: .45; }
+#season-buttons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+#season-buttons button { border: 1px solid var(--grey); background: white; border-radius: 4px; height: 28px; padding: 0; }
+#season-buttons button[aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: white; font-weight: 600; }
+#clear { width: 100%; height: 32px; border: 0; border-radius: 4px; background: var(--blue); color: white; font-weight: 600; }
+#clear:hover { background: var(--blue-dark); }
+#active-filters { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+#active-filters button { border: 0; border-radius: 10px; background: var(--grey-light); font-size: 11px; padding: 3px 8px; text-align: left; }
+.hint { color: var(--ink-soft); font-size: 11.5px; line-height: 1.4; margin: 6px 0; }
+#slicer-toggle { display: none; }
+
+/* Page */
+main { padding: 10px; display: grid; grid-template-rows: auto 1fr; gap: 10px; min-height: 0; min-width: 0; }
+#cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.number { background: white; border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; min-width: 0; }
+.number .name { font-size: 12px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.number .value { font-size: 22px; font-weight: 600; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.number .value.long { font-size: 16px; line-height: 27px; }
+.number .note { font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#charts { display: grid; gap: 10px; min-height: 0; grid-template-rows: 1fr 1fr; }
+#charts.overview { grid-template-columns: 1fr 1fr .95fr; grid-template-areas: "a a c" "b d c"; }
+#charts.teams { grid-template-columns: .95fr 1fr 1fr; grid-template-areas: "a b b" "a c d"; grid-template-rows: 1.35fr 1fr; }
+#charts.players { grid-template-columns: 1.1fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
+#charts.wins { grid-template-columns: 1.05fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
+.chart { background: white; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; display: grid; grid-template-rows: auto auto 1fr; min-height: 0; min-width: 0; }
+.chart .head { display: flex; gap: 8px; align-items: flex-start; }
+.chart h3 { font-size: 13.5px; margin: 0; flex: 1; font-weight: 600; line-height: 1.3; }
+.chart .head button { border: 1px solid var(--line); background: white; border-radius: 4px; font-size: 11px; padding: 1px 7px; color: var(--ink-soft); }
+.chart .sub { font-size: 11.5px; color: var(--ink-soft); min-height: 4px; padding-bottom: 4px; }
+.chart .body { min-height: 0; min-width: 0; overflow: hidden; position: relative; }
+.chart .body.scroll { overflow: auto; }
+svg { display: block; }
+svg text { font-size: 11.5px; fill: var(--ink); font-family: inherit; }
+svg text.soft { fill: var(--ink-soft); }
+.click { cursor: pointer; }
+.click:hover { filter: brightness(.93); }
+table { border-collapse: collapse; width: 100%; font-size: 12px; }
+th { text-align: left; position: sticky; top: 0; background: white; border-bottom: 1px solid var(--grey); padding: 4px 6px; }
+td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td:nth-child(2) { white-space: nowrap; }
+.answer { background: var(--page); border-radius: 4px; padding: 8px 10px; margin-bottom: 8px; font-size: 12px; line-height: 1.45; }
+.answer ul { margin: 4px 0 0; padding-left: 18px; }
+.legend { display: inline-flex; gap: 12px; flex-wrap: wrap; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+.champions { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, 1fr); gap: 3px 8px; height: 100%; }
+.champions button { border: 0; background: var(--page); border-radius: 4px; text-align: left; padding: 0 8px; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 20px; font-size: 12px; }
+.champions button.selected { background: var(--blue-light); }
+.champions button.dim { opacity: .45; }
+.champions b { display: inline-block; width: 26px; color: var(--ink-soft); font-weight: 600; }
+.squares { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; height: 100%; }
+.squares button { border: 0; border-radius: 4px; min-width: 0; padding: 4px; line-height: 1.25; font-size: 11.5px; }
+.squares strong { display: block; font-size: 19px; font-weight: 600; }
+.squares button.dim { opacity: .35; }
+.empty { display: grid; place-items: center; height: 100%; color: var(--ink-soft); }
+#tooltip { position: fixed; pointer-events: none; background: #1f2937; color: white; padding: 6px 10px; border-radius: 4px; font-size: 12px; line-height: 1.45; max-width: 270px; display: none; z-index: 10; white-space: pre-line; }
+
+/* Small screens: the page scrolls and the cards are stacked */
+@media (max-width: 1000px), (max-height: 540px) {
+  body { display: block; height: auto; }
+  main { display: block; }
+  #cards { margin-bottom: 10px; }
+  #charts, #charts.overview, #charts.teams, #charts.players, #charts.wins { display: flex; flex-direction: column; }
+  .chart { height: 330px; }
+  .chart.tall { height: 480px; }
+  .chart:has(.answer) { height: auto; }
+}
+@media (max-width: 1000px) {
+  header { flex-wrap: wrap; padding: 8px 12px 0; gap: 4px 12px; position: sticky; top: 0; z-index: 5; }
+  nav { width: 100%; overflow-x: auto; order: 3; }
+  nav button { flex: 1; padding: 0 10px; font-size: 13px; }
+  #layout { display: block; }
+  aside { border-right: 0; border-bottom: 1px solid var(--line); }
+  #slicer-toggle { display: block; width: 100%; height: 36px; border: 1px solid var(--grey); background: white; border-radius: 4px; font-weight: 600; }
+  aside h2 { display: none; }
+  #slicers { display: none; margin-top: 10px; }
+  aside.open #slicers { display: block; }
+  #season-buttons button, .slicer select { height: 38px; }
+  #cards { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 560px) { #cards { grid-template-columns: 1fr 1fr; gap: 8px; } header .author { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Pro Kabaddi League, Seasons 1 to 10</h1>
+  <nav role="tablist" id="tabs"></nav>
+  <span class="author">By Nabamit Dutta</span>
+</header>
+<div id="layout">
+  <aside id="panel">
+    <button id="slicer-toggle" aria-expanded="false">Show filters</button>
+    <h2>Filters</h2>
+    <div id="active-filters"></div>
+    <div id="slicers">
+      <fieldset class="slicer"><legend>Season</legend><div id="season-buttons"></div></fieldset>
+      <div class="slicer"><label for="team">Team</label><select id="team"></select></div>
+      <div class="slicer" id="box-stage"><label for="stage">Stage</label><select id="stage"></select></div>
+      <div class="slicer" id="box-city"><label for="city">City</label><select id="city"></select></div>
+      <div class="slicer" id="box-role"><label for="role">Player role</label><select id="role"></select></div>
+      <div class="slicer"><label for="measure">Measure</label><select id="measure"></select></div>
+      <button id="clear">Clear all filters</button>
+      <p class="hint" id="page-note"></p>
+      <p class="hint">Click a chart to filter the others. Click again to undo.</p>
+    </div>
+  </aside>
+  <main>
+    <section id="cards" aria-label="Main numbers"></section>
+    <section id="charts" aria-label="Charts"></section>
+  </main>
+</div>
+<div id="tooltip" role="status"></div>
+
+<script src="dashboard_data.js"></script>
+<script>
+"use strict";
+
+/* ---------- 1. Pages, measures and filters ---------- */
+
+const PAGES = [
+  { key: "overview", name: "Overview" },
+  { key: "teams", name: "Teams" },
+  { key: "players", name: "Players" },
+  { key: "wins", name: "What wins" },
+];
+
+const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+const STAGES = ["League", "Playoffs", "Super Playoffs", "Semi Final", "Final"];
+const ROLES = ["Raider", "Defender", "All Rounder", "Unknown"];
+const MARGIN_GROUPS = ["Tie", "1 to 3", "4 to 7", "8 to 14", "15 or more"];
+const GROUP_COLORS = { Defence: "var(--blue)", Attack: "var(--orange)", Result: "var(--grey)" };
+const GROUP_COLORS_LIGHT = { Defence: "var(--blue-light)", Attack: "var(--orange-light)", Result: "var(--grey-light)" };
+
+const MEASURES = {
+  overview: [
+    { key: "points", label: "Average points per match", digits: 1, unit: "" },
+    { key: "margin", label: "Average winning margin", digits: 1, unit: "" },
+    { key: "close", label: "Close games %", digits: 1, unit: "%" },
+    { key: "ties", label: "Ties %", digits: 1, unit: "%" },
+    { key: "matches", label: "Number of matches", digits: 0, unit: "" },
+  ],
+  teams: [
+    { key: "winPct", label: "Win %", digits: 1, unit: "%" },
+    { key: "scored", label: "Points scored per match", digits: 1, unit: "" },
+    { key: "conceded", label: "Points conceded per match", digits: 1, unit: "" },
+    { key: "wins", label: "Number of wins", digits: 0, unit: "" },
+  ],
+  players: [
+    { key: "total_points", label: "Total points", digits: 0, unit: "" },
+    { key: "raid_points", label: "Raid points", digits: 0, unit: "" },
+    { key: "tackle_points", label: "Tackle points", digits: 0, unit: "" },
+    { key: "super_10s", label: "Super 10s", digits: 0, unit: "" },
+    { key: "matches", label: "Matches played", digits: 0, unit: "" },
+  ],
+  wins: PKL_DATA.measures.map(function (measure) {
+    return { key: measure.key, label: measure.label, group: measure.group, digits: 1, unit: measure.label.endsWith("%") ? "%" : "" };
+  }),
+};
+
+function emptyFilters() {
+  return { seasons: [], team: "", stage: "", city: "", marginGroup: "", role: "", player: null, skillGroup: "" };
+}
+function firstMeasures() {
+  return { overview: "points", teams: "winPct", players: "total_points", wins: "tackle_success_pct" };
+}
+
+let page = "overview";
+let filters = emptyFilters();
+let measures = firstMeasures();
+let tableOpen = {};       // which charts show a table
+let clickActions = [];    // one function for every clickable mark
+
+/* ---------- 2. Small helpers ---------- */
+
+function byId(id) { return document.getElementById(id); }
+function safe(text) {
+  return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function sum(numbers) { return numbers.reduce(function (total, number) { return total + number; }, 0); }
+function average(numbers) { return numbers.length ? sum(numbers) / numbers.length : null; }
+function median(numbers) {
+  if (!numbers.length) return null;
+  const sorted = numbers.slice().sort(function (a, b) { return a - b; });
+  const middle = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[middle] : (sorted[middle - 1] + sorted[middle]) / 2;
+}
+/* halfEven is the rounding that Python uses, so the dashboard and the notebooks agree */
+function show(value, digits, unit) {
+  if (value === null || Number.isNaN(value)) return "–";
+  return value.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits, roundingMode: "halfEven" }) + (unit || "");
+}
+function plural(count, word) {
+  const ending = word.endsWith("ch") || word.endsWith("ss") ? "es" : "s";
+  return show(count, 0) + " " + word + (count === 1 ? "" : ending);
+}
+function currentMeasure() {
+  return MEASURES[page].find(function (measure) { return measure.key === measures[page]; });
+}
+function groupBy(rows, getKey) {
+  const groups = new Map();
+  for (const row of rows) {
+    const key = getKey(row);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(row);
+  }
+  return groups;
+}
+/* Pearson correlation, the same method as in the notebook */
+function correlation(x, y) {
+  if (x.length < 3) return null;
+  const meanX = average(x), meanY = average(y);
+  let together = 0, spreadX = 0, spreadY = 0;
+  for (let i = 0; i < x.length; i++) {
+    together += (x[i] - meanX) * (y[i] - meanY);
+    spreadX += (x[i] - meanX) ** 2;
+    spreadY += (y[i] - meanY) ** 2;
+  }
+  return spreadX && spreadY ? together / Math.sqrt(spreadX * spreadY) : null;
+}
+/* Makes a mark clickable and gives it a tooltip */
+function interactive(tip, action) {
+  let text = ' data-tip="' + safe(tip) + '"';
+  if (action) {
+    clickActions.push(action);
+    text += ' class="click" tabindex="0" role="button" aria-label="' + safe(tip.replace(/\n/g, ", ")) + '" data-click="' + (clickActions.length - 1) + '"';
+  }
+  return text;
+}
+
+/* ---------- 3. Filter the data ---------- */
+
+function marginGroup(match) {
+  const margin = Math.abs(match.score1 - match.score2);
+  if (margin === 0) return "Tie";
+  if (margin <= 3) return "1 to 3";
+  if (margin <= 7) return "4 to 7";
+  if (margin <= 14) return "8 to 14";
+  return "15 or more";
+}
+/* "skip" is the filter that a chart does not use on itself.
+   So the chart keeps all its bars and only highlights the selected one. */
+function seasonFits(season, skip) {
+  return skip.includes("seasons") || !filters.seasons.length || filters.seasons.includes(season);
+}
+function getMatches(...skip) {
+  return PKL_DATA.matches.filter(function (match) {
+    return seasonFits(match.season, skip)
+      && (skip.includes("team") || !filters.team || match.team1 === filters.team || match.team2 === filters.team)
+      && (!filters.stage || match.stage === filters.stage)
+      && (skip.includes("city") || !filters.city || match.city === filters.city)
+      && (skip.includes("marginGroup") || !filters.marginGroup || marginGroup(match) === filters.marginGroup);
+  });
+}
+function getPlayers(...skip) {
+  return PKL_DATA.players.filter(function (row) {
+    return seasonFits(row.season, skip)
+      && (skip.includes("team") || !filters.team || row.team === filters.team)
+      && (skip.includes("role") || !filters.role || row.role === filters.role)
+      && (skip.includes("player") || filters.player === null || row.id === filters.player);
+  });
+}
+function skillGroup(row) { return row.tackle_group + " tackling, " + row.raid_group.toLowerCase() + " raiding"; }
+function getTeamSeasons(...skip) {
+  return PKL_DATA.team_seasons.filter(function (row) {
+    return seasonFits(row.season, skip)
+      && (skip.includes("team") || !filters.team || row.team === filters.team)
+      && (skip.includes("skillGroup") || !filters.skillGroup || skillGroup(row) === filters.skillGroup);
+  });
+}
+/* One match becomes two rows: one for each team */
+function toTeamRows(matches) {
+  const rows = [];
+  for (const match of matches) {
+    rows.push({ season: match.season, team: match.team1, scored: match.score1, conceded: match.score2 });
+    rows.push({ season: match.season, team: match.team2, scored: match.score2, conceded: match.score1 });
+  }
+  return rows;
+}
+function matchValue(matches, key) {
+  if (!matches.length) return null;
+  const margins = matches.map(function (m) { return Math.abs(m.score1 - m.score2); });
+  if (key === "points") return average(matches.map(function (m) { return m.score1 + m.score2; }));
+  if (key === "margin") return average(margins);
+  if (key === "close") return margins.filter(function (margin) { return margin <= 3; }).length / matches.length * 100;
+  if (key === "ties") return margins.filter(function (margin) { return margin === 0; }).length / matches.length * 100;
+  return matches.length;
+}
+function teamValue(rows, key) {
+  if (!rows.length) return null;
+  const wins = rows.filter(function (row) { return row.scored > row.conceded; }).length;
+  if (key === "winPct") return wins / rows.length * 100;
+  if (key === "wins") return wins;
+  return average(rows.map(function (row) { return row[key]; }));
+}
+/* Home results: league matches where one team plays in its own city */
+function homeResults(matches) {
+  const result = { won: 0, lost: 0, tied: 0 };
+  for (const match of matches) {
+    if (!match.home || match.stage !== "League") continue;
+    const homeScore = match.home === match.team1 ? match.score1 : match.score2;
+    const otherScore = match.home === match.team1 ? match.score2 : match.score1;
+    if (homeScore > otherScore) result.won++;
+    else if (homeScore < otherScore) result.lost++;
+    else result.tied++;
+  }
+  const decided = result.won + result.lost;
+  result.pct = decided ? result.won / decided * 100 : null;
+  return result;
+}
+/* Star share: points of the two best scorers / all player points of the team in that season */
+function starShares(rows) {
+  const shares = [];
+  for (const group of groupBy(rows, function (row) { return row.season + "|" + row.team; }).values()) {
+    const points = group.map(function (row) { return row.total_points; }).sort(function (a, b) { return b - a; });
+    shares.push({ season: group[0].season, team: group[0].team, share: (points[0] + (points[1] || 0)) / sum(points) * 100 });
+  }
+  return shares;
+}
+function champions() {
+  const finals = PKL_DATA.matches.filter(function (match) { return match.stage === "Final"; });
+  return finals.map(function (match) {
+    return { season: match.season, team: match.score1 > match.score2 ? match.team1 : match.team2 };
+  }).sort(function (a, b) { return a.season - b.season; });
+}
+
+/* ---------- 4. Change a filter ---------- */
+
+function toggleFilter(name, value) {
+  filters[name] = filters[name] === value ? emptyFilters()[name] : value;
+  drawPage();
+}
+function toggleOnlySeason(season) {
+  const alreadyOnly = filters.seasons.length === 1 && filters.seasons[0] === season;
+  filters.seasons = alreadyOnly ? [] : [season];
+  drawPage();
+}
+function toggleTeamAndSeason(team, season) {
+  const alreadySelected = filters.team === team && filters.seasons.length === 1 && filters.seasons[0] === season;
+  filters.team = alreadySelected ? "" : team;
+  filters.seasons = alreadySelected ? [] : [season];
+  drawPage();
+}
+
+/* ---------- 5. Chart drawing ---------- */
+
+function niceTicks(low, high, count) {
+  if (low === high) high = low + 1;
+  const rough = (high - low) / count;
+  const power = 10 ** Math.floor(Math.log10(rough));
+  const step = [1, 2, 5, 10].map(function (n) { return n * power; }).find(function (n) { return n >= rough; });
+  const ticks = [];
+  for (let tick = Math.ceil(low / step - 1e-9) * step; tick <= high + step * 1e-6; tick += step) ticks.push(Math.round(tick * 1e6) / 1e6 + 0);
+  return ticks;
+}
+function openSvg(width, height) {
+  return '<svg width="' + width + '" height="' + height + '" viewBox="0 0 ' + width + " " + height + '" role="group">';
+}
+const NO_DATA = '<div class="empty">No data for these filters</div>';
+
+/* rows: {label, value, text, tip, action, selected, color, lightColor} */
+function horizontalBars(rows, width, height) {
+  if (!rows.length) return NO_DATA;
+  const longest = Math.max(...rows.map(function (row) { return row.label.length; }));
+  const labelWidth = Math.min(longest * 6.3 + 8, width * 0.46);
+  const rowHeight = Math.min(height / rows.length, 60);
+  const barHeight = Math.min(rowHeight * 0.68, 22);
+  const lowest = Math.min(0, ...rows.map(function (row) { return row.value || 0; }));
+  const highest = Math.max(0, ...rows.map(function (row) { return row.value || 0; })) || 1;
+  const textRoom = 46;
+  const left = labelWidth + (lowest < 0 ? textRoom : 0);
+  const scale = (width - left - textRoom) / (highest - lowest);
+  const zero = left - lowest * scale;
+  const someSelected = rows.some(function (row) { return row.selected; });
+
+  let svg = openSvg(width, height);
+  rows.forEach(function (row, index) {
+    const middle = rowHeight * (index + 0.5);
+    const value = row.value || 0;
+    const length = Math.max(Math.abs(value) * scale, 1);
+    const x = value < 0 ? zero - length : zero;
+    const strong = !someSelected || row.selected;
+    const fill = strong ? (row.color || "var(--blue)") : (row.lightColor || "var(--blue-light)");
+    const maxLetters = Math.floor(labelWidth / 6.1);
+    const label = row.label.length > maxLetters ? row.label.slice(0, maxLetters - 1) + "…" : row.label;
+    svg += "<g" + interactive(row.tip, row.action) + ">"
+      + '<rect x="0" y="' + (middle - rowHeight / 2) + '" width="' + width + '" height="' + rowHeight + '" fill="transparent"/>'
+      + '<text x="' + (labelWidth - 6) + '" y="' + (middle + 4) + '" text-anchor="end"' + (row.selected ? ' font-weight="600"' : "") + ">" + safe(label) + "</text>"
+      + '<rect x="' + x + '" y="' + (middle - barHeight / 2) + '" width="' + length + '" height="' + barHeight + '" rx="2" fill="' + fill + '"/>'
+      + '<text x="' + (value < 0 ? x - 5 : x + length + 5) + '" y="' + (middle + 4) + '"' + (value < 0 ? ' text-anchor="end"' : "") + ">" + row.text + "</text></g>";
+  });
+  svg += '<line x1="' + zero + '" x2="' + zero + '" y1="0" y2="' + rowHeight * rows.length + '" stroke="var(--grey)"/>';
+  return svg + "</svg>";
+}
+
+function columns(rows, width, height) {
+  if (!rows.some(function (row) { return row.value; })) return NO_DATA;
+  const bottom = height - 20, top = 18;
+  const highest = Math.max(...rows.map(function (row) { return row.value || 0; }));
+  const step = width / rows.length;
+  const barWidth = Math.min(step * 0.62, 54);
+  const someSelected = rows.some(function (row) { return row.selected; });
+  let svg = openSvg(width, height);
+  rows.forEach(function (row, index) {
+    const middle = step * (index + 0.5);
+    const barHeight = (row.value || 0) / highest * (bottom - top);
+    const fill = !someSelected || row.selected ? "var(--blue)" : "var(--blue-light)";
+    svg += "<g" + interactive(row.tip, row.action) + '><rect x="' + step * index + '" y="0" width="' + step + '" height="' + height + '" fill="transparent"/>'
+      + '<rect x="' + (middle - barWidth / 2) + '" y="' + (bottom - barHeight) + '" width="' + barWidth + '" height="' + barHeight + '" rx="2" fill="' + fill + '"/>'
+      + '<text x="' + middle + '" y="' + (bottom - barHeight - 5) + '" text-anchor="middle">' + row.text + "</text>"
+      + '<text class="soft" x="' + middle + '" y="' + (height - 5) + '" text-anchor="middle">' + safe(row.label) + "</text></g>";
+  });
+  svg += '<line x1="0" x2="' + width + '" y1="' + bottom + '" y2="' + bottom + '" stroke="var(--grey)"/>';
+  return svg + "</svg>";
+}
+
+function line(rows, width, height) {
+  const points = rows.filter(function (row) { return row.value !== null; });
+  if (!points.length) return NO_DATA;
+  const left = 34, right = 14, top = 18, bottom = height - 34;
+  const highest = Math.max(...points.map(function (row) { return row.value; })) || 1;
+  const step = (width - left - right) / rows.length;
+  const getX = function (index) { return left + step * (index + 0.5); };
+  const getY = function (value) { return bottom - value / (highest * 1.08) * (bottom - top); };
+  const someSelected = rows.some(function (row) { return row.selected; });
+
+  let svg = openSvg(width, height);
+  for (const tick of niceTicks(0, highest, 4)) {
+    svg += '<line x1="' + left + '" x2="' + (width - right) + '" y1="' + getY(tick) + '" y2="' + getY(tick) + '" stroke="var(--line)"/>'
+      + '<text class="soft" x="' + (left - 6) + '" y="' + (getY(tick) + 4) + '" text-anchor="end">' + show(tick, tick % 1 ? 1 : 0) + "</text>";
+  }
+  let path = "", penDown = false;
+  rows.forEach(function (row, index) {
+    if (row.value === null) { penDown = false; return; }
+    path += (penDown ? "L" : "M") + getX(index) + " " + getY(row.value);
+    penDown = true;
+  });
+  svg += '<path d="' + path + '" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round"/>';
+  rows.forEach(function (row, index) {
+    const x = getX(index);
+    svg += "<g" + interactive(row.tip, row.action) + '><rect x="' + (x - step / 2) + '" y="0" width="' + step + '" height="' + height + '" fill="transparent"/>'
+      + '<text class="soft" x="' + x + '" y="' + (bottom + 15) + '" text-anchor="middle"' + (row.selected ? ' font-weight="600"' : "") + ">" + row.label + "</text>";
+    if (row.value !== null) {
+      const fill = !someSelected || row.selected ? "var(--blue)" : "var(--blue-light)";
+      svg += '<circle cx="' + x + '" cy="' + getY(row.value) + '" r="5" fill="' + fill + '" stroke="white" stroke-width="1.5"/>'
+        + '<text x="' + x + '" y="' + (getY(row.value) - 10) + '" text-anchor="middle">' + row.text + "</text>";
+    }
+    svg += "</g>";
+  });
+  svg += '<text class="soft" x="' + (left + width - right) / 2 + '" y="' + (height - 4) + '" text-anchor="middle">Season</text>';
+  return svg + "</svg>";
+}
+
+/* rows: {x, y, tip, action, selected, label}; options: {xLabel, yLabel, color, lightColor, trend, diagonal} */
+function scatter(rows, width, height, options) {
+  if (!rows.length) return NO_DATA;
+  const left = 40, right = 12, top = 10, bottom = height - 34;
+  const xs = rows.map(function (row) { return row.x; }), ys = rows.map(function (row) { return row.y; });
+  const paddingX = (Math.max(...xs) - Math.min(...xs)) * 0.08 || 1;
+  const paddingY = (Math.max(...ys) - Math.min(...ys)) * 0.08 || 1;
+  const lowX = Math.min(...xs) - paddingX, highX = Math.max(...xs) + paddingX;
+  const lowY = Math.min(...ys) - paddingY, highY = Math.max(...ys) + paddingY;
+  const getX = function (value) { return left + (value - lowX) / (highX - lowX) * (width - left - right); };
+  const getY = function (value) { return bottom - (value - lowY) / (highY - lowY) * (bottom - top); };
+  const someSelected = rows.some(function (row) { return row.selected; });
+
+  let svg = openSvg(width, height);
+  for (const tick of niceTicks(lowY, highY, 4)) {
+    svg += '<line x1="' + left + '" x2="' + (width - right) + '" y1="' + getY(tick) + '" y2="' + getY(tick) + '" stroke="var(--line)"/>'
+      + '<text class="soft" x="' + (left - 5) + '" y="' + (getY(tick) + 4) + '" text-anchor="end">' + show(tick, tick % 1 ? 1 : 0) + "</text>";
+  }
+  for (const tick of niceTicks(lowX, highX, 5)) {
+    svg += '<line x1="' + getX(tick) + '" x2="' + getX(tick) + '" y1="' + top + '" y2="' + bottom + '" stroke="var(--line)"/>'
+      + '<text class="soft" x="' + getX(tick) + '" y="' + (bottom + 14) + '" text-anchor="middle">' + show(tick, tick % 1 ? 1 : 0) + "</text>";
+  }
+  svg += '<text class="soft" x="' + (left + width - right) / 2 + '" y="' + (height - 4) + '" text-anchor="middle">' + safe(options.xLabel) + "</text>"
+    + '<text class="soft" transform="translate(12 ' + (top + bottom) / 2 + ') rotate(-90)" text-anchor="middle">' + safe(options.yLabel) + "</text>";
+
+  if (options.trend && rows.length >= 3) {
+    const meanX = average(xs), meanY = average(ys);
+    const spread = sum(xs.map(function (x) { return (x - meanX) ** 2; }));
+    if (spread > 0) {
+      const slope = sum(xs.map(function (x, i) { return (x - meanX) * (ys[i] - meanY); })) / spread;
+      const x1 = Math.min(...xs), x2 = Math.max(...xs);
+      svg += '<line x1="' + getX(x1) + '" y1="' + getY(meanY + slope * (x1 - meanX)) + '" x2="' + getX(x2) + '" y2="' + getY(meanY + slope * (x2 - meanX)) + '" stroke="var(--ink)" stroke-width="1.8"/>';
+    }
+  }
+  const sorted = rows.slice().sort(function (a, b) { return Number(a.selected) - Number(b.selected); });
+  for (const row of sorted) {
+    const strong = !someSelected || row.selected;
+    svg += "<g" + interactive(row.tip, row.action) + '><circle cx="' + getX(row.x) + '" cy="' + getY(row.y) + '" r="11" fill="transparent"/>'
+      + '<circle cx="' + getX(row.x) + '" cy="' + getY(row.y) + '" r="5" fill="' + (strong ? options.color : options.lightColor) + '" fill-opacity="' + (strong ? 0.8 : 1) + '" stroke="white"/></g>';
+    if (row.label) {
+      const nearRight = getX(row.x) > width - 90;
+      svg += '<text pointer-events="none" x="' + (getX(row.x) + (nearRight ? -8 : 8)) + '" y="' + (getY(row.y) + 4) + '"' + (nearRight ? ' text-anchor="end"' : "") + ">" + safe(row.label) + "</text>";
+    }
+  }
+  return svg + "</svg>";
+}
+
+/* cells: Map "team|season" -> {value, text, tip} */
+function heatmap(teams, cells, width, height) {
+  const labelWidth = Math.min(138, width * 0.3), headHeight = 16;
+  const cellWidth = (width - labelWidth) / SEASONS.length, cellHeight = Math.min((height - headHeight) / teams.length, 34);
+  const values = Array.from(cells.values()).map(function (cell) { return cell.value; });
+  if (!values.length) return NO_DATA;
+  const lowest = Math.min(...values), highest = Math.max(...values);
+  let svg = openSvg(width, height);
+  SEASONS.forEach(function (season, i) {
+    svg += '<text class="soft" x="' + (labelWidth + cellWidth * (i + 0.5)) + '" y="11" text-anchor="middle">S' + season + "</text>";
+  });
+  teams.forEach(function (team, rowIndex) {
+    const y = headHeight + rowIndex * cellHeight;
+    const maxLetters = Math.floor(labelWidth / 6.2);
+    const name = team.length > maxLetters ? team.slice(0, maxLetters - 1) + "…" : team;
+    svg += '<text x="' + (labelWidth - 6) + '" y="' + (y + cellHeight / 2 + 4) + '" text-anchor="end"' + (team === filters.team ? ' font-weight="600"' : "") + ">" + safe(name) + "</text>";
+    SEASONS.forEach(function (season, i) {
+      const cell = cells.get(team + "|" + season);
+      if (!cell) return;
+      const share = highest > lowest ? (cell.value - lowest) / (highest - lowest) : 0.5;
+      const selected = seasonFits(season, []) && (!filters.team || filters.team === team);
+      const color = "color-mix(in srgb, #0e3d7e " + Math.round(share * 100) + "%, #e9f2fd)";
+      svg += "<g" + interactive(cell.tip, function () { toggleTeamAndSeason(team, season); }) + (selected ? "" : ' opacity=".25"') + '><rect x="' + (labelWidth + cellWidth * i + 1) + '" y="' + (y + 1) + '" width="' + (cellWidth - 2) + '" height="' + (cellHeight - 2) + '" rx="2" fill="' + color + '"/>'
+        + '<text x="' + (labelWidth + cellWidth * (i + 0.5)) + '" y="' + (y + cellHeight / 2 + 4) + '" text-anchor="middle" style="fill:' + (share > 0.45 ? "white" : "var(--ink)") + '">' + cell.text + "</text></g>";
+    });
+  });
+  return svg + "</svg>";
+}
+
+function makeTable(heads, rows) {
+  let html = "<table><thead><tr>";
+  heads.forEach(function (head, i) { html += "<th" + (rows.length && typeof rows[0][i] === "number" ? ' class="num"' : "") + ">" + safe(head) + "</th>"; });
+  html += "</tr></thead><tbody>";
+  for (const row of rows) {
+    html += "<tr>";
+    for (const value of row) {
+      if (typeof value === "number") html += '<td class="num">' + show(value, Number.isInteger(value) ? 0 : 2) + "</td>";
+      else html += "<td>" + safe(value === null ? "–" : value) + "</td>";
+    }
+    html += "</tr>";
+  }
+  return html + "</tbody></table>";
+}
+
+/* ---------- 6. The four pages ---------- */
+/* Each page returns number cards and charts.
+   card:  {name, value, note}
+   chart: {id, area, title, sub, tall, draw(width, height), table: [heads, rows]} */
+
+function overviewPage() {
+  const measure = currentMeasure();
+  const matches = getMatches();
+  const margins = matches.map(function (m) { return Math.abs(m.score1 - m.score2); });
+  const homeMatches = filters.team ? matches.filter(function (m) { return m.home === filters.team; }) : matches;
+  const home = homeResults(homeMatches);
+  const closeCount = margins.filter(function (m) { return m <= 3; }).length;
+  const tieCount = margins.filter(function (m) { return m === 0; }).length;
+
+  const cards = [
+    { name: "Matches", value: show(matches.length, 0), note: plural(new Set(matches.map(function (m) { return m.season; })).size, "season") },
+    { name: "Average points", value: show(matchValue(matches, "points"), 1), note: "both teams together" },
+    { name: "Middle winning margin", value: show(median(margins), 1), note: "median, in points" },
+    { name: "Close games", value: show(matchValue(matches, "close"), 1, "%"), note: closeCount + " with a margin of 0 to 3" },
+    { name: "Ties", value: show(matchValue(matches, "ties"), 1, "%"), note: plural(tieCount, "match") },
+    { name: "Home win rate", value: show(home.pct, 1, "%"), note: home.won + " won, " + home.lost + " lost, " + home.tied + " tied" },
+  ];
+
+  const seasonGroups = groupBy(getMatches("seasons"), function (m) { return m.season; });
+  const seasonRows = SEASONS.map(function (season) {
+    const rows = seasonGroups.get(season) || [];
+    const value = matchValue(rows, measure.key);
+    return { label: "S" + season, value: value, text: show(value, measure.digits), selected: filters.seasons.includes(season),
+      tip: "Season " + season + "\n" + measure.label + ": " + show(value, measure.digits, measure.unit) + "\n" + plural(rows.length, "match"),
+      action: function () { toggleOnlySeason(season); } };
+  });
+
+  const cityRows = Array.from(groupBy(getMatches("city"), function (m) { return m.city; }), function (entry) {
+    const value = matchValue(entry[1], measure.key);
+    return { label: entry[0], value: value, count: entry[1].length, text: show(value, measure.digits), selected: filters.city === entry[0],
+      tip: entry[0] + "\n" + measure.label + ": " + show(value, measure.digits, measure.unit) + "\n" + plural(entry[1].length, "match"),
+      action: function () { toggleFilter("city", entry[0]); } };
+  }).sort(function (a, b) { return b.value - a.value; });
+
+  const marginGroups = groupBy(getMatches("marginGroup"), marginGroup);
+  const allMargins = getMatches("marginGroup").length;
+  const marginRows = MARGIN_GROUPS.map(function (name) {
+    const count = (marginGroups.get(name) || []).length;
+    return { label: name, value: count, text: show(count, 0), selected: filters.marginGroup === name,
+      tip: (name === "Tie" ? "Tie" : "Margin " + name + " points") + "\n" + plural(count, "match") + " (" + show(allMargins ? count / allMargins * 100 : 0, 1, "%") + ")",
+      action: function () { toggleFilter("marginGroup", name); } };
+  });
+
+  const homeGroups = groupBy(getMatches("team").filter(function (m) { return m.home; }), function (m) { return m.home; });
+  const homeRows = [];
+  for (const [team, rows] of homeGroups) {
+    const result = homeResults(rows);
+    if (result.pct === null) continue;
+    homeRows.push({ label: team, value: result.pct, text: show(result.pct, 1), selected: filters.team === team, result: result,
+      tip: team + " at home\nWin rate: " + show(result.pct, 1, "%") + "\n" + result.won + " won, " + result.lost + " lost, " + result.tied + " tied",
+      action: function () { toggleFilter("team", team); } });
+  }
+  homeRows.sort(function (a, b) { return b.value - a.value; });
+
+  return { cards: cards, charts: [
+    { id: "season", area: "a", title: measure.label + " by season", draw: function (w, h) { return line(seasonRows, w, h); },
+      table: [["Season", measure.label], seasonRows.map(function (r) { return [r.label, r.value]; })] },
+    { id: "margin", area: "b", title: "Matches by winning margin (points)", draw: function (w, h) { return columns(marginRows, w, h); },
+      table: [["Margin", "Matches"], marginRows.map(function (r) { return [r.label, r.value]; })] },
+    { id: "city", area: "c", tall: true, title: measure.label + " by city", sub: "Unknown = the raw data has no venue", draw: function (w, h) { return horizontalBars(cityRows, w, h); },
+      table: [["City", measure.label, "Matches"], cityRows.map(function (r) { return [r.label, r.value, r.count]; })] },
+    { id: "home", area: "d", title: "Home win % of each team", sub: "League matches in the home city, without ties", draw: function (w, h) { return horizontalBars(homeRows, w, h); },
+      table: [["Team", "Home win %", "Won", "Lost", "Tied"], homeRows.map(function (r) { return [r.label, r.value, r.result.won, r.result.lost, r.result.tied]; })] },
+  ] };
+}
+
+function teamsPage() {
+  const measure = currentMeasure();
+  const allRows = toTeamRows(getMatches("team"));
+  const teamGroups = groupBy(allRows, function (row) { return row.team; });
+  const summary = Array.from(teamGroups, function (entry) {
+    const rows = entry[1];
+    return { team: entry[0], rows: rows, value: teamValue(rows, measure.key), winPct: teamValue(rows, "winPct"), wins: teamValue(rows, "wins"),
+      scored: teamValue(rows, "scored"), conceded: teamValue(rows, "conceded") };
+  });
+  const titles = champions().filter(function (c) { return seasonFits(c.season, []); });
+
+  let cards;
+  if (filters.team) {
+    const team = summary.find(function (row) { return row.team === filters.team; });
+    const rows = team ? team.rows : [];
+    const losses = rows.filter(function (r) { return r.scored < r.conceded; }).length;
+    const ties = rows.filter(function (r) { return r.scored === r.conceded; }).length;
+    const titleCount = titles.filter(function (c) { return c.team === filters.team; }).length;
+    cards = [
+      { name: "Team", value: filters.team, note: plural(rows.length, "match") },
+      { name: "Win %", value: show(teamValue(rows, "winPct"), 1, "%"), note: "ties count as not won" },
+      { name: "Wins", value: show(rows.length ? team.wins : 0, 0), note: plural(losses, "loss") + ", " + plural(ties, "tie") },
+      { name: "Points scored", value: show(teamValue(rows, "scored"), 1), note: "per match" },
+      { name: "Points conceded", value: show(teamValue(rows, "conceded"), 1), note: "per match" },
+      { name: "Titles", value: show(titleCount, 0), note: "in the chosen seasons" },
+    ];
+  } else {
+    const best = function (key, direction) {
+      return summary.slice().sort(function (a, b) { return direction * (b[key] - a[key]); })[0];
+    };
+    const top = best("winPct", 1), low = best("winPct", -1), attack = best("scored", 1), defence = best("conceded", -1);
+    cards = [
+      { name: "Teams", value: show(summary.length, 0), note: plural(allRows.length / 2, "match") },
+      { name: "Highest win %", value: top ? top.team : "–", note: top ? show(top.winPct, 1, "%") : "" },
+      { name: "Lowest win %", value: low ? low.team : "–", note: low ? show(low.winPct, 1, "%") : "" },
+      { name: "Scores the most", value: attack ? attack.team : "–", note: attack ? show(attack.scored, 1) + " points per match" : "" },
+      { name: "Concedes the fewest", value: defence ? defence.team : "–", note: defence ? show(defence.conceded, 1) + " points per match" : "" },
+      { name: "Different champions", value: show(new Set(titles.map(function (c) { return c.team; })).size, 0), note: "in " + plural(titles.length, "season") },
+    ];
+  }
+
+  const bars = summary.slice().sort(function (a, b) { return b.value - a.value; }).map(function (row) {
+    return { label: row.team, value: row.value, text: show(row.value, measure.digits), selected: filters.team === row.team, count: row.rows.length,
+      tip: row.team + "\n" + measure.label + ": " + show(row.value, measure.digits, measure.unit) + "\n" + row.wins + " wins in " + plural(row.rows.length, "match"),
+      action: function () { toggleFilter("team", row.team); } };
+  });
+
+  const cells = new Map();
+  const cellRows = groupBy(toTeamRows(getMatches("team", "seasons")), function (row) { return row.team + "|" + row.season; });
+  for (const [key, rows] of cellRows) {
+    const value = teamValue(rows, measure.key);
+    cells.set(key, { value: value, text: show(value, 0), tip: rows[0].team + ", Season " + rows[0].season + "\n" + measure.label + ": " + show(value, measure.digits, measure.unit) + "\n" + plural(rows.length, "match") });
+  }
+  const heatTable = PKL_DATA.teams.map(function (team) {
+    return [team].concat(SEASONS.map(function (season) {
+      const cell = cells.get(team + "|" + season);
+      return cell ? show(cell.value, 1) : "–";
+    }));
+  });
+
+  const dots = summary.map(function (row) {
+    return { x: row.scored, y: row.conceded, selected: filters.team === row.team, label: filters.team === row.team ? row.team : "",
+      tip: row.team + "\nScored: " + show(row.scored, 1) + " per match\nConceded: " + show(row.conceded, 1) + " per match\nWin %: " + show(row.winPct, 1, "%"),
+      action: function () { toggleFilter("team", row.team); } };
+  });
+
+  return { cards: cards, charts: [
+    { id: "teambars", area: "a", tall: true, title: measure.label + " by team", draw: function (w, h) { return horizontalBars(bars, w, h); },
+      table: [["Team", measure.label, "Matches"], bars.map(function (r) { return [r.label, r.value, r.count]; })] },
+    { id: "heat", area: "b", tall: true, title: measure.label + " by team and season", sub: "Darker = higher. Empty = no match", draw: function (w, h) { return heatmap(bars.map(function (r) { return r.label; }), cells, w, h); },
+      table: [["Team"].concat(SEASONS.map(function (s) { return "S" + s; })), heatTable] },
+    { id: "attack", area: "c", title: "Attack and defence of each team", sub: "Bottom right is best: scores more, concedes less", draw: function (w, h) {
+        return scatter(dots, w, h, { xLabel: "Points scored per match", yLabel: "Conceded", color: "var(--blue)", lightColor: "var(--blue-light)" }); },
+      table: [["Team", "Scored", "Conceded", "Win %"], summary.map(function (r) { return [r.team, r.scored, r.conceded, r.winPct]; })] },
+    { id: "champions", area: "d", title: "Champions of each season", draw: championsList,
+      table: [["Season", "Champion"], champions().map(function (c) { return ["Season " + c.season, c.team]; })] },
+  ] };
+}
+function championsList() {
+  let html = '<div class="champions">';
+  for (const champion of champions()) {
+    const selected = filters.team === champion.team;
+    const dim = !seasonFits(champion.season, []) || (filters.team && !selected);
+    html += "<button" + interactive("Season " + champion.season + " champion\n" + champion.team, function () { toggleFilter("team", champion.team); })
+      .replace('class="click"', 'class="click' + (selected ? " selected" : "") + (dim ? " dim" : "") + '"') + "><b>S" + champion.season + "</b>" + safe(champion.team) + "</button>";
+  }
+  return html + "</div>";
+}
+
+function playersPage() {
+  const measure = currentMeasure();
+  const rows = getPlayers();
+  const total = function (list, key) { return sum(list.map(function (row) { return row[key]; })); };
+  const makeTotals = function (list) {
+    return Array.from(groupBy(list, function (row) { return row.id; }), function (entry) {
+      const teams = Array.from(new Set(entry[1].map(function (row) { return row.team; })));
+      return { id: entry[0], name: entry[1][0].name, value: total(entry[1], measure.key), matches: total(entry[1], "matches"), teams: teams };
+    }).sort(function (a, b) { return b.value - a.value; });
+  };
+  const ranking = makeTotals(getPlayers("player"));
+  const best = makeTotals(rows)[0];
+  const shares = starShares(PKL_DATA.players.filter(function (row) { return seasonFits(row.season, []); }));
+  const teamShares = filters.team ? shares.filter(function (s) { return s.team === filters.team; }) : shares;
+
+  const cards = [
+    { name: "Players", value: show(new Set(rows.map(function (r) { return r.id; })).size, 0), note: "with at least one row" },
+    { name: "Total points", value: show(total(rows, "total_points"), 0), note: "raid + tackle points" },
+    { name: "Raid points", value: show(total(rows, "raid_points"), 0), note: show(total(rows, "raid_points") / total(rows, "total_points") * 100, 1, "%") + " of the points" },
+    { name: "Tackle points", value: show(total(rows, "tackle_points"), 0), note: show(total(rows, "tackle_points") / total(rows, "total_points") * 100, 1, "%") + " of the points" },
+    { name: filters.player === null ? "Best: " + measure.label.toLowerCase() : "Player", value: best ? best.name : "–", note: best ? show(best.value, 0) + " in " + plural(best.matches, "match") : "" },
+    { name: "Star share", value: show(average(teamShares.map(function (s) { return s.share; })), 1, "%"), note: "points of the 2 best scorers" },
+  ];
+
+  const top = ranking.slice(0, 15).map(function (player) {
+    return { label: player.name, value: player.value, text: show(player.value, 0), selected: filters.player === player.id, player: player,
+      tip: player.name + "\n" + measure.label + ": " + show(player.value, 0) + "\n" + plural(player.matches, "match") + "\n" + player.teams.join(", "),
+      action: function () { toggleFilter("player", player.id); } };
+  });
+
+  const seasonGroups = groupBy(getPlayers("seasons"), function (row) { return row.season; });
+  const seasonRows = SEASONS.map(function (season) {
+    const value = total(seasonGroups.get(season) || [], measure.key);
+    return { label: "S" + season, value: value, text: show(value, 0), selected: filters.seasons.includes(season),
+      tip: "Season " + season + "\n" + measure.label + ": " + show(value, 0), action: function () { toggleOnlySeason(season); } };
+  });
+
+  const roleGroups = groupBy(getPlayers("role"), function (row) { return row.role; });
+  const roleTotal = total(getPlayers("role"), measure.key);
+  const roleRows = ROLES.filter(function (role) { return roleGroups.has(role); }).map(function (role) {
+    const value = total(roleGroups.get(role), measure.key);
+    return { label: role, value: value, text: show(value, 0), selected: filters.role === role,
+      tip: role + "\n" + measure.label + ": " + show(value, 0) + " (" + show(roleTotal ? value / roleTotal * 100 : 0, 1, "%") + ")",
+      action: function () { toggleFilter("role", role); } };
+  });
+
+  const shareRows = Array.from(groupBy(shares, function (s) { return s.team; }), function (entry) {
+    const value = average(entry[1].map(function (s) { return s.share; }));
+    return { label: entry[0], value: value, text: show(value, 1), selected: filters.team === entry[0],
+      tip: entry[0] + "\nStar share: " + show(value, 1, "%") + "\nAverage of " + plural(entry[1].length, "season"), action: function () { toggleFilter("team", entry[0]); } };
+  }).sort(function (a, b) { return b.value - a.value; });
+
+  return { cards: cards, charts: [
+    { id: "top", area: "a", tall: true, title: "Top 15 players: " + measure.label.toLowerCase(), draw: function (w, h) { return horizontalBars(top, w, h); },
+      table: [["Player", measure.label, "Matches", "Teams"], top.map(function (r) { return [r.label, r.value, r.player.matches, r.player.teams.join(", ")]; })] },
+    { id: "playerseason", area: "b", title: measure.label + " by season", draw: function (w, h) { return columns(seasonRows, w, h); },
+      table: [["Season", measure.label], seasonRows.map(function (r) { return [r.label, r.value]; })] },
+    { id: "roles", area: "c", title: measure.label + " by player role", draw: function (w, h) { return horizontalBars(roleRows, w, h); },
+      table: [["Role", measure.label], roleRows.map(function (r) { return [r.label, r.value]; })] },
+    { id: "stars", area: "d", tall: true, title: "Star share by team (%)", sub: "Points of the two best scorers. Uses season and team only", draw: function (w, h) { return horizontalBars(shareRows, w, h); },
+      table: [["Team", "Star share %"], shareRows.map(function (r) { return [r.label, r.value]; })] },
+  ] };
+}
+
+function winsPage() {
+  const measure = currentMeasure();
+  const rows = getTeamSeasons();
+  const link = function (key) {
+    const complete = rows.filter(function (row) { return row[key] !== null; });
+    const r = correlation(complete.map(function (row) { return row[key]; }), complete.map(function (row) { return row.win_pct; }));
+    return { r: r, count: complete.length };
+  };
+  const groups = groupBy(getTeamSeasons("skillGroup"), skillGroup);
+  const groupAverage = function (name) { return average((groups.get(name) || []).map(function (row) { return row.win_pct; })); };
+  const groupCount = function (name) { return plural((groups.get(name) || []).length, "team-season"); };
+  const tackle = link("tackle_success_pct"), raid = link("raid_success_pct");
+
+  const cards = [
+    { name: "Team-seasons", value: show(rows.length, 0), note: "one team in one season" },
+    { name: "Tackle success and win %", value: "r = " + show(tackle.r, 2), note: "from " + plural(tackle.count, "team-season") },
+    { name: "Raid success and win %", value: "r = " + show(raid.r, 2), note: "from " + plural(raid.count, "team-season") },
+    { name: "Strong at both", value: show(groupAverage("Strong tackling, strong raiding"), 1, "%"), note: "average win %" },
+    { name: "Only strong at tackling", value: show(groupAverage("Strong tackling, weak raiding"), 1, "%"), note: "average win %" },
+    { name: "Only strong at raiding", value: show(groupAverage("Weak tackling, strong raiding"), 1, "%"), note: "average win %" },
+  ];
+
+  const links = MEASURES.wins.map(function (item) {
+    const result = link(item.key);
+    return { label: item.label, value: result.r, text: show(result.r, 2), count: result.count, group: item.group, selected: item.key === measure.key,
+      color: GROUP_COLORS[item.group], lightColor: GROUP_COLORS[item.group],
+      tip: item.label + "\nr = " + show(result.r, 2) + "\n" + plural(result.count, "team-season") + (result.count < 20 ? "\nFew rows: be careful" : "") + "\nClick to see it in the next chart",
+      action: function () { measures.wins = item.key; drawPage(); } };
+  }).sort(function (a, b) { return (b.value || 0) - (a.value || 0); });
+
+  const dots = getTeamSeasons("team").filter(function (row) { return row[measure.key] !== null; }).map(function (row) {
+    return { x: row[measure.key], y: row.win_pct, selected: filters.team === row.team, row: row,
+      tip: row.team + ", Season " + row.season + "\n" + measure.label + ": " + show(row[measure.key], 1, measure.unit) + "\nWin %: " + show(row.win_pct, 1, "%"),
+      action: function () { toggleFilter("team", row.team); } };
+  });
+  const dotLink = correlation(dots.map(function (d) { return d.x; }), dots.map(function (d) { return d.y; }));
+
+  const squares = function () {
+    let html = '<div class="squares">';
+    for (const name of ["Strong tackling, weak raiding", "Strong tackling, strong raiding", "Weak tackling, weak raiding", "Weak tackling, strong raiding"]) {
+      const value = groupAverage(name);
+      const share = value === null ? 0 : Math.max(0, Math.min(1, (value - 25) / 35));
+      const dim = filters.skillGroup && filters.skillGroup !== name;
+      html += "<button" + interactive(name + "\nAverage win %: " + show(value, 1, "%") + "\n" + groupCount(name), function () { toggleFilter("skillGroup", name); }).replace('class="click"', 'class="click' + (dim ? " dim" : "") + '"')
+        + ' style="background:color-mix(in srgb, #1b63b8 ' + Math.round(share * 100) + '%, #e9f2fd);color:' + (share > 0.45 ? "white" : "var(--ink)") + '"><strong>' + show(value, 1, "%") + "</strong>" + name + "</button>";
+    }
+    return html + "</div>";
+  };
+  const testRows = PKL_DATA.tests.map(function (test) { return [test.question, test.p_value, test.effect, test.answer]; });
+  const testTable = function () { return ANSWER + makeTable(["Question", "p-value", "Effect", "Answer"], testRows); };
+
+  return { cards: cards, charts: [
+    { id: "links", area: "a", tall: true, title: "Which measures go together with winning?", subHtml: '<span class="legend"><span><i style="background:var(--blue)"></i>Defence</span><span><i style="background:var(--orange)"></i>Attack</span><span><i style="background:var(--grey)"></i>Result</span></span><br>Correlation with season win %, from -1 to 1', draw: function (w, h) { return horizontalBars(links, w, h); },
+      table: [["Measure", "Type", "r", "Team-seasons"], links.map(function (r) { return [r.label, r.group, r.value, r.count]; })] },
+    { id: "dots", area: "b", title: measure.label + " and win %", sub: "All teams: r = " + show(dotLink, 2) + ", " + plural(dots.length, "team-season"), draw: function (w, h) {
+        return scatter(dots, w, h, { xLabel: measure.label, yLabel: "Win %", trend: true,
+          color: measure.group === "Result" ? "#7a828d" : GROUP_COLORS[measure.group], lightColor: GROUP_COLORS_LIGHT[measure.group] }); },
+      table: [["Team", "Season", measure.label, "Win %"], dots.map(function (d) { return [d.row.team, d.row.season, d.x, d.y]; })] },
+    { id: "squares", area: "c", title: "Average win % by strength", sub: "Strong = at or above the average of the season", draw: squares,
+      table: [["Group", "Win %", "Team-seasons"], Array.from(groups.keys(), function (name) { return [name, groupAverage(name), groups.get(name).length]; })] },
+    { id: "tests", area: "d", tall: true, title: "Results of the tests", sub: "All seasons and teams. Filters do not change this table", scroll: true, draw: testTable },
+  ] };
+}
+
+/* ---------- 7. Draw the slicers and the page ---------- */
+
+/* The text above the tests table */
+const ANSWER = '<div class="answer"><b>What this means</b><ul>'
+  + "<li>Good tackling goes together with winning more than good raiding does.</li>"
+  + "<li>Tackling is probably more important, but this is not proved. The strict test gives p = 0.070.</li>"
+  + "<li>These are links. They do not prove the cause.</li>"
+  + "<li>A p-value below 0.05 means the pattern is hard to explain by luck alone.</li></ul></div>";
+
+const PAGE_BUILDERS = { overview: overviewPage, teams: teamsPage, players: playersPage, wins: winsPage };
+let pageContent = null;
+
+function fillSelect(id, options, firstText, value) {
+  let html = firstText ? '<option value="">' + firstText + "</option>" : "";
+  for (const option of options) {
+    const key = option.key || option;
+    html += '<option value="' + safe(key) + '"' + (key === value ? " selected" : "") + ">" + safe(option.label || option) + "</option>";
+  }
+  byId(id).innerHTML = html;
+}
+function drawSlicers() {
+  byId("tabs").innerHTML = PAGES.map(function (item) {
+    return '<button role="tab" data-page="' + item.key + '" aria-selected="' + (item.key === page) + '">' + item.name + "</button>";
+  }).join("");
+  byId("season-buttons").innerHTML = SEASONS.map(function (season) {
+    return '<button data-season="' + season + '" aria-pressed="' + filters.seasons.includes(season) + '" aria-label="Season ' + season + '">' + season + "</button>";
+  }).join("");
+  fillSelect("team", PKL_DATA.teams, "All teams", filters.team);
+  fillSelect("stage", STAGES, "All stages", filters.stage);
+  fillSelect("city", PKL_DATA.cities, "All cities", filters.city);
+  fillSelect("role", ROLES, "All roles", filters.role);
+  fillSelect("measure", MEASURES[page], "", measures[page]);
+
+  const matchPage = page === "overview" || page === "teams";
+  for (const name of ["stage", "city"]) {
+    byId(name).disabled = !matchPage;
+    byId("box-" + name).classList.toggle("off", !matchPage);
+  }
+  byId("role").disabled = page !== "players";
+  byId("box-role").classList.toggle("off", page !== "players");
+  byId("page-note").textContent = matchPage ? "Player role works on the Players page."
+    : page === "players" ? "Stage and city do not work here: the player data is one row for a full season."
+    : "Stage, city and role do not work here: this data is one row for a team in a season.";
+
+  /* Chips for the filters that work on this page */
+  const chips = [];
+  if (filters.seasons.length) chips.push(["seasons", "Season " + filters.seasons.join(", ")]);
+  if (filters.team) chips.push(["team", filters.team]);
+  if (matchPage && filters.stage) chips.push(["stage", filters.stage]);
+  if (matchPage && filters.city) chips.push(["city", filters.city]);
+  if (matchPage && filters.marginGroup) chips.push(["marginGroup", filters.marginGroup === "Tie" ? "Ties" : "Margin " + filters.marginGroup]);
+  if (page === "players" && filters.role) chips.push(["role", filters.role]);
+  if (page === "players" && filters.player !== null) chips.push(["player", PKL_DATA.players.find(function (p) { return p.id === filters.player; }).name]);
+  if (page === "wins" && filters.skillGroup) chips.push(["skillGroup", filters.skillGroup]);
+  byId("active-filters").innerHTML = chips.length ? chips.map(function (chip) {
+    return '<button data-remove="' + chip[0] + '" aria-label="Remove filter ' + safe(chip[1]) + '">' + safe(chip[1]) + " ✕</button>";
+  }).join("") : '<span class="hint" style="margin:0">No filter is active</span>';
+}
+function drawCharts() {
+  clickActions = [];
+  for (const chart of pageContent.charts) {
+    const body = byId("body-" + chart.id);
+    const asTable = tableOpen[chart.id] && chart.table;
+    body.classList.toggle("scroll", Boolean(asTable || chart.scroll));
+    body.innerHTML = "";
+    body.innerHTML = asTable ? makeTable(chart.table[0], chart.table[1]) : chart.draw(body.clientWidth, body.clientHeight);
+  }
+}
+function drawPage() {
+  hideTooltip();
+  drawSlicers();
+  pageContent = PAGE_BUILDERS[page]();
+  byId("cards").innerHTML = pageContent.cards.map(function (card) {
+    const long = card.value.length > 9 ? " long" : "";
+    return '<div class="number" data-tip="' + safe(card.name + "\n" + card.value + "\n" + card.note) + '"><div class="name">' + safe(card.name) + '</div><div class="value' + long + '">' + safe(card.value) + '</div><div class="note">' + safe(card.note) + "</div></div>";
+  }).join("");
+  byId("charts").className = page;
+  byId("charts").innerHTML = pageContent.charts.map(function (chart) {
+    const button = chart.table ? '<button data-table="' + chart.id + '">' + (tableOpen[chart.id] ? "Chart" : "Table") + "</button>" : "";
+    return '<article class="chart' + (chart.tall ? " tall" : "") + '" style="grid-area:' + chart.area + '"><div class="head"><h3>' + safe(chart.title) + "</h3>" + button + '</div><div class="sub">' + (chart.subHtml || safe(chart.sub || "")) + '</div><div class="body" id="body-' + chart.id + '"></div></article>';
+  }).join("");
+  drawCharts();
+}
+
+/* ---------- 8. Mouse, keyboard and tooltips ---------- */
+
+function hideTooltip() { byId("tooltip").style.display = "none"; }
+function showTooltip(event) {
+  const mark = event.target.closest("[data-tip]");
+  if (!mark) { hideTooltip(); return; }
+  const tooltip = byId("tooltip");
+  tooltip.textContent = mark.dataset.tip;
+  tooltip.style.display = "block";
+  const box = tooltip.getBoundingClientRect();
+  tooltip.style.left = Math.max(4, Math.min(event.clientX + 14, window.innerWidth - box.width - 6)) + "px";
+  tooltip.style.top = (event.clientY + 16 + box.height > window.innerHeight ? event.clientY - box.height - 10 : event.clientY + 16) + "px";
+}
+document.addEventListener("mousemove", showTooltip);
+document.addEventListener("scroll", hideTooltip, true);
+
+document.addEventListener("click", function (event) {
+  const target = event.target.closest("[data-click],[data-page],[data-season],[data-remove],[data-table]");
+  if (!target) return;
+  const data = target.dataset;
+  if (data.click !== undefined) clickActions[Number(data.click)]();
+  else if (data.page) { page = data.page; history.replaceState(null, "", "#" + page); drawPage(); window.scrollTo(0, 0); }
+  else if (data.remove) { filters[data.remove] = emptyFilters()[data.remove]; drawPage(); }
+  else if (data.table) { tableOpen[data.table] = !tableOpen[data.table]; drawPage(); }
+  else if (data.season) {
+    const season = Number(data.season);
+    if (filters.seasons.includes(season)) filters.seasons = filters.seasons.filter(function (s) { return s !== season; });
+    else filters.seasons = filters.seasons.concat(season).sort(function (a, b) { return a - b; });
+    drawPage();
+  }
+});
+document.addEventListener("keydown", function (event) {
+  if ((event.key === "Enter" || event.key === " ") && event.target.matches("g[data-click]")) {
+    event.preventDefault();
+    clickActions[Number(event.target.dataset.click)]();
+  }
+});
+for (const name of ["team", "stage", "city", "role"]) {
+  byId(name).addEventListener("change", function (event) { filters[name] = event.target.value; drawPage(); });
+}
+byId("measure").addEventListener("change", function (event) { measures[page] = event.target.value; drawPage(); });
+byId("clear").addEventListener("click", function () { filters = emptyFilters(); measures = firstMeasures(); drawPage(); });
+byId("slicer-toggle").addEventListener("click", function (event) {
+  const open = byId("panel").classList.toggle("open");
+  event.target.textContent = open ? "Hide filters" : "Show filters";
+  event.target.setAttribute("aria-expanded", open);
+});
+
+/* Draw again when the space for the charts changes */
+let resizeTimer = null;
+const watcher = new ResizeObserver(function () { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawCharts, 80); });
+
+const wantedPage = location.hash.slice(1);
+if (PAGE_BUILDERS[wantedPage]) page = wantedPage;
+drawPage();
+watcher.observe(byId("charts"));
+</script>
+</body>
+</html>
