@@ -1,0 +1,23 @@
+step,file,problem,fix,rows_or_cells
+1,matches,Two teams have two names each,One name for each team,170
+2,matches,Score is not the official score,Use the official score,19
+3,matches,Tie written as a win,Fixed by the correct score,3
+4,matches,43 venue spellings,Added a clean city column,1048
+5,matches,No venue,Marked as Unknown,16
+6,player_matches,Repeated rows (game 1768),Dropped the copies,11
+7,player_matches,Role is empty,Filled from the season file with player_id,4539
+8,player_matches,Role is not in any file,Marked as Unknown,410
+9,player_matches,Only about 5 players for each team are listed (Seasons 6-10),Cannot be fixed. Marked with player_list_complete = False,6982
+10,player_seasons,No player ID,Used the ID found in the other rows,2
+11,player_seasons,Two players share one ID,Used the correct ID from the match file,1
+12,player_seasons,Empty raid or tackle points,"Set to 0, because raid + tackle = total",821
+13,team_seasons,Rows with season = 'all',Dropped,12
+14,team_seasons,False zeros (not recorded),Changed to missing,144
+15,raiders,Player ID is -1,Changed to missing,188
+16,raiders,Successful raids written like 13200%,Changed to whole numbers,840
+17,raiders,Other team spellings,One name for each team,277
+18,raiders,Row is not a real player,Marked with is_named_player = False,0
+19,defenders,Other team spellings,One name for each team,84
+20,defenders,Row is not a real player,Marked with is_named_player = False,6
+21,skills,Spelling mistake 'Tackes',Corrected,4
+22,skills,One column for each team,Changed to one row for each team,2592

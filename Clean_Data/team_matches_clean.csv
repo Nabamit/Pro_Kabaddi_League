@@ -1,0 +1,2129 @@
+season,game_id,match_date,stage,city,team,opponent,points_for,points_against,result,is_home
+1,1,2014-07-26,League,Mumbai,Jaipur Pink Panthers,U Mumba,31,45,L,False
+1,1,2014-07-26,League,Mumbai,U Mumba,Jaipur Pink Panthers,45,31,W,True
+1,2,2014-07-26,League,Mumbai,Bengaluru Bulls,Dabang Delhi K.C.,47,28,W,False
+1,2,2014-07-26,League,Mumbai,Dabang Delhi K.C.,Bengaluru Bulls,28,47,L,False
+1,3,2014-07-27,League,Mumbai,Bengaluru Bulls,Puneri Paltan,40,37,W,False
+1,3,2014-07-27,League,Mumbai,Puneri Paltan,Bengaluru Bulls,37,40,L,False
+1,4,2014-07-27,League,Mumbai,Bengal Warriors,U Mumba,25,36,L,False
+1,4,2014-07-27,League,Mumbai,U Mumba,Bengal Warriors,36,25,W,True
+1,5,2014-07-28,League,Mumbai,Dabang Delhi K.C.,Puneri Paltan,35,31,W,False
+1,5,2014-07-28,League,Mumbai,Puneri Paltan,Dabang Delhi K.C.,31,35,L,False
+1,6,2014-07-28,League,Mumbai,Telugu Titans,U Mumba,35,35,T,False
+1,6,2014-07-28,League,Mumbai,U Mumba,Telugu Titans,35,35,T,True
+1,7,2014-07-29,League,Mumbai,Patna Pirates,U Mumba,33,36,L,False
+1,7,2014-07-29,League,Mumbai,U Mumba,Patna Pirates,36,33,W,True
+1,8,2014-07-30,League,Kolkata,Bengal Warriors,Bengaluru Bulls,30,46,L,True
+1,8,2014-07-30,League,Kolkata,Bengaluru Bulls,Bengal Warriors,46,30,W,False
+1,9,2014-07-31,League,Kolkata,Jaipur Pink Panthers,Telugu Titans,46,32,W,False
+1,9,2014-07-31,League,Kolkata,Telugu Titans,Jaipur Pink Panthers,32,46,L,False
+1,10,2014-07-31,League,Kolkata,Bengal Warriors,Dabang Delhi K.C.,42,40,W,True
+1,10,2014-07-31,League,Kolkata,Dabang Delhi K.C.,Bengal Warriors,40,42,L,False
+1,11,2014-08-01,League,Kolkata,Patna Pirates,Telugu Titans,38,35,W,False
+1,11,2014-08-01,League,Kolkata,Telugu Titans,Patna Pirates,35,38,L,False
+1,12,2014-08-01,League,Kolkata,Bengal Warriors,Puneri Paltan,38,35,W,True
+1,12,2014-08-01,League,Kolkata,Puneri Paltan,Bengal Warriors,35,38,L,False
+1,13,2014-08-02,League,Kolkata,Jaipur Pink Panthers,Patna Pirates,40,18,W,False
+1,13,2014-08-02,League,Kolkata,Patna Pirates,Jaipur Pink Panthers,18,40,L,False
+1,14,2014-08-02,League,Kolkata,Bengal Warriors,U Mumba,29,38,L,True
+1,14,2014-08-02,League,Kolkata,U Mumba,Bengal Warriors,38,29,W,False
+1,15,2014-08-03,League,Delhi,Dabang Delhi K.C.,Telugu Titans,35,39,L,True
+1,15,2014-08-03,League,Delhi,Telugu Titans,Dabang Delhi K.C.,39,35,W,False
+1,16,2014-08-03,League,Delhi,Bengaluru Bulls,Puneri Paltan,31,33,L,False
+1,16,2014-08-03,League,Delhi,Puneri Paltan,Bengaluru Bulls,33,31,W,False
+1,17,2014-08-04,League,Delhi,Puneri Paltan,U Mumba,28,44,L,False
+1,17,2014-08-04,League,Delhi,U Mumba,Puneri Paltan,44,28,W,False
+1,18,2014-08-04,League,Delhi,Dabang Delhi K.C.,Patna Pirates,31,36,L,True
+1,18,2014-08-04,League,Delhi,Patna Pirates,Dabang Delhi K.C.,36,31,W,False
+1,19,2014-08-05,League,Delhi,Bengaluru Bulls,U Mumba,34,45,L,False
+1,19,2014-08-05,League,Delhi,U Mumba,Bengaluru Bulls,45,34,W,False
+1,20,2014-08-05,League,Delhi,Dabang Delhi K.C.,Jaipur Pink Panthers,31,40,L,True
+1,20,2014-08-05,League,Delhi,Jaipur Pink Panthers,Dabang Delhi K.C.,40,31,W,False
+1,21,2014-08-06,League,Delhi,Bengal Warriors,Dabang Delhi K.C.,36,46,L,False
+1,21,2014-08-06,League,Delhi,Dabang Delhi K.C.,Bengal Warriors,46,36,W,True
+1,22,2014-08-07,League,Patna,Patna Pirates,Puneri Paltan,35,27,W,True
+1,22,2014-08-07,League,Patna,Puneri Paltan,Patna Pirates,27,35,L,False
+1,23,2014-08-08,League,Patna,Bengal Warriors,Telugu Titans,40,35,W,False
+1,23,2014-08-08,League,Patna,Telugu Titans,Bengal Warriors,35,40,L,False
+1,24,2014-08-08,League,Patna,Patna Pirates,U Mumba,37,37,T,True
+1,24,2014-08-08,League,Patna,U Mumba,Patna Pirates,37,37,T,False
+1,25,2014-08-09,League,Patna,Jaipur Pink Panthers,Telugu Titans,49,29,W,False
+1,25,2014-08-09,League,Patna,Telugu Titans,Jaipur Pink Panthers,29,49,L,False
+1,26,2014-08-09,League,Patna,Dabang Delhi K.C.,Patna Pirates,30,30,T,False
+1,26,2014-08-09,League,Patna,Patna Pirates,Dabang Delhi K.C.,30,30,T,True
+1,27,2014-08-10,League,Patna,Bengal Warriors,Jaipur Pink Panthers,23,39,L,False
+1,27,2014-08-10,League,Patna,Jaipur Pink Panthers,Bengal Warriors,39,23,W,False
+1,28,2014-08-10,League,Patna,Bengaluru Bulls,Patna Pirates,37,35,W,False
+1,28,2014-08-10,League,Patna,Patna Pirates,Bengaluru Bulls,35,37,L,True
+1,29,2014-08-12,League,Pune,Puneri Paltan,Telugu Titans,36,42,L,True
+1,29,2014-08-12,League,Pune,Telugu Titans,Puneri Paltan,42,36,W,False
+1,30,2014-08-13,League,Pune,Bengaluru Bulls,U Mumba,33,30,W,False
+1,30,2014-08-13,League,Pune,U Mumba,Bengaluru Bulls,30,33,L,False
+1,31,2014-08-13,League,Pune,Bengal Warriors,Puneri Paltan,30,40,L,False
+1,31,2014-08-13,League,Pune,Puneri Paltan,Bengal Warriors,40,30,W,True
+1,32,2014-08-14,League,Pune,Bengaluru Bulls,Dabang Delhi K.C.,27,29,L,False
+1,32,2014-08-14,League,Pune,Dabang Delhi K.C.,Bengaluru Bulls,29,27,W,False
+1,33,2014-08-14,League,Pune,Jaipur Pink Panthers,Puneri Paltan,50,23,W,False
+1,33,2014-08-14,League,Pune,Puneri Paltan,Jaipur Pink Panthers,23,50,L,True
+1,34,2014-08-15,League,Pune,Dabang Delhi K.C.,U Mumba,36,27,W,False
+1,34,2014-08-15,League,Pune,U Mumba,Dabang Delhi K.C.,27,36,L,False
+1,35,2014-08-15,League,Pune,Patna Pirates,Puneri Paltan,37,31,W,False
+1,35,2014-08-15,League,Pune,Puneri Paltan,Patna Pirates,31,37,L,True
+1,36,2014-08-16,League,Visakhapatnam,Bengaluru Bulls,Telugu Titans,28,28,T,False
+1,36,2014-08-16,League,Visakhapatnam,Telugu Titans,Bengaluru Bulls,28,28,T,True
+1,37,2014-08-16,League,Visakhapatnam,Bengal Warriors,Jaipur Pink Panthers,33,41,L,False
+1,37,2014-08-16,League,Visakhapatnam,Jaipur Pink Panthers,Bengal Warriors,41,33,W,False
+1,38,2014-08-17,League,Visakhapatnam,Jaipur Pink Panthers,Patna Pirates,30,52,L,False
+1,38,2014-08-17,League,Visakhapatnam,Patna Pirates,Jaipur Pink Panthers,52,30,W,False
+1,39,2014-08-17,League,Visakhapatnam,Telugu Titans,U Mumba,44,43,W,True
+1,39,2014-08-17,League,Visakhapatnam,U Mumba,Telugu Titans,43,44,L,False
+1,40,2014-08-18,League,Visakhapatnam,Bengal Warriors,Patna Pirates,30,28,W,False
+1,40,2014-08-18,League,Visakhapatnam,Patna Pirates,Bengal Warriors,28,30,L,False
+1,41,2014-08-18,League,Visakhapatnam,Puneri Paltan,Telugu Titans,24,60,L,False
+1,41,2014-08-18,League,Visakhapatnam,Telugu Titans,Puneri Paltan,60,24,W,True
+1,42,2014-08-19,League,Visakhapatnam,Dabang Delhi K.C.,Telugu Titans,26,45,L,False
+1,42,2014-08-19,League,Visakhapatnam,Telugu Titans,Dabang Delhi K.C.,45,26,W,True
+1,43,2014-08-20,League,Jaipur,Bengaluru Bulls,Jaipur Pink Panthers,31,36,L,False
+1,43,2014-08-20,League,Jaipur,Jaipur Pink Panthers,Bengaluru Bulls,36,31,W,True
+1,44,2014-08-21,League,Jaipur,Bengal Warriors,Patna Pirates,32,36,L,False
+1,44,2014-08-21,League,Jaipur,Patna Pirates,Bengal Warriors,36,32,W,False
+1,45,2014-08-21,League,Jaipur,Jaipur Pink Panthers,U Mumba,31,31,T,True
+1,45,2014-08-21,League,Jaipur,U Mumba,Jaipur Pink Panthers,31,31,T,False
+1,46,2014-08-22,League,Jaipur,Bengal Warriors,Telugu Titans,34,34,T,False
+1,46,2014-08-22,League,Jaipur,Telugu Titans,Bengal Warriors,34,34,T,False
+1,47,2014-08-22,League,Jaipur,Dabang Delhi K.C.,Jaipur Pink Panthers,31,41,L,False
+1,47,2014-08-22,League,Jaipur,Jaipur Pink Panthers,Dabang Delhi K.C.,41,31,W,True
+1,48,2014-08-23,League,Jaipur,Patna Pirates,Telugu Titans,29,32,L,False
+1,48,2014-08-23,League,Jaipur,Telugu Titans,Patna Pirates,32,29,W,False
+1,49,2014-08-23,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,33,27,W,True
+1,49,2014-08-23,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,27,33,L,False
+1,50,2014-08-24,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,24,37,L,False
+1,50,2014-08-24,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,37,24,W,True
+1,51,2014-08-24,League,Bengaluru,Dabang Delhi K.C.,U Mumba,30,37,L,False
+1,51,2014-08-24,League,Bengaluru,U Mumba,Dabang Delhi K.C.,37,30,W,False
+1,52,2014-08-25,League,Bengaluru,Dabang Delhi K.C.,Puneri Paltan,45,22,W,False
+1,52,2014-08-25,League,Bengaluru,Puneri Paltan,Dabang Delhi K.C.,22,45,L,False
+1,53,2014-08-25,League,Bengaluru,Bengaluru Bulls,Patna Pirates,31,33,L,True
+1,53,2014-08-25,League,Bengaluru,Patna Pirates,Bengaluru Bulls,33,31,W,False
+1,54,2014-08-26,League,Bengaluru,Bengaluru Bulls,Telugu Titans,27,26,W,True
+1,54,2014-08-26,League,Bengaluru,Telugu Titans,Bengaluru Bulls,26,27,L,False
+1,55,2014-08-27,League,Bengaluru,Puneri Paltan,U Mumba,35,36,L,False
+1,55,2014-08-27,League,Bengaluru,U Mumba,Puneri Paltan,36,35,W,False
+1,56,2014-08-27,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,30,29,W,True
+1,56,2014-08-27,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,29,30,L,False
+1,57,2014-08-29,Semi Final,Mumbai,Jaipur Pink Panthers,Patna Pirates,38,18,W,False
+1,57,2014-08-29,Semi Final,Mumbai,Patna Pirates,Jaipur Pink Panthers,18,38,L,False
+1,58,2014-08-29,Semi Final,Mumbai,Bengaluru Bulls,U Mumba,23,27,L,False
+1,58,2014-08-29,Semi Final,Mumbai,U Mumba,Bengaluru Bulls,27,23,W,True
+1,59,2014-08-31,Super Playoffs,Mumbai,Bengaluru Bulls,Patna Pirates,22,29,L,False
+1,59,2014-08-31,Super Playoffs,Mumbai,Patna Pirates,Bengaluru Bulls,29,22,W,False
+1,60,2014-08-31,Final,Mumbai,Jaipur Pink Panthers,U Mumba,35,24,W,False
+1,60,2014-08-31,Final,Mumbai,U Mumba,Jaipur Pink Panthers,24,35,L,True
+2,62,2015-07-18,League,Mumbai,Jaipur Pink Panthers,U Mumba,28,29,L,False
+2,62,2015-07-18,League,Mumbai,U Mumba,Jaipur Pink Panthers,29,28,W,True
+2,63,2015-07-18,League,Mumbai,Bengal Warriors,Bengaluru Bulls,25,33,L,False
+2,63,2015-07-18,League,Mumbai,Bengaluru Bulls,Bengal Warriors,33,25,W,False
+2,64,2015-07-19,League,Mumbai,Dabang Delhi K.C.,Telugu Titans,27,36,L,False
+2,64,2015-07-19,League,Mumbai,Telugu Titans,Dabang Delhi K.C.,36,27,W,False
+2,65,2015-07-19,League,Mumbai,Bengaluru Bulls,U Mumba,23,36,L,False
+2,65,2015-07-19,League,Mumbai,U Mumba,Bengaluru Bulls,36,23,W,True
+2,66,2015-07-20,League,Mumbai,Puneri Paltan,Telugu Titans,24,45,L,False
+2,66,2015-07-20,League,Mumbai,Telugu Titans,Puneri Paltan,45,24,W,False
+2,67,2015-07-20,League,Mumbai,Patna Pirates,U Mumba,20,25,L,False
+2,67,2015-07-20,League,Mumbai,U Mumba,Patna Pirates,25,20,W,True
+2,68,2015-07-21,League,Mumbai,Puneri Paltan,U Mumba,21,28,L,False
+2,68,2015-07-21,League,Mumbai,U Mumba,Puneri Paltan,28,21,W,True
+2,69,2015-07-22,League,Kolkata,Bengal Warriors,Jaipur Pink Panthers,28,26,W,True
+2,69,2015-07-22,League,Kolkata,Jaipur Pink Panthers,Bengal Warriors,26,28,L,False
+2,70,2015-07-22,League,Kolkata,Bengaluru Bulls,Patna Pirates,31,26,W,False
+2,70,2015-07-22,League,Kolkata,Patna Pirates,Bengaluru Bulls,26,31,L,False
+2,71,2015-07-23,League,Kolkata,Bengal Warriors,Telugu Titans,30,32,L,True
+2,71,2015-07-23,League,Kolkata,Telugu Titans,Bengal Warriors,32,30,W,False
+2,72,2015-07-24,League,Kolkata,Dabang Delhi K.C.,Puneri Paltan,38,37,W,False
+2,72,2015-07-24,League,Kolkata,Puneri Paltan,Dabang Delhi K.C.,37,38,L,False
+2,73,2015-07-24,League,Kolkata,Bengal Warriors,U Mumba,25,29,L,True
+2,73,2015-07-24,League,Kolkata,U Mumba,Bengal Warriors,29,25,W,False
+2,74,2015-07-25,League,Kolkata,Bengaluru Bulls,Puneri Paltan,31,26,W,False
+2,74,2015-07-25,League,Kolkata,Puneri Paltan,Bengaluru Bulls,26,31,L,False
+2,75,2015-07-25,League,Kolkata,Bengal Warriors,Dabang Delhi K.C.,21,32,L,True
+2,75,2015-07-25,League,Kolkata,Dabang Delhi K.C.,Bengal Warriors,32,21,W,False
+2,76,2015-07-26,League,Jaipur,Jaipur Pink Panthers,Patna Pirates,23,29,L,True
+2,76,2015-07-26,League,Jaipur,Patna Pirates,Jaipur Pink Panthers,29,23,W,False
+2,77,2015-07-26,League,Jaipur,Telugu Titans,U Mumba,26,27,L,False
+2,77,2015-07-26,League,Jaipur,U Mumba,Telugu Titans,27,26,W,False
+2,78,2015-07-27,League,Jaipur,Bengaluru Bulls,Dabang Delhi K.C.,33,18,W,False
+2,78,2015-07-27,League,Jaipur,Dabang Delhi K.C.,Bengaluru Bulls,18,33,L,False
+2,79,2015-07-27,League,Jaipur,Jaipur Pink Panthers,Telugu Titans,22,33,L,True
+2,79,2015-07-27,League,Jaipur,Telugu Titans,Jaipur Pink Panthers,33,22,W,False
+2,80,2015-07-28,League,Jaipur,Bengaluru Bulls,Jaipur Pink Panthers,23,36,L,False
+2,80,2015-07-28,League,Jaipur,Jaipur Pink Panthers,Bengaluru Bulls,36,23,W,True
+2,81,2015-07-29,League,Jaipur,Bengal Warriors,Puneri Paltan,29,33,L,False
+2,81,2015-07-29,League,Jaipur,Puneri Paltan,Bengal Warriors,33,29,W,False
+2,82,2015-07-29,League,Jaipur,Dabang Delhi K.C.,Jaipur Pink Panthers,35,27,W,False
+2,82,2015-07-29,League,Jaipur,Jaipur Pink Panthers,Dabang Delhi K.C.,27,35,L,True
+2,83,2015-07-30,League,Patna,Patna Pirates,Telugu Titans,22,34,L,True
+2,83,2015-07-30,League,Patna,Telugu Titans,Patna Pirates,34,22,W,False
+2,84,2015-07-31,League,Patna,Bengaluru Bulls,Telugu Titans,35,21,W,False
+2,84,2015-07-31,League,Patna,Telugu Titans,Bengaluru Bulls,21,35,L,False
+2,85,2015-07-31,League,Patna,Dabang Delhi K.C.,Patna Pirates,22,39,L,False
+2,85,2015-07-31,League,Patna,Patna Pirates,Dabang Delhi K.C.,39,22,W,True
+2,86,2015-08-01,League,Patna,Dabang Delhi K.C.,U Mumba,22,27,L,False
+2,86,2015-08-01,League,Patna,U Mumba,Dabang Delhi K.C.,27,22,W,False
+2,87,2015-08-01,League,Patna,Patna Pirates,Puneri Paltan,32,28,W,True
+2,87,2015-08-01,League,Patna,Puneri Paltan,Patna Pirates,28,32,L,False
+2,88,2015-08-02,League,Patna,Jaipur Pink Panthers,Puneri Paltan,35,29,W,False
+2,88,2015-08-02,League,Patna,Puneri Paltan,Jaipur Pink Panthers,29,35,L,False
+2,89,2015-08-02,League,Patna,Bengal Warriors,Patna Pirates,20,20,T,False
+2,89,2015-08-02,League,Patna,Patna Pirates,Bengal Warriors,20,20,T,True
+2,90,2015-08-04,League,Hyderabad,Jaipur Pink Panthers,Telugu Titans,39,39,T,False
+2,90,2015-08-04,League,Hyderabad,Telugu Titans,Jaipur Pink Panthers,39,39,T,True
+2,91,2015-08-04,League,Hyderabad,Dabang Delhi K.C.,U Mumba,25,29,L,False
+2,91,2015-08-04,League,Hyderabad,U Mumba,Dabang Delhi K.C.,29,25,W,False
+2,92,2015-08-05,League,Hyderabad,Bengal Warriors,Telugu Titans,28,44,L,False
+2,92,2015-08-05,League,Hyderabad,Telugu Titans,Bengal Warriors,44,28,W,True
+2,93,2015-08-06,League,Hyderabad,Bengal Warriors,Bengaluru Bulls,22,33,L,False
+2,93,2015-08-06,League,Hyderabad,Bengaluru Bulls,Bengal Warriors,33,22,W,False
+2,94,2015-08-06,League,Hyderabad,Patna Pirates,Telugu Titans,32,54,L,False
+2,94,2015-08-06,League,Hyderabad,Telugu Titans,Patna Pirates,54,32,W,True
+2,95,2015-08-07,League,Hyderabad,Jaipur Pink Panthers,U Mumba,35,25,W,False
+2,95,2015-08-07,League,Hyderabad,U Mumba,Jaipur Pink Panthers,25,35,L,False
+2,96,2015-08-07,League,Hyderabad,Puneri Paltan,Telugu Titans,29,29,T,False
+2,96,2015-08-07,League,Hyderabad,Telugu Titans,Puneri Paltan,29,29,T,True
+2,97,2015-08-08,League,Delhi,Bengal Warriors,Dabang Delhi K.C.,20,17,W,False
+2,97,2015-08-08,League,Delhi,Dabang Delhi K.C.,Bengal Warriors,17,20,L,True
+2,98,2015-08-08,League,Delhi,Bengaluru Bulls,Patna Pirates,28,30,L,False
+2,98,2015-08-08,League,Delhi,Patna Pirates,Bengaluru Bulls,30,28,W,False
+2,99,2015-08-09,League,Delhi,Bengal Warriors,U Mumba,17,31,L,False
+2,99,2015-08-09,League,Delhi,U Mumba,Bengal Warriors,31,17,W,False
+2,100,2015-08-09,League,Delhi,Dabang Delhi K.C.,Patna Pirates,45,26,W,True
+2,100,2015-08-09,League,Delhi,Patna Pirates,Dabang Delhi K.C.,26,45,L,False
+2,101,2015-08-10,League,Delhi,Dabang Delhi K.C.,Jaipur Pink Panthers,21,51,L,True
+2,101,2015-08-10,League,Delhi,Jaipur Pink Panthers,Dabang Delhi K.C.,51,21,W,False
+2,102,2015-08-11,League,Delhi,Jaipur Pink Panthers,Puneri Paltan,31,18,W,False
+2,102,2015-08-11,League,Delhi,Puneri Paltan,Jaipur Pink Panthers,18,31,L,False
+2,103,2015-08-11,League,Delhi,Dabang Delhi K.C.,Telugu Titans,45,45,T,True
+2,103,2015-08-11,League,Delhi,Telugu Titans,Dabang Delhi K.C.,45,45,T,False
+2,104,2015-08-12,League,Bengaluru,Bengaluru Bulls,U Mumba,29,36,L,True
+2,104,2015-08-12,League,Bengaluru,U Mumba,Bengaluru Bulls,36,29,W,False
+2,105,2015-08-13,League,Bengaluru,Bengal Warriors,Puneri Paltan,31,28,W,False
+2,105,2015-08-13,League,Bengaluru,Puneri Paltan,Bengal Warriors,28,31,L,False
+2,106,2015-08-13,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,25,27,L,True
+2,106,2015-08-13,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,27,25,W,False
+2,107,2015-08-14,League,Bengaluru,Bengal Warriors,Patna Pirates,32,34,L,False
+2,107,2015-08-14,League,Bengaluru,Patna Pirates,Bengal Warriors,34,32,W,False
+2,108,2015-08-14,League,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,40,21,W,True
+2,108,2015-08-14,League,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,21,40,L,False
+2,109,2015-08-15,League,Bengaluru,Patna Pirates,U Mumba,27,32,L,False
+2,109,2015-08-15,League,Bengaluru,U Mumba,Patna Pirates,32,27,W,False
+2,110,2015-08-15,League,Bengaluru,Bengaluru Bulls,Telugu Titans,43,29,W,True
+2,110,2015-08-15,League,Bengaluru,Telugu Titans,Bengaluru Bulls,29,43,L,False
+2,111,2015-08-16,League,Pune,Dabang Delhi K.C.,Puneri Paltan,28,33,L,False
+2,111,2015-08-16,League,Pune,Puneri Paltan,Dabang Delhi K.C.,33,28,W,True
+2,112,2015-08-16,League,Pune,Bengal Warriors,Jaipur Pink Panthers,39,38,W,False
+2,112,2015-08-16,League,Pune,Jaipur Pink Panthers,Bengal Warriors,38,39,L,False
+2,113,2015-08-17,League,Pune,Puneri Paltan,U Mumba,34,39,L,True
+2,113,2015-08-17,League,Pune,U Mumba,Puneri Paltan,39,34,W,False
+2,114,2015-08-18,League,Pune,Telugu Titans,U Mumba,46,25,W,False
+2,114,2015-08-18,League,Pune,U Mumba,Telugu Titans,25,46,L,False
+2,115,2015-08-18,League,Pune,Patna Pirates,Puneri Paltan,38,21,W,False
+2,115,2015-08-18,League,Pune,Puneri Paltan,Patna Pirates,21,38,L,True
+2,116,2015-08-19,League,Pune,Jaipur Pink Panthers,Patna Pirates,24,26,L,False
+2,116,2015-08-19,League,Pune,Patna Pirates,Jaipur Pink Panthers,26,24,W,False
+2,117,2015-08-19,League,Pune,Bengaluru Bulls,Puneri Paltan,31,30,W,False
+2,117,2015-08-19,League,Pune,Puneri Paltan,Bengaluru Bulls,30,31,L,True
+2,118,2015-08-21,Semi Final,Mumbai,Bengaluru Bulls,Telugu Titans,39,38,W,False
+2,118,2015-08-21,Semi Final,Mumbai,Telugu Titans,Bengaluru Bulls,38,39,L,False
+2,119,2015-08-21,Semi Final,Mumbai,Patna Pirates,U Mumba,18,35,L,False
+2,119,2015-08-21,Semi Final,Mumbai,U Mumba,Patna Pirates,35,18,W,True
+2,120,2015-08-23,Super Playoffs,Mumbai,Patna Pirates,Telugu Titans,26,34,L,False
+2,120,2015-08-23,Super Playoffs,Mumbai,Telugu Titans,Patna Pirates,34,26,W,False
+2,121,2015-08-23,Final,Mumbai,Bengaluru Bulls,U Mumba,30,36,L,False
+2,121,2015-08-23,Final,Mumbai,U Mumba,Bengaluru Bulls,36,30,W,True
+3,122,2016-01-30,League,Visakhapatnam,Telugu Titans,U Mumba,25,27,L,True
+3,122,2016-01-30,League,Visakhapatnam,U Mumba,Telugu Titans,27,25,W,False
+3,123,2016-01-30,League,Visakhapatnam,Bengaluru Bulls,Dabang Delhi K.C.,35,29,W,False
+3,123,2016-01-30,League,Visakhapatnam,Dabang Delhi K.C.,Bengaluru Bulls,29,35,L,False
+3,124,2016-01-31,League,Visakhapatnam,Jaipur Pink Panthers,U Mumba,27,18,W,False
+3,124,2016-01-31,League,Visakhapatnam,U Mumba,Jaipur Pink Panthers,18,27,L,False
+3,125,2016-01-31,League,Visakhapatnam,Puneri Paltan,Telugu Titans,26,27,L,False
+3,125,2016-01-31,League,Visakhapatnam,Telugu Titans,Puneri Paltan,27,26,W,True
+3,126,2016-02-01,League,Visakhapatnam,Jaipur Pink Panthers,Patna Pirates,28,29,L,False
+3,126,2016-02-01,League,Visakhapatnam,Patna Pirates,Jaipur Pink Panthers,29,28,W,False
+3,127,2016-02-01,League,Visakhapatnam,Dabang Delhi K.C.,Telugu Titans,34,45,L,False
+3,127,2016-02-01,League,Visakhapatnam,Telugu Titans,Dabang Delhi K.C.,45,34,W,True
+3,128,2016-02-02,League,Visakhapatnam,Bengal Warriors,Telugu Titans,25,17,W,False
+3,128,2016-02-02,League,Visakhapatnam,Telugu Titans,Bengal Warriors,17,25,L,True
+3,129,2016-02-03,League,Bengaluru,Bengaluru Bulls,Patna Pirates,24,33,L,True
+3,129,2016-02-03,League,Bengaluru,Patna Pirates,Bengaluru Bulls,33,24,W,False
+3,130,2016-02-03,League,Bengaluru,Dabang Delhi K.C.,Puneri Paltan,20,38,L,False
+3,130,2016-02-03,League,Bengaluru,Puneri Paltan,Dabang Delhi K.C.,38,20,W,False
+3,131,2016-02-04,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,34,24,W,False
+3,131,2016-02-04,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,24,34,L,True
+3,132,2016-02-05,League,Bengaluru,Dabang Delhi K.C.,U Mumba,17,30,L,False
+3,132,2016-02-05,League,Bengaluru,U Mumba,Dabang Delhi K.C.,30,17,W,False
+3,133,2016-02-05,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,36,26,W,True
+3,133,2016-02-05,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,26,36,L,False
+3,134,2016-02-06,League,Bengaluru,Patna Pirates,U Mumba,40,26,W,False
+3,134,2016-02-06,League,Bengaluru,U Mumba,Patna Pirates,26,40,L,False
+3,135,2016-02-06,League,Bengaluru,Bengaluru Bulls,Telugu Titans,26,35,L,True
+3,135,2016-02-06,League,Bengaluru,Telugu Titans,Bengaluru Bulls,35,26,W,False
+3,136,2016-02-07,League,Kolkata,Bengal Warriors,Puneri Paltan,33,28,W,True
+3,136,2016-02-07,League,Kolkata,Puneri Paltan,Bengal Warriors,28,33,L,False
+3,137,2016-02-07,League,Kolkata,Dabang Delhi K.C.,Jaipur Pink Panthers,34,39,L,False
+3,137,2016-02-07,League,Kolkata,Jaipur Pink Panthers,Dabang Delhi K.C.,39,34,W,False
+3,138,2016-02-08,League,Kolkata,Patna Pirates,Telugu Titans,29,25,W,False
+3,138,2016-02-08,League,Kolkata,Telugu Titans,Patna Pirates,25,29,L,False
+3,139,2016-02-08,League,Kolkata,Bengal Warriors,Dabang Delhi K.C.,34,17,W,True
+3,139,2016-02-08,League,Kolkata,Dabang Delhi K.C.,Bengal Warriors,17,34,L,False
+3,140,2016-02-09,League,Kolkata,Bengal Warriors,Patna Pirates,31,36,L,True
+3,140,2016-02-09,League,Kolkata,Patna Pirates,Bengal Warriors,36,31,W,False
+3,141,2016-02-10,League,Kolkata,Bengaluru Bulls,U Mumba,28,29,L,False
+3,141,2016-02-10,League,Kolkata,U Mumba,Bengaluru Bulls,29,28,W,False
+3,142,2016-02-10,League,Kolkata,Bengal Warriors,Jaipur Pink Panthers,34,20,W,True
+3,142,2016-02-10,League,Kolkata,Jaipur Pink Panthers,Bengal Warriors,20,34,L,False
+3,143,2016-02-11,League,Pune,Patna Pirates,Puneri Paltan,30,30,T,False
+3,143,2016-02-11,League,Pune,Puneri Paltan,Patna Pirates,30,30,T,True
+3,144,2016-02-12,League,Pune,Dabang Delhi K.C.,Patna Pirates,34,47,L,False
+3,144,2016-02-12,League,Pune,Patna Pirates,Dabang Delhi K.C.,47,34,W,False
+3,145,2016-02-12,League,Pune,Jaipur Pink Panthers,Puneri Paltan,32,32,T,False
+3,145,2016-02-12,League,Pune,Puneri Paltan,Jaipur Pink Panthers,32,32,T,True
+3,146,2016-02-13,League,Pune,Jaipur Pink Panthers,Telugu Titans,25,27,L,False
+3,146,2016-02-13,League,Pune,Telugu Titans,Jaipur Pink Panthers,27,25,W,False
+3,147,2016-02-13,League,Pune,Puneri Paltan,U Mumba,27,29,L,True
+3,147,2016-02-13,League,Pune,U Mumba,Puneri Paltan,29,27,W,False
+3,148,2016-02-14,League,Pune,Bengal Warriors,U Mumba,21,32,L,False
+3,148,2016-02-14,League,Pune,U Mumba,Bengal Warriors,32,21,W,False
+3,149,2016-02-14,League,Pune,Bengaluru Bulls,Puneri Paltan,27,29,L,False
+3,149,2016-02-14,League,Pune,Puneri Paltan,Bengaluru Bulls,29,27,W,True
+3,150,2016-02-16,League,Patna,Bengal Warriors,Patna Pirates,27,32,L,False
+3,150,2016-02-16,League,Patna,Patna Pirates,Bengal Warriors,32,27,W,True
+3,151,2016-02-16,League,Patna,Jaipur Pink Panthers,Telugu Titans,35,26,W,False
+3,151,2016-02-16,League,Patna,Telugu Titans,Jaipur Pink Panthers,26,35,L,False
+3,152,2016-02-17,League,Patna,Bengaluru Bulls,Patna Pirates,32,36,L,False
+3,152,2016-02-17,League,Patna,Patna Pirates,Bengaluru Bulls,36,32,W,True
+3,153,2016-02-18,League,Patna,Bengaluru Bulls,Dabang Delhi K.C.,21,35,L,False
+3,153,2016-02-18,League,Patna,Dabang Delhi K.C.,Bengaluru Bulls,35,21,W,False
+3,154,2016-02-18,League,Patna,Patna Pirates,Puneri Paltan,28,28,T,True
+3,154,2016-02-18,League,Patna,Puneri Paltan,Patna Pirates,28,28,T,False
+3,155,2016-02-19,League,Patna,Bengal Warriors,Telugu Titans,32,28,W,False
+3,155,2016-02-19,League,Patna,Telugu Titans,Bengal Warriors,28,32,L,False
+3,156,2016-02-19,League,Patna,Patna Pirates,U Mumba,28,34,L,True
+3,156,2016-02-19,League,Patna,U Mumba,Patna Pirates,34,28,W,False
+3,157,2016-02-20,League,Jaipur,Bengaluru Bulls,Jaipur Pink Panthers,21,30,L,False
+3,157,2016-02-20,League,Jaipur,Jaipur Pink Panthers,Bengaluru Bulls,30,21,W,True
+3,158,2016-02-20,League,Jaipur,Dabang Delhi K.C.,Puneri Paltan,22,32,L,False
+3,158,2016-02-20,League,Jaipur,Puneri Paltan,Dabang Delhi K.C.,32,22,W,False
+3,159,2016-02-21,League,Jaipur,Bengaluru Bulls,Telugu Titans,22,40,L,False
+3,159,2016-02-21,League,Jaipur,Telugu Titans,Bengaluru Bulls,40,22,W,False
+3,160,2016-02-21,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,18,33,L,True
+3,160,2016-02-21,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,33,18,W,False
+3,161,2016-02-22,League,Jaipur,Bengal Warriors,Jaipur Pink Panthers,34,18,W,False
+3,161,2016-02-22,League,Jaipur,Jaipur Pink Panthers,Bengal Warriors,18,34,L,True
+3,162,2016-02-23,League,Jaipur,Bengal Warriors,U Mumba,17,30,L,False
+3,162,2016-02-23,League,Jaipur,U Mumba,Bengal Warriors,30,17,W,False
+3,163,2016-02-23,League,Jaipur,Jaipur Pink Panthers,Patna Pirates,24,47,L,True
+3,163,2016-02-23,League,Jaipur,Patna Pirates,Jaipur Pink Panthers,47,24,W,False
+3,164,2016-02-24,League,Delhi,Dabang Delhi K.C.,Telugu Titans,36,44,L,True
+3,164,2016-02-24,League,Delhi,Telugu Titans,Dabang Delhi K.C.,44,36,W,False
+3,165,2016-02-25,League,Delhi,Bengaluru Bulls,U Mumba,18,39,L,False
+3,165,2016-02-25,League,Delhi,U Mumba,Bengaluru Bulls,39,18,W,False
+3,166,2016-02-25,League,Delhi,Dabang Delhi K.C.,Patna Pirates,34,67,L,True
+3,166,2016-02-25,League,Delhi,Patna Pirates,Dabang Delhi K.C.,67,34,W,False
+3,167,2016-02-26,League,Delhi,Puneri Paltan,Telugu Titans,41,24,W,False
+3,167,2016-02-26,League,Delhi,Telugu Titans,Puneri Paltan,24,41,L,False
+3,168,2016-02-26,League,Delhi,Dabang Delhi K.C.,Jaipur Pink Panthers,21,21,T,True
+3,168,2016-02-26,League,Delhi,Jaipur Pink Panthers,Dabang Delhi K.C.,21,21,T,False
+3,169,2016-02-27,League,Delhi,Bengaluru Bulls,Puneri Paltan,27,44,L,False
+3,169,2016-02-27,League,Delhi,Puneri Paltan,Bengaluru Bulls,44,27,W,False
+3,170,2016-02-27,League,Delhi,Bengal Warriors,Dabang Delhi K.C.,37,31,W,False
+3,170,2016-02-27,League,Delhi,Dabang Delhi K.C.,Bengal Warriors,31,37,L,True
+3,171,2016-02-28,League,Mumbai,Jaipur Pink Panthers,U Mumba,21,35,L,False
+3,171,2016-02-28,League,Mumbai,U Mumba,Jaipur Pink Panthers,35,21,W,True
+3,172,2016-02-28,League,Mumbai,Patna Pirates,Telugu Titans,41,42,L,False
+3,172,2016-02-28,League,Mumbai,Telugu Titans,Patna Pirates,42,41,W,False
+3,173,2016-02-29,League,Mumbai,Puneri Paltan,U Mumba,27,30,L,False
+3,173,2016-02-29,League,Mumbai,U Mumba,Puneri Paltan,30,27,W,True
+3,174,2016-03-01,League,Mumbai,Bengal Warriors,Bengaluru Bulls,26,22,W,False
+3,174,2016-03-01,League,Mumbai,Bengaluru Bulls,Bengal Warriors,22,26,L,False
+3,175,2016-03-01,League,Mumbai,Telugu Titans,U Mumba,22,38,L,False
+3,175,2016-03-01,League,Mumbai,U Mumba,Telugu Titans,38,22,W,True
+3,176,2016-03-02,League,Mumbai,Bengal Warriors,Puneri Paltan,19,43,L,False
+3,176,2016-03-02,League,Mumbai,Puneri Paltan,Bengal Warriors,43,19,W,False
+3,177,2016-03-02,League,Mumbai,Dabang Delhi K.C.,U Mumba,20,36,L,False
+3,177,2016-03-02,League,Mumbai,U Mumba,Dabang Delhi K.C.,36,20,W,True
+3,178,2016-03-04,Semi Final,Unknown,Patna Pirates,Puneri Paltan,40,21,W,False
+3,178,2016-03-04,Semi Final,Unknown,Puneri Paltan,Patna Pirates,21,40,L,False
+3,179,2016-03-04,Semi Final,Unknown,Bengal Warriors,U Mumba,29,41,L,False
+3,179,2016-03-04,Semi Final,Unknown,U Mumba,Bengal Warriors,41,29,W,False
+3,180,2016-03-05,Super Playoffs,Unknown,Bengal Warriors,Puneri Paltan,27,31,L,False
+3,180,2016-03-05,Super Playoffs,Unknown,Puneri Paltan,Bengal Warriors,31,27,W,False
+3,181,2016-03-05,Final,Unknown,Patna Pirates,U Mumba,31,28,W,False
+3,181,2016-03-05,Final,Unknown,U Mumba,Patna Pirates,28,31,L,False
+4,182,2016-06-25,League,Mumbai,Puneri Paltan,Telugu Titans,28,24,W,False
+4,182,2016-06-25,League,Mumbai,Telugu Titans,Puneri Paltan,24,28,L,False
+4,183,2016-06-25,League,Mumbai,Jaipur Pink Panthers,U Mumba,34,36,L,False
+4,183,2016-06-25,League,Mumbai,U Mumba,Jaipur Pink Panthers,36,34,W,True
+4,184,2016-06-26,League,Mumbai,Bengal Warriors,Bengaluru Bulls,23,24,L,False
+4,184,2016-06-26,League,Mumbai,Bengaluru Bulls,Bengal Warriors,24,23,W,False
+4,185,2016-06-26,League,Mumbai,Puneri Paltan,U Mumba,41,19,W,False
+4,185,2016-06-26,League,Mumbai,U Mumba,Puneri Paltan,19,41,L,True
+4,186,2016-06-27,League,Mumbai,Bengal Warriors,Dabang Delhi K.C.,31,23,W,False
+4,186,2016-06-27,League,Mumbai,Dabang Delhi K.C.,Bengal Warriors,23,31,L,False
+4,187,2016-06-27,League,Mumbai,Patna Pirates,Puneri Paltan,30,24,W,False
+4,187,2016-06-27,League,Mumbai,Puneri Paltan,Patna Pirates,24,30,L,False
+4,188,2016-06-28,League,Mumbai,Dabang Delhi K.C.,Puneri Paltan,27,27,T,False
+4,188,2016-06-28,League,Mumbai,Puneri Paltan,Dabang Delhi K.C.,27,27,T,False
+4,189,2016-06-29,League,Jaipur,Jaipur Pink Panthers,Telugu Titans,28,24,W,True
+4,189,2016-06-29,League,Jaipur,Telugu Titans,Jaipur Pink Panthers,24,28,L,False
+4,190,2016-06-29,League,Jaipur,Patna Pirates,U Mumba,36,34,W,False
+4,190,2016-06-29,League,Jaipur,U Mumba,Patna Pirates,34,36,L,False
+4,191,2016-06-30,League,Jaipur,Bengaluru Bulls,Jaipur Pink Panthers,28,28,T,False
+4,191,2016-06-30,League,Jaipur,Jaipur Pink Panthers,Bengaluru Bulls,28,28,T,True
+4,192,2016-07-01,League,Jaipur,Dabang Delhi K.C.,U Mumba,25,27,L,False
+4,192,2016-07-01,League,Jaipur,U Mumba,Dabang Delhi K.C.,27,25,W,False
+4,193,2016-07-01,League,Jaipur,Bengal Warriors,Jaipur Pink Panthers,33,36,L,False
+4,193,2016-07-01,League,Jaipur,Jaipur Pink Panthers,Bengal Warriors,36,33,W,True
+4,194,2016-07-02,League,Jaipur,Bengaluru Bulls,Dabang Delhi K.C.,24,32,L,False
+4,194,2016-07-02,League,Jaipur,Dabang Delhi K.C.,Bengaluru Bulls,32,24,W,False
+4,195,2016-07-02,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,28,33,L,True
+4,195,2016-07-02,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,33,28,W,False
+4,196,2016-07-03,League,Hyderabad,Patna Pirates,Telugu Titans,35,33,W,False
+4,196,2016-07-03,League,Hyderabad,Telugu Titans,Patna Pirates,33,35,L,True
+4,197,2016-07-03,League,Hyderabad,Bengal Warriors,U Mumba,18,26,L,False
+4,197,2016-07-03,League,Hyderabad,U Mumba,Bengal Warriors,26,18,W,False
+4,198,2016-07-04,League,Hyderabad,Bengaluru Bulls,Puneri Paltan,29,27,W,False
+4,198,2016-07-04,League,Hyderabad,Puneri Paltan,Bengaluru Bulls,27,29,L,False
+4,199,2016-07-04,League,Hyderabad,Bengal Warriors,Telugu Titans,18,35,L,False
+4,199,2016-07-04,League,Hyderabad,Telugu Titans,Bengal Warriors,35,18,W,True
+4,200,2016-07-05,League,Hyderabad,Bengaluru Bulls,Telugu Titans,30,28,W,False
+4,200,2016-07-05,League,Hyderabad,Telugu Titans,Bengaluru Bulls,28,30,L,True
+4,201,2016-07-06,League,Hyderabad,Dabang Delhi K.C.,Jaipur Pink Panthers,26,51,L,False
+4,201,2016-07-06,League,Hyderabad,Jaipur Pink Panthers,Dabang Delhi K.C.,51,26,W,False
+4,202,2016-07-06,League,Hyderabad,Telugu Titans,U Mumba,35,30,W,True
+4,202,2016-07-06,League,Hyderabad,U Mumba,Telugu Titans,30,35,L,False
+4,203,2016-07-07,League,Patna,Bengaluru Bulls,Patna Pirates,25,31,L,False
+4,203,2016-07-07,League,Patna,Patna Pirates,Bengaluru Bulls,31,25,W,True
+4,204,2016-07-08,League,Patna,Bengaluru Bulls,U Mumba,23,24,L,False
+4,204,2016-07-08,League,Patna,U Mumba,Bengaluru Bulls,24,23,W,False
+4,205,2016-07-08,League,Patna,Bengal Warriors,Patna Pirates,21,35,L,False
+4,205,2016-07-08,League,Patna,Patna Pirates,Bengal Warriors,35,21,W,True
+4,206,2016-07-09,League,Patna,Bengal Warriors,Puneri Paltan,31,38,L,False
+4,206,2016-07-09,League,Patna,Puneri Paltan,Bengal Warriors,38,31,W,False
+4,207,2016-07-09,League,Patna,Dabang Delhi K.C.,Patna Pirates,33,15,W,False
+4,207,2016-07-09,League,Patna,Patna Pirates,Dabang Delhi K.C.,15,33,L,True
+4,208,2016-07-10,League,Patna,Dabang Delhi K.C.,Telugu Titans,23,28,L,False
+4,208,2016-07-10,League,Patna,Telugu Titans,Dabang Delhi K.C.,28,23,W,False
+4,209,2016-07-10,League,Patna,Jaipur Pink Panthers,Patna Pirates,26,21,W,False
+4,209,2016-07-10,League,Patna,Patna Pirates,Jaipur Pink Panthers,21,26,L,True
+4,210,2016-07-12,League,Bengaluru,Bengaluru Bulls,Telugu Titans,24,32,L,True
+4,210,2016-07-12,League,Bengaluru,Telugu Titans,Bengaluru Bulls,32,24,W,False
+4,211,2016-07-12,League,Bengaluru,Bengal Warriors,Puneri Paltan,34,34,T,False
+4,211,2016-07-12,League,Bengaluru,Puneri Paltan,Bengal Warriors,34,34,T,False
+4,212,2016-07-13,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,22,24,L,True
+4,212,2016-07-13,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,24,22,W,False
+4,213,2016-07-14,League,Bengaluru,Jaipur Pink Panthers,U Mumba,23,29,L,False
+4,213,2016-07-14,League,Bengaluru,U Mumba,Jaipur Pink Panthers,29,23,W,False
+4,214,2016-07-14,League,Bengaluru,Bengaluru Bulls,Patna Pirates,23,38,L,True
+4,214,2016-07-14,League,Bengaluru,Patna Pirates,Bengaluru Bulls,38,23,W,False
+4,215,2016-07-15,League,Bengaluru,Puneri Paltan,Telugu Titans,29,32,L,False
+4,215,2016-07-15,League,Bengaluru,Telugu Titans,Puneri Paltan,32,29,W,False
+4,216,2016-07-15,League,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,20,40,L,True
+4,216,2016-07-15,League,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,40,20,W,False
+4,217,2016-07-16,League,Kolkata,Bengal Warriors,Jaipur Pink Panthers,32,25,W,True
+4,217,2016-07-16,League,Kolkata,Jaipur Pink Panthers,Bengal Warriors,25,32,L,False
+4,218,2016-07-16,League,Kolkata,Patna Pirates,U Mumba,34,24,W,False
+4,218,2016-07-16,League,Kolkata,U Mumba,Patna Pirates,24,34,L,False
+4,219,2016-07-17,League,Kolkata,Jaipur Pink Panthers,Puneri Paltan,33,27,W,False
+4,219,2016-07-17,League,Kolkata,Puneri Paltan,Jaipur Pink Panthers,27,33,L,False
+4,220,2016-07-17,League,Kolkata,Bengal Warriors,Patna Pirates,27,33,L,True
+4,220,2016-07-17,League,Kolkata,Patna Pirates,Bengal Warriors,33,27,W,False
+4,221,2016-07-18,League,Kolkata,Bengal Warriors,Telugu Titans,34,34,T,True
+4,221,2016-07-18,League,Kolkata,Telugu Titans,Bengal Warriors,34,34,T,False
+4,222,2016-07-19,League,Kolkata,Dabang Delhi K.C.,Telugu Titans,28,36,L,False
+4,222,2016-07-19,League,Kolkata,Telugu Titans,Dabang Delhi K.C.,36,28,W,False
+4,223,2016-07-19,League,Kolkata,Bengal Warriors,Bengaluru Bulls,25,27,L,True
+4,223,2016-07-19,League,Kolkata,Bengaluru Bulls,Bengal Warriors,27,25,W,False
+4,224,2016-07-20,League,Mumbai,Puneri Paltan,U Mumba,31,34,L,False
+4,224,2016-07-20,League,Mumbai,U Mumba,Puneri Paltan,34,31,W,True
+4,225,2016-07-21,League,Mumbai,Dabang Delhi K.C.,Jaipur Pink Panthers,22,24,L,False
+4,225,2016-07-21,League,Mumbai,Jaipur Pink Panthers,Dabang Delhi K.C.,24,22,W,False
+4,226,2016-07-21,League,Mumbai,Telugu Titans,U Mumba,25,25,T,False
+4,226,2016-07-21,League,Mumbai,U Mumba,Telugu Titans,25,25,T,True
+4,227,2016-07-22,League,Mumbai,Jaipur Pink Panthers,Patna Pirates,29,22,W,False
+4,227,2016-07-22,League,Mumbai,Patna Pirates,Jaipur Pink Panthers,22,29,L,False
+4,228,2016-07-22,League,Mumbai,Bengal Warriors,U Mumba,31,27,W,False
+4,228,2016-07-22,League,Mumbai,U Mumba,Bengal Warriors,27,31,L,True
+4,229,2016-07-23,League,Mumbai,Patna Pirates,Puneri Paltan,31,28,W,False
+4,229,2016-07-23,League,Mumbai,Puneri Paltan,Patna Pirates,28,31,L,False
+4,230,2016-07-23,League,Mumbai,Bengaluru Bulls,U Mumba,28,27,W,False
+4,230,2016-07-23,League,Mumbai,U Mumba,Bengaluru Bulls,27,28,L,True
+4,231,2016-07-24,League,Delhi,Bengal Warriors,Dabang Delhi K.C.,20,41,L,False
+4,231,2016-07-24,League,Delhi,Dabang Delhi K.C.,Bengal Warriors,41,20,W,True
+4,232,2016-07-24,League,Delhi,Jaipur Pink Panthers,Telugu Titans,23,35,L,False
+4,232,2016-07-24,League,Delhi,Telugu Titans,Jaipur Pink Panthers,35,23,W,False
+4,233,2016-07-25,League,Delhi,Dabang Delhi K.C.,Patna Pirates,31,32,L,True
+4,233,2016-07-25,League,Delhi,Patna Pirates,Dabang Delhi K.C.,32,31,W,False
+4,234,2016-07-26,League,Delhi,Patna Pirates,Telugu Titans,25,46,L,False
+4,234,2016-07-26,League,Delhi,Telugu Titans,Patna Pirates,46,25,W,False
+4,235,2016-07-26,League,Delhi,Dabang Delhi K.C.,Puneri Paltan,34,39,L,True
+4,235,2016-07-26,League,Delhi,Puneri Paltan,Dabang Delhi K.C.,39,34,W,False
+4,236,2016-07-27,League,Delhi,Bengaluru Bulls,Puneri Paltan,33,36,L,False
+4,236,2016-07-27,League,Delhi,Puneri Paltan,Bengaluru Bulls,36,33,W,False
+4,237,2016-07-27,League,Delhi,Dabang Delhi K.C.,U Mumba,34,38,L,True
+4,237,2016-07-27,League,Delhi,U Mumba,Dabang Delhi K.C.,38,34,W,False
+4,238,2016-07-29,Semi Final,Hyderabad,Patna Pirates,Puneri Paltan,37,33,W,False
+4,238,2016-07-29,Semi Final,Hyderabad,Puneri Paltan,Patna Pirates,33,37,L,False
+4,239,2016-07-29,Semi Final,Hyderabad,Jaipur Pink Panthers,Telugu Titans,34,24,W,False
+4,239,2016-07-29,Semi Final,Hyderabad,Telugu Titans,Jaipur Pink Panthers,24,34,L,True
+4,240,2016-07-31,Super Playoffs,Hyderabad,Puneri Paltan,Telugu Titans,40,35,W,False
+4,240,2016-07-31,Super Playoffs,Hyderabad,Telugu Titans,Puneri Paltan,35,40,L,True
+4,241,2016-07-31,Final,Hyderabad,Jaipur Pink Panthers,Patna Pirates,29,37,L,False
+4,241,2016-07-31,Final,Hyderabad,Patna Pirates,Jaipur Pink Panthers,37,29,W,False
+5,286,2017-07-28,League,Hyderabad,Tamil Thalaivas,Telugu Titans,27,32,L,False
+5,286,2017-07-28,League,Hyderabad,Telugu Titans,Tamil Thalaivas,32,27,W,True
+5,287,2017-07-28,League,Hyderabad,Puneri Paltan,U Mumba,33,21,W,False
+5,287,2017-07-28,League,Hyderabad,U Mumba,Puneri Paltan,21,33,L,False
+5,288,2017-07-29,League,Hyderabad,Dabang Delhi K.C.,Jaipur Pink Panthers,30,26,W,False
+5,288,2017-07-29,League,Hyderabad,Jaipur Pink Panthers,Dabang Delhi K.C.,26,30,L,False
+5,289,2017-07-29,League,Hyderabad,Patna Pirates,Telugu Titans,35,29,W,False
+5,289,2017-07-29,League,Hyderabad,Telugu Titans,Patna Pirates,29,35,L,True
+5,290,2017-07-30,League,Hyderabad,Haryana Steelers,U Mumba,28,29,L,False
+5,290,2017-07-30,League,Hyderabad,U Mumba,Haryana Steelers,29,28,W,False
+5,291,2017-07-30,League,Hyderabad,Bengaluru Bulls,Telugu Titans,31,21,W,False
+5,291,2017-07-30,League,Hyderabad,Telugu Titans,Bengaluru Bulls,21,31,L,True
+5,292,2017-08-01,League,Hyderabad,Dabang Delhi K.C.,Gujarat Giants,20,26,L,False
+5,292,2017-08-01,League,Hyderabad,Gujarat Giants,Dabang Delhi K.C.,26,20,W,False
+5,293,2017-08-01,League,Hyderabad,Telugu Titans,U.P. Yoddha,18,31,L,True
+5,293,2017-08-01,League,Hyderabad,U.P. Yoddha,Telugu Titans,31,18,W,False
+5,294,2017-08-02,League,Hyderabad,Gujarat Giants,Haryana Steelers,27,27,T,False
+5,294,2017-08-02,League,Hyderabad,Haryana Steelers,Gujarat Giants,27,27,T,False
+5,295,2017-08-02,League,Hyderabad,Bengal Warriors,Telugu Titans,30,24,W,False
+5,295,2017-08-02,League,Hyderabad,Telugu Titans,Bengal Warriors,24,30,L,True
+5,296,2017-08-03,League,Hyderabad,Patna Pirates,Telugu Titans,43,36,W,False
+5,296,2017-08-03,League,Hyderabad,Telugu Titans,Patna Pirates,36,43,L,True
+5,297,2017-08-04,League,Nagpur,Bengaluru Bulls,Tamil Thalaivas,32,31,W,True
+5,297,2017-08-04,League,Nagpur,Tamil Thalaivas,Bengaluru Bulls,31,32,L,False
+5,298,2017-08-04,League,Nagpur,Dabang Delhi K.C.,Puneri Paltan,21,26,L,False
+5,298,2017-08-04,League,Nagpur,Puneri Paltan,Dabang Delhi K.C.,26,21,W,False
+5,299,2017-08-05,League,Nagpur,Dabang Delhi K.C.,U Mumba,22,36,L,False
+5,299,2017-08-05,League,Nagpur,U Mumba,Dabang Delhi K.C.,36,22,W,False
+5,300,2017-08-05,League,Nagpur,Bengaluru Bulls,U.P. Yoddha,27,32,L,True
+5,300,2017-08-05,League,Nagpur,U.P. Yoddha,Bengaluru Bulls,32,27,W,False
+5,301,2017-08-06,League,Nagpur,Bengal Warriors,U.P. Yoddha,40,20,W,False
+5,301,2017-08-06,League,Nagpur,U.P. Yoddha,Bengal Warriors,20,40,L,False
+5,302,2017-08-06,League,Nagpur,Bengaluru Bulls,Patna Pirates,32,46,L,True
+5,302,2017-08-06,League,Nagpur,Patna Pirates,Bengaluru Bulls,46,32,W,False
+5,303,2017-08-08,League,Nagpur,Gujarat Giants,Haryana Steelers,20,32,L,False
+5,303,2017-08-08,League,Nagpur,Haryana Steelers,Gujarat Giants,32,20,W,False
+5,304,2017-08-08,League,Nagpur,Bengaluru Bulls,Telugu Titans,21,21,T,True
+5,304,2017-08-08,League,Nagpur,Telugu Titans,Bengaluru Bulls,21,21,T,False
+5,305,2017-08-09,League,Nagpur,Bengal Warriors,Bengaluru Bulls,25,31,L,False
+5,305,2017-08-09,League,Nagpur,Bengaluru Bulls,Bengal Warriors,31,25,W,True
+5,306,2017-08-10,League,Nagpur,Jaipur Pink Panthers,Puneri Paltan,30,28,W,False
+5,306,2017-08-10,League,Nagpur,Puneri Paltan,Jaipur Pink Panthers,28,30,L,False
+5,307,2017-08-10,League,Nagpur,Bengaluru Bulls,Tamil Thalaivas,24,29,L,True
+5,307,2017-08-10,League,Nagpur,Tamil Thalaivas,Bengaluru Bulls,29,24,W,False
+5,308,2017-08-11,League,Ahmedabad,Gujarat Giants,U Mumba,39,21,W,True
+5,308,2017-08-11,League,Ahmedabad,U Mumba,Gujarat Giants,21,39,L,False
+5,309,2017-08-12,League,Ahmedabad,Telugu Titans,U.P. Yoddha,32,39,L,False
+5,309,2017-08-12,League,Ahmedabad,U.P. Yoddha,Telugu Titans,39,32,W,False
+5,310,2017-08-12,League,Ahmedabad,Dabang Delhi K.C.,Gujarat Giants,25,29,L,False
+5,310,2017-08-12,League,Ahmedabad,Gujarat Giants,Dabang Delhi K.C.,29,25,W,True
+5,311,2017-08-13,League,Ahmedabad,Patna Pirates,U.P. Yoddha,27,27,T,False
+5,311,2017-08-13,League,Ahmedabad,U.P. Yoddha,Patna Pirates,27,27,T,False
+5,312,2017-08-13,League,Ahmedabad,Gujarat Giants,Jaipur Pink Panthers,27,20,W,True
+5,312,2017-08-13,League,Ahmedabad,Jaipur Pink Panthers,Gujarat Giants,20,27,L,False
+5,313,2017-08-15,League,Ahmedabad,Bengal Warriors,Puneri Paltan,17,34,L,False
+5,313,2017-08-15,League,Ahmedabad,Puneri Paltan,Bengal Warriors,34,17,W,False
+5,314,2017-08-15,League,Ahmedabad,Bengaluru Bulls,Gujarat Giants,24,27,L,False
+5,314,2017-08-15,League,Ahmedabad,Gujarat Giants,Bengaluru Bulls,27,24,W,True
+5,315,2017-08-16,League,Ahmedabad,Haryana Steelers,Tamil Thalaivas,25,25,T,False
+5,315,2017-08-16,League,Ahmedabad,Tamil Thalaivas,Haryana Steelers,25,25,T,False
+5,316,2017-08-16,League,Ahmedabad,Gujarat Giants,Telugu Titans,29,19,W,True
+5,316,2017-08-16,League,Ahmedabad,Telugu Titans,Gujarat Giants,19,29,L,False
+5,317,2017-08-17,League,Ahmedabad,Dabang Delhi K.C.,Tamil Thalaivas,30,29,W,False
+5,317,2017-08-17,League,Ahmedabad,Tamil Thalaivas,Dabang Delhi K.C.,29,30,L,False
+5,318,2017-08-17,League,Ahmedabad,Bengal Warriors,Gujarat Giants,26,26,T,False
+5,318,2017-08-17,League,Ahmedabad,Gujarat Giants,Bengal Warriors,26,26,T,True
+5,319,2017-08-18,League,Lucknow,U Mumba,U.P. Yoddha,37,34,W,False
+5,319,2017-08-18,League,Lucknow,U.P. Yoddha,U Mumba,34,37,L,True
+5,320,2017-08-18,League,Lucknow,Bengaluru Bulls,Jaipur Pink Panthers,28,30,L,False
+5,320,2017-08-18,League,Lucknow,Jaipur Pink Panthers,Bengaluru Bulls,30,28,W,False
+5,321,2017-08-19,League,Lucknow,Telugu Titans,U Mumba,37,32,W,False
+5,321,2017-08-19,League,Lucknow,U Mumba,Telugu Titans,32,37,L,False
+5,322,2017-08-19,League,Lucknow,Haryana Steelers,U.P. Yoddha,36,29,W,False
+5,322,2017-08-19,League,Lucknow,U.P. Yoddha,Haryana Steelers,29,36,L,True
+5,323,2017-08-20,League,Lucknow,Patna Pirates,Puneri Paltan,42,47,L,False
+5,323,2017-08-20,League,Lucknow,Puneri Paltan,Patna Pirates,47,42,W,False
+5,324,2017-08-20,League,Lucknow,Jaipur Pink Panthers,U.P. Yoddha,24,22,W,False
+5,324,2017-08-20,League,Lucknow,U.P. Yoddha,Jaipur Pink Panthers,22,24,L,True
+5,325,2017-08-22,League,Lucknow,Gujarat Giants,Puneri Paltan,35,21,W,False
+5,325,2017-08-22,League,Lucknow,Puneri Paltan,Gujarat Giants,21,35,L,False
+5,326,2017-08-22,League,Lucknow,Bengal Warriors,U.P. Yoddha,32,31,W,False
+5,326,2017-08-22,League,Lucknow,U.P. Yoddha,Bengal Warriors,31,32,L,True
+5,327,2017-08-23,League,Lucknow,Dabang Delhi K.C.,Haryana Steelers,25,27,L,False
+5,327,2017-08-23,League,Lucknow,Haryana Steelers,Dabang Delhi K.C.,27,25,W,False
+5,328,2017-08-23,League,Lucknow,Tamil Thalaivas,U.P. Yoddha,33,33,T,False
+5,328,2017-08-23,League,Lucknow,U.P. Yoddha,Tamil Thalaivas,33,33,T,True
+5,329,2017-08-24,League,Lucknow,Telugu Titans,U.P. Yoddha,23,25,L,False
+5,329,2017-08-24,League,Lucknow,U.P. Yoddha,Telugu Titans,25,23,W,True
+5,330,2017-08-25,League,Mumbai,Jaipur Pink Panthers,U Mumba,39,36,W,False
+5,330,2017-08-25,League,Mumbai,U Mumba,Jaipur Pink Panthers,36,39,L,True
+5,331,2017-08-25,League,Mumbai,Bengal Warriors,Patna Pirates,36,36,T,False
+5,331,2017-08-25,League,Mumbai,Patna Pirates,Bengal Warriors,36,36,T,False
+5,332,2017-08-26,League,Mumbai,Patna Pirates,Tamil Thalaivas,35,24,W,False
+5,332,2017-08-26,League,Mumbai,Tamil Thalaivas,Patna Pirates,24,35,L,False
+5,333,2017-08-26,League,Mumbai,Puneri Paltan,U Mumba,26,24,W,False
+5,333,2017-08-26,League,Mumbai,U Mumba,Puneri Paltan,24,26,L,True
+5,334,2017-08-27,League,Mumbai,Bengal Warriors,Bengaluru Bulls,32,26,W,False
+5,334,2017-08-27,League,Mumbai,Bengaluru Bulls,Bengal Warriors,26,32,L,False
+5,335,2017-08-27,League,Mumbai,Dabang Delhi K.C.,U Mumba,33,32,W,False
+5,335,2017-08-27,League,Mumbai,U Mumba,Dabang Delhi K.C.,32,33,L,True
+5,336,2017-10-17,League,Pune,Bengaluru Bulls,U.P. Yoddha,64,24,W,False
+5,336,2017-10-17,League,Pune,U.P. Yoddha,Bengaluru Bulls,24,64,L,False
+5,337,2017-09-20,League,Unknown,Gujarat Giants,U Mumba,45,23,W,False
+5,337,2017-09-20,League,Unknown,U Mumba,Gujarat Giants,23,45,L,False
+5,338,2017-08-30,League,Mumbai,Haryana Steelers,U Mumba,32,38,L,False
+5,338,2017-08-30,League,Mumbai,U Mumba,Haryana Steelers,38,32,W,True
+5,339,2017-08-31,League,Mumbai,Tamil Thalaivas,Telugu Titans,28,33,L,False
+5,339,2017-08-31,League,Mumbai,Telugu Titans,Tamil Thalaivas,33,28,W,False
+5,340,2017-08-31,League,Mumbai,Jaipur Pink Panthers,U Mumba,32,36,L,False
+5,340,2017-08-31,League,Mumbai,U Mumba,Jaipur Pink Panthers,36,32,W,True
+5,341,2017-09-01,League,Kolkata,Bengal Warriors,Patna Pirates,41,38,W,True
+5,341,2017-09-01,League,Kolkata,Patna Pirates,Bengal Warriors,38,41,L,False
+5,342,2017-09-02,League,Kolkata,Gujarat Giants,Haryana Steelers,36,42,L,False
+5,342,2017-09-02,League,Kolkata,Haryana Steelers,Gujarat Giants,42,36,W,False
+5,343,2017-09-02,League,Kolkata,Bengal Warriors,U.P. Yoddha,26,26,T,True
+5,343,2017-09-02,League,Kolkata,U.P. Yoddha,Bengal Warriors,26,26,T,False
+5,344,2017-09-03,League,Kolkata,Gujarat Giants,Jaipur Pink Panthers,25,31,L,False
+5,344,2017-09-03,League,Kolkata,Jaipur Pink Panthers,Gujarat Giants,31,25,W,False
+5,345,2017-09-03,League,Kolkata,Bengal Warriors,Tamil Thalaivas,29,25,W,True
+5,345,2017-09-03,League,Kolkata,Tamil Thalaivas,Bengal Warriors,25,29,L,False
+5,346,2017-09-05,League,Kolkata,Jaipur Pink Panthers,Patna Pirates,21,47,L,False
+5,346,2017-09-05,League,Kolkata,Patna Pirates,Jaipur Pink Panthers,47,21,W,False
+5,347,2017-09-05,League,Kolkata,Bengal Warriors,Haryana Steelers,29,36,L,True
+5,347,2017-09-05,League,Kolkata,Haryana Steelers,Bengal Warriors,36,29,W,False
+5,348,2017-09-06,League,Kolkata,Bengaluru Bulls,Dabang Delhi K.C.,30,38,L,False
+5,348,2017-09-06,League,Kolkata,Dabang Delhi K.C.,Bengaluru Bulls,38,30,W,False
+5,349,2017-09-06,League,Kolkata,Bengal Warriors,U Mumba,31,37,L,True
+5,349,2017-09-06,League,Kolkata,U Mumba,Bengal Warriors,37,31,W,False
+5,350,2017-09-07,League,Kolkata,Puneri Paltan,Telugu Titans,42,37,W,False
+5,350,2017-09-07,League,Kolkata,Telugu Titans,Puneri Paltan,37,42,L,False
+5,351,2017-09-07,League,Kolkata,Bengal Warriors,Dabang Delhi K.C.,31,31,T,True
+5,351,2017-09-07,League,Kolkata,Dabang Delhi K.C.,Bengal Warriors,31,31,T,False
+5,352,2017-09-08,League,Sonepat,Haryana Steelers,Patna Pirates,41,41,T,True
+5,352,2017-09-08,League,Sonepat,Patna Pirates,Haryana Steelers,41,41,T,False
+5,353,2017-09-08,League,Sonepat,Gujarat Giants,U.P. Yoddha,30,30,T,False
+5,353,2017-09-08,League,Sonepat,U.P. Yoddha,Gujarat Giants,30,30,T,False
+5,354,2017-09-09,League,Sonepat,Patna Pirates,U Mumba,41,51,L,False
+5,354,2017-09-09,League,Sonepat,U Mumba,Patna Pirates,51,41,W,False
+5,355,2017-09-09,League,Sonepat,Bengaluru Bulls,Haryana Steelers,31,38,L,False
+5,355,2017-09-09,League,Sonepat,Haryana Steelers,Bengaluru Bulls,38,31,W,True
+5,356,2017-09-10,League,Sonepat,Bengaluru Bulls,Puneri Paltan,24,20,W,False
+5,356,2017-09-10,League,Sonepat,Puneri Paltan,Bengaluru Bulls,20,24,L,False
+5,357,2017-09-10,League,Sonepat,Haryana Steelers,Telugu Titans,19,37,L,True
+5,357,2017-09-10,League,Sonepat,Telugu Titans,Haryana Steelers,37,19,W,False
+5,358,2017-09-12,League,Sonepat,Bengal Warriors,Telugu Titans,32,31,W,False
+5,358,2017-09-12,League,Sonepat,Telugu Titans,Bengal Warriors,31,32,L,False
+5,359,2017-09-12,League,Sonepat,Dabang Delhi K.C.,Haryana Steelers,24,27,L,False
+5,359,2017-09-12,League,Sonepat,Haryana Steelers,Dabang Delhi K.C.,27,24,W,True
+5,360,2017-09-13,League,Sonepat,Tamil Thalaivas,U.P. Yoddha,34,33,W,False
+5,360,2017-09-13,League,Sonepat,U.P. Yoddha,Tamil Thalaivas,33,34,L,False
+5,361,2017-09-13,League,Sonepat,Haryana Steelers,Puneri Paltan,22,38,L,True
+5,361,2017-09-13,League,Sonepat,Puneri Paltan,Haryana Steelers,38,22,W,False
+5,362,2017-09-14,League,Sonepat,Haryana Steelers,Jaipur Pink Panthers,27,27,T,True
+5,362,2017-09-14,League,Sonepat,Jaipur Pink Panthers,Haryana Steelers,27,27,T,False
+5,363,2017-09-15,League,Unknown,Patna Pirates,Telugu Titans,46,30,W,False
+5,363,2017-09-15,League,Unknown,Telugu Titans,Patna Pirates,30,46,L,False
+5,364,2017-09-15,League,Unknown,Gujarat Giants,U Mumba,39,28,W,False
+5,364,2017-09-15,League,Unknown,U Mumba,Gujarat Giants,28,39,L,False
+5,365,2017-09-16,League,Unknown,Bengaluru Bulls,Telugu Titans,26,26,T,False
+5,365,2017-09-16,League,Unknown,Telugu Titans,Bengaluru Bulls,26,26,T,False
+5,366,2017-09-16,League,Unknown,Patna Pirates,U.P. Yoddha,45,42,W,False
+5,366,2017-09-16,League,Unknown,U.P. Yoddha,Patna Pirates,42,45,L,False
+5,367,2017-09-17,League,Unknown,Dabang Delhi K.C.,Jaipur Pink Panthers,25,36,L,False
+5,367,2017-09-17,League,Unknown,Jaipur Pink Panthers,Dabang Delhi K.C.,36,25,W,False
+5,368,2017-09-17,League,Unknown,Bengal Warriors,Patna Pirates,37,37,T,False
+5,368,2017-09-17,League,Unknown,Patna Pirates,Bengal Warriors,37,37,T,False
+5,369,2017-09-19,League,Unknown,Haryana Steelers,Puneri Paltan,25,37,L,False
+5,369,2017-09-19,League,Unknown,Puneri Paltan,Haryana Steelers,37,25,W,False
+5,370,2017-09-19,League,Unknown,Bengaluru Bulls,Patna Pirates,32,36,L,False
+5,370,2017-09-19,League,Unknown,Patna Pirates,Bengaluru Bulls,36,32,W,False
+5,371,2017-09-20,League,Unknown,Patna Pirates,Tamil Thalaivas,41,39,W,False
+5,371,2017-09-20,League,Unknown,Tamil Thalaivas,Patna Pirates,39,41,L,False
+5,372,2017-09-21,League,Unknown,Haryana Steelers,Jaipur Pink Panthers,30,26,W,False
+5,372,2017-09-21,League,Unknown,Jaipur Pink Panthers,Haryana Steelers,26,30,L,False
+5,373,2017-09-21,League,Unknown,Patna Pirates,U.P. Yoddha,41,46,L,False
+5,373,2017-09-21,League,Unknown,U.P. Yoddha,Patna Pirates,46,41,W,False
+5,374,2017-09-22,League,Delhi,Dabang Delhi K.C.,U Mumba,28,30,L,True
+5,374,2017-09-22,League,Delhi,U Mumba,Dabang Delhi K.C.,30,28,W,False
+5,375,2017-09-23,League,Delhi,Bengal Warriors,Bengaluru Bulls,33,29,W,False
+5,375,2017-09-23,League,Delhi,Bengaluru Bulls,Bengal Warriors,29,33,L,False
+5,376,2017-09-23,League,Delhi,Dabang Delhi K.C.,Puneri Paltan,29,34,L,True
+5,376,2017-09-23,League,Delhi,Puneri Paltan,Dabang Delhi K.C.,34,29,W,False
+5,377,2017-09-24,League,Delhi,Bengal Warriors,Tamil Thalaivas,32,33,L,False
+5,377,2017-09-24,League,Delhi,Tamil Thalaivas,Bengal Warriors,33,32,W,False
+5,378,2017-09-24,League,Delhi,Dabang Delhi K.C.,Haryana Steelers,24,42,L,True
+5,378,2017-09-24,League,Delhi,Haryana Steelers,Dabang Delhi K.C.,42,24,W,False
+5,379,2017-09-26,League,Delhi,Gujarat Giants,Tamil Thalaivas,34,35,L,False
+5,379,2017-09-26,League,Delhi,Tamil Thalaivas,Gujarat Giants,35,34,W,False
+5,380,2017-09-26,League,Delhi,Dabang Delhi K.C.,Patna Pirates,34,36,L,True
+5,380,2017-09-26,League,Delhi,Patna Pirates,Dabang Delhi K.C.,36,34,W,False
+5,381,2017-09-27,League,Delhi,Jaipur Pink Panthers,Telugu Titans,34,41,L,False
+5,381,2017-09-27,League,Delhi,Telugu Titans,Jaipur Pink Panthers,41,34,W,False
+5,382,2017-09-27,League,Delhi,Dabang Delhi K.C.,U.P. Yoddha,16,45,L,True
+5,382,2017-09-27,League,Delhi,U.P. Yoddha,Dabang Delhi K.C.,45,16,W,False
+5,383,2017-09-28,League,Delhi,Bengaluru Bulls,U Mumba,30,42,L,False
+5,383,2017-09-28,League,Delhi,U Mumba,Bengaluru Bulls,42,30,W,False
+5,384,2017-09-28,League,Delhi,Dabang Delhi K.C.,Telugu Titans,22,44,L,True
+5,384,2017-09-28,League,Delhi,Telugu Titans,Dabang Delhi K.C.,44,22,W,False
+5,385,2017-09-29,League,Chennai,Puneri Paltan,Tamil Thalaivas,33,20,W,False
+5,385,2017-09-29,League,Chennai,Tamil Thalaivas,Puneri Paltan,20,33,L,True
+5,386,2017-09-29,League,Chennai,Gujarat Giants,Patna Pirates,30,29,W,False
+5,386,2017-09-29,League,Chennai,Patna Pirates,Gujarat Giants,29,30,L,False
+5,387,2017-09-30,League,Chennai,Puneri Paltan,U.P. Yoddha,34,33,W,False
+5,387,2017-09-30,League,Chennai,U.P. Yoddha,Puneri Paltan,33,34,L,False
+5,388,2017-09-30,League,Chennai,Jaipur Pink Panthers,Tamil Thalaivas,27,26,W,False
+5,388,2017-09-30,League,Chennai,Tamil Thalaivas,Jaipur Pink Panthers,26,27,L,True
+5,389,2017-10-01,League,Chennai,Bengal Warriors,Jaipur Pink Panthers,32,31,W,False
+5,389,2017-10-01,League,Chennai,Jaipur Pink Panthers,Bengal Warriors,31,32,L,False
+5,390,2017-10-01,League,Chennai,Tamil Thalaivas,U Mumba,30,33,L,True
+5,390,2017-10-01,League,Chennai,U Mumba,Tamil Thalaivas,33,30,W,False
+5,391,2017-10-03,League,Chennai,Dabang Delhi K.C.,Gujarat Giants,22,42,L,False
+5,391,2017-10-03,League,Chennai,Gujarat Giants,Dabang Delhi K.C.,42,22,W,False
+5,392,2017-10-03,League,Chennai,Tamil Thalaivas,Telugu Titans,37,58,L,True
+5,392,2017-10-03,League,Chennai,Telugu Titans,Tamil Thalaivas,58,37,W,False
+5,393,2017-10-04,League,Chennai,Haryana Steelers,U Mumba,41,30,W,False
+5,393,2017-10-04,League,Chennai,U Mumba,Haryana Steelers,30,41,L,False
+5,394,2017-10-04,League,Chennai,Tamil Thalaivas,U.P. Yoddha,33,37,L,True
+5,394,2017-10-04,League,Chennai,U.P. Yoddha,Tamil Thalaivas,37,33,W,False
+5,395,2017-10-05,League,Chennai,Bengaluru Bulls,Tamil Thalaivas,45,35,W,False
+5,395,2017-10-05,League,Chennai,Tamil Thalaivas,Bengaluru Bulls,35,45,L,True
+5,396,2017-10-06,League,Jaipur,Gujarat Giants,Jaipur Pink Panthers,29,23,W,False
+5,396,2017-10-06,League,Jaipur,Jaipur Pink Panthers,Gujarat Giants,23,29,L,True
+5,397,2017-10-06,League,Jaipur,Bengal Warriors,Puneri Paltan,25,19,W,False
+5,397,2017-10-06,League,Jaipur,Puneri Paltan,Bengal Warriors,19,25,L,False
+5,398,2017-10-07,League,Jaipur,Haryana Steelers,Telugu Titans,32,30,W,False
+5,398,2017-10-07,League,Jaipur,Telugu Titans,Haryana Steelers,30,32,L,False
+5,399,2017-10-07,League,Jaipur,Jaipur Pink Panthers,U Mumba,36,32,W,True
+5,399,2017-10-07,League,Jaipur,U Mumba,Jaipur Pink Panthers,32,36,L,False
+5,400,2017-10-08,League,Jaipur,Gujarat Giants,Patna Pirates,33,29,W,False
+5,400,2017-10-08,League,Jaipur,Patna Pirates,Gujarat Giants,29,33,L,False
+5,401,2017-10-08,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,30,38,L,True
+5,401,2017-10-08,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,38,30,W,False
+5,402,2017-10-10,League,Jaipur,Tamil Thalaivas,U Mumba,38,35,W,False
+5,402,2017-10-10,League,Jaipur,U Mumba,Tamil Thalaivas,35,38,L,False
+5,403,2017-10-10,League,Jaipur,Dabang Delhi K.C.,Jaipur Pink Panthers,35,34,W,False
+5,403,2017-10-10,League,Jaipur,Jaipur Pink Panthers,Dabang Delhi K.C.,34,35,L,True
+5,404,2017-10-11,League,Jaipur,Bengaluru Bulls,Dabang Delhi K.C.,35,32,W,False
+5,404,2017-10-11,League,Jaipur,Dabang Delhi K.C.,Bengaluru Bulls,32,35,L,False
+5,405,2017-10-11,League,Jaipur,Haryana Steelers,Jaipur Pink Panthers,37,27,W,False
+5,405,2017-10-11,League,Jaipur,Jaipur Pink Panthers,Haryana Steelers,27,37,L,True
+5,406,2017-10-12,League,Jaipur,Jaipur Pink Panthers,U.P. Yoddha,32,53,L,True
+5,406,2017-10-12,League,Jaipur,U.P. Yoddha,Jaipur Pink Panthers,53,32,W,False
+5,407,2017-10-13,League,Pune,Gujarat Giants,Puneri Paltan,44,20,W,False
+5,407,2017-10-13,League,Pune,Puneri Paltan,Gujarat Giants,20,44,L,True
+5,408,2017-10-13,League,Pune,Bengal Warriors,Tamil Thalaivas,34,30,W,False
+5,408,2017-10-13,League,Pune,Tamil Thalaivas,Bengal Warriors,30,34,L,False
+5,409,2017-10-14,League,Pune,Patna Pirates,Tamil Thalaivas,37,40,L,False
+5,409,2017-10-14,League,Pune,Tamil Thalaivas,Patna Pirates,40,37,W,False
+5,410,2017-10-14,League,Pune,Puneri Paltan,U Mumba,43,24,W,True
+5,410,2017-10-14,League,Pune,U Mumba,Puneri Paltan,24,43,L,False
+5,411,2017-10-15,League,Pune,Bengaluru Bulls,U.P. Yoddha,38,32,W,False
+5,411,2017-10-15,League,Pune,U.P. Yoddha,Bengaluru Bulls,32,38,L,False
+5,412,2017-10-15,League,Pune,Dabang Delhi K.C.,Puneri Paltan,31,34,L,False
+5,412,2017-10-15,League,Pune,Puneri Paltan,Dabang Delhi K.C.,34,31,W,True
+5,413,2017-10-17,League,Pune,Haryana Steelers,Puneri Paltan,31,27,W,False
+5,413,2017-10-17,League,Pune,Puneri Paltan,Haryana Steelers,27,31,L,True
+5,414,2017-10-18,League,Pune,Bengaluru Bulls,Patna Pirates,29,29,T,False
+5,414,2017-10-18,League,Pune,Patna Pirates,Bengaluru Bulls,29,29,T,False
+5,415,2017-10-18,League,Pune,Jaipur Pink Panthers,Puneri Paltan,15,38,L,False
+5,415,2017-10-18,League,Pune,Puneri Paltan,Jaipur Pink Panthers,38,15,W,True
+5,416,2017-10-20,League,Pune,Bengal Warriors,Telugu Titans,37,37,T,False
+5,416,2017-10-20,League,Pune,Telugu Titans,Bengal Warriors,37,37,T,False
+5,417,2017-10-20,League,Pune,Gujarat Giants,Puneri Paltan,23,22,W,False
+5,417,2017-10-20,League,Pune,Puneri Paltan,Gujarat Giants,22,23,L,True
+5,418,2017-10-23,Playoffs,Mumbai,Puneri Paltan,U.P. Yoddha,40,38,W,False
+5,418,2017-10-23,Playoffs,Mumbai,U.P. Yoddha,Puneri Paltan,38,40,L,False
+5,419,2017-10-23,Playoffs,Mumbai,Haryana Steelers,Patna Pirates,30,69,L,False
+5,419,2017-10-23,Playoffs,Mumbai,Patna Pirates,Haryana Steelers,69,30,W,False
+5,420,2017-10-24,Playoffs,Mumbai,Bengal Warriors,Gujarat Giants,17,42,L,False
+5,420,2017-10-24,Playoffs,Mumbai,Gujarat Giants,Bengal Warriors,42,17,W,False
+5,421,2017-10-24,Playoffs,Mumbai,Patna Pirates,Puneri Paltan,42,32,W,False
+5,421,2017-10-24,Playoffs,Mumbai,Puneri Paltan,Patna Pirates,32,42,L,False
+5,422,2017-10-26,Playoffs,Chennai,Bengal Warriors,Patna Pirates,44,47,L,False
+5,422,2017-10-26,Playoffs,Chennai,Patna Pirates,Bengal Warriors,47,44,W,False
+5,423,2017-10-28,Final,Chennai,Gujarat Giants,Patna Pirates,38,55,L,False
+5,423,2017-10-28,Final,Chennai,Patna Pirates,Gujarat Giants,55,38,W,False
+6,625,2018-10-07,League,Chennai,Patna Pirates,Tamil Thalaivas,26,42,L,False
+6,625,2018-10-07,League,Chennai,Tamil Thalaivas,Patna Pirates,42,26,W,True
+6,626,2018-10-07,League,Chennai,Puneri Paltan,U Mumba,32,32,T,False
+6,626,2018-10-07,League,Chennai,U Mumba,Puneri Paltan,32,32,T,False
+6,627,2018-10-08,League,Chennai,Haryana Steelers,Puneri Paltan,22,34,L,False
+6,627,2018-10-08,League,Chennai,Puneri Paltan,Haryana Steelers,34,22,W,False
+6,628,2018-10-08,League,Chennai,Tamil Thalaivas,U.P. Yoddha,32,37,L,True
+6,628,2018-10-08,League,Chennai,U.P. Yoddha,Tamil Thalaivas,37,32,W,False
+6,629,2018-10-09,League,Chennai,Dabang Delhi K.C.,Gujarat Giants,32,32,T,False
+6,629,2018-10-09,League,Chennai,Gujarat Giants,Dabang Delhi K.C.,32,32,T,False
+6,630,2018-10-09,League,Chennai,Tamil Thalaivas,Telugu Titans,28,33,L,True
+6,630,2018-10-09,League,Chennai,Telugu Titans,Tamil Thalaivas,33,28,W,False
+6,631,2018-10-10,League,Chennai,Jaipur Pink Panthers,U Mumba,32,39,L,False
+6,631,2018-10-10,League,Chennai,U Mumba,Jaipur Pink Panthers,39,32,W,False
+6,632,2018-10-10,League,Chennai,Bengaluru Bulls,Tamil Thalaivas,48,37,W,False
+6,632,2018-10-10,League,Chennai,Tamil Thalaivas,Bengaluru Bulls,37,48,L,True
+6,633,2018-11-11,League,Mumbai,Dabang Delhi K.C.,Jaipur Pink Panthers,40,29,W,False
+6,633,2018-11-11,League,Mumbai,Jaipur Pink Panthers,Dabang Delhi K.C.,29,40,L,False
+6,634,2018-10-11,League,Chennai,Bengal Warriors,Tamil Thalaivas,36,27,W,False
+6,634,2018-10-11,League,Chennai,Tamil Thalaivas,Bengal Warriors,27,36,L,True
+6,635,2018-11-26,League,Bengaluru,Bengaluru Bulls,U.P. Yoddha,37,27,W,True
+6,635,2018-11-26,League,Bengaluru,U.P. Yoddha,Bengaluru Bulls,27,37,L,False
+6,636,2018-10-12,League,Sonepat,Gujarat Giants,Haryana Steelers,25,32,L,False
+6,636,2018-10-12,League,Sonepat,Haryana Steelers,Gujarat Giants,32,25,W,True
+6,637,2018-10-14,League,Sonepat,Patna Pirates,U.P. Yoddha,43,37,W,False
+6,637,2018-10-14,League,Sonepat,U.P. Yoddha,Patna Pirates,37,43,L,False
+6,638,2018-10-12,League,Sonepat,Dabang Delhi K.C.,Puneri Paltan,41,37,W,False
+6,638,2018-10-12,League,Sonepat,Puneri Paltan,Dabang Delhi K.C.,37,41,L,False
+6,639,2018-10-13,League,Sonepat,Haryana Steelers,U Mumba,26,53,L,True
+6,639,2018-10-13,League,Sonepat,U Mumba,Haryana Steelers,53,26,W,False
+6,640,2018-10-13,League,Sonepat,Telugu Titans,U.P. Yoddha,34,29,W,False
+6,640,2018-10-13,League,Sonepat,U.P. Yoddha,Telugu Titans,29,34,L,False
+6,641,2018-10-14,League,Sonepat,Haryana Steelers,Puneri Paltan,27,45,L,True
+6,641,2018-10-14,League,Sonepat,Puneri Paltan,Haryana Steelers,45,27,W,False
+6,642,2018-10-16,League,Sonepat,Bengal Warriors,Telugu Titans,30,25,W,False
+6,642,2018-10-16,League,Sonepat,Telugu Titans,Bengal Warriors,25,30,L,False
+6,643,2018-10-16,League,Sonepat,Haryana Steelers,Jaipur Pink Panthers,33,36,L,True
+6,643,2018-10-16,League,Sonepat,Jaipur Pink Panthers,Haryana Steelers,36,33,W,False
+6,644,2018-10-17,League,Sonepat,Bengaluru Bulls,Tamil Thalaivas,44,35,W,False
+6,644,2018-10-17,League,Sonepat,Tamil Thalaivas,Bengaluru Bulls,35,44,L,False
+6,645,2018-10-17,League,Sonepat,Haryana Steelers,U Mumba,32,42,L,True
+6,645,2018-10-17,League,Sonepat,U Mumba,Haryana Steelers,42,32,W,False
+6,646,2018-10-18,League,Sonepat,Dabang Delhi K.C.,Haryana Steelers,31,34,L,False
+6,646,2018-10-18,League,Sonepat,Haryana Steelers,Dabang Delhi K.C.,34,31,W,True
+6,647,2018-10-18,League,Pune,Gujarat Giants,Puneri Paltan,34,28,W,False
+6,647,2018-10-18,League,Pune,Puneri Paltan,Gujarat Giants,28,34,L,True
+6,648,2018-10-19,League,Pune,Patna Pirates,Telugu Titans,31,35,L,False
+6,648,2018-10-19,League,Pune,Telugu Titans,Patna Pirates,35,31,W,False
+6,649,2018-10-19,League,Pune,Jaipur Pink Panthers,Puneri Paltan,25,29,L,False
+6,649,2018-10-19,League,Pune,Puneri Paltan,Jaipur Pink Panthers,29,25,W,True
+6,650,2018-10-20,League,Pune,Bengal Warriors,U.P. Yoddha,40,40,T,False
+6,650,2018-10-20,League,Pune,U.P. Yoddha,Bengal Warriors,40,40,T,False
+6,651,2018-10-20,League,Pune,Puneri Paltan,U Mumba,33,32,W,True
+6,651,2018-10-20,League,Pune,U Mumba,Puneri Paltan,32,33,L,False
+6,652,2018-10-21,League,Pune,Bengal Warriors,Dabang Delhi K.C.,30,39,L,False
+6,652,2018-10-21,League,Pune,Dabang Delhi K.C.,Bengal Warriors,39,30,W,False
+6,653,2018-10-21,League,Pune,Bengaluru Bulls,Puneri Paltan,25,27,L,False
+6,653,2018-10-21,League,Pune,Puneri Paltan,Bengaluru Bulls,27,25,W,True
+6,654,2018-10-23,League,Pune,Telugu Titans,U Mumba,20,41,L,False
+6,654,2018-10-23,League,Pune,U Mumba,Telugu Titans,41,20,W,False
+6,655,2018-10-23,League,Pune,Puneri Paltan,Tamil Thalaivas,31,36,L,True
+6,655,2018-10-23,League,Pune,Tamil Thalaivas,Puneri Paltan,36,31,W,False
+6,656,2018-10-24,League,Pune,Bengaluru Bulls,Haryana Steelers,42,34,W,False
+6,656,2018-10-24,League,Pune,Haryana Steelers,Bengaluru Bulls,34,42,L,False
+6,657,2018-10-24,League,Pune,Puneri Paltan,U.P. Yoddha,23,29,L,True
+6,657,2018-10-24,League,Pune,U.P. Yoddha,Puneri Paltan,29,23,W,False
+6,658,2018-10-26,League,Patna,Jaipur Pink Panthers,Patna Pirates,30,41,L,False
+6,658,2018-10-26,League,Patna,Patna Pirates,Jaipur Pink Panthers,41,30,W,True
+6,659,2018-10-26,League,Patna,Gujarat Giants,Tamil Thalaivas,36,25,W,False
+6,659,2018-10-26,League,Patna,Tamil Thalaivas,Gujarat Giants,25,36,L,False
+6,660,2018-10-27,League,Patna,Bengal Warriors,Jaipur Pink Panthers,39,28,W,False
+6,660,2018-10-27,League,Patna,Jaipur Pink Panthers,Bengal Warriors,28,39,L,False
+6,661,2018-10-27,League,Patna,Patna Pirates,U Mumba,39,40,L,True
+6,661,2018-10-27,League,Patna,U Mumba,Patna Pirates,40,39,W,False
+6,662,2018-10-28,League,Patna,Dabang Delhi K.C.,U.P. Yoddha,36,38,L,False
+6,662,2018-10-28,League,Patna,U.P. Yoddha,Dabang Delhi K.C.,38,36,W,False
+6,663,2018-10-28,League,Patna,Haryana Steelers,Patna Pirates,43,32,W,False
+6,663,2018-10-28,League,Patna,Patna Pirates,Haryana Steelers,32,43,L,True
+6,664,2018-10-30,League,Patna,Gujarat Giants,Puneri Paltan,37,27,W,False
+6,664,2018-10-30,League,Patna,Puneri Paltan,Gujarat Giants,27,37,L,False
+6,665,2018-10-30,League,Patna,Patna Pirates,Telugu Titans,32,53,L,True
+6,665,2018-10-30,League,Patna,Telugu Titans,Patna Pirates,53,32,W,False
+6,666,2018-10-31,League,Patna,Dabang Delhi K.C.,Puneri Paltan,27,31,L,False
+6,666,2018-10-31,League,Patna,Puneri Paltan,Dabang Delhi K.C.,31,27,W,False
+6,667,2018-10-31,League,Patna,Bengaluru Bulls,Patna Pirates,43,41,W,False
+6,667,2018-10-31,League,Patna,Patna Pirates,Bengaluru Bulls,41,43,L,True
+6,668,2018-11-01,League,Patna,Bengal Warriors,Patna Pirates,27,29,L,False
+6,668,2018-11-01,League,Patna,Patna Pirates,Bengal Warriors,29,27,W,True
+6,669,2018-11-02,League,Greater Noida,Tamil Thalaivas,U.P. Yoddha,46,24,W,False
+6,669,2018-11-02,League,Greater Noida,U.P. Yoddha,Tamil Thalaivas,24,46,L,True
+6,670,2018-11-02,League,Greater Noida,Gujarat Giants,Jaipur Pink Panthers,36,25,W,False
+6,670,2018-11-02,League,Greater Noida,Jaipur Pink Panthers,Gujarat Giants,25,36,L,False
+6,671,2018-11-03,League,Greater Noida,Puneri Paltan,U Mumba,22,31,L,False
+6,671,2018-11-03,League,Greater Noida,U Mumba,Puneri Paltan,31,22,W,False
+6,672,2018-11-03,League,Greater Noida,Bengaluru Bulls,U.P. Yoddha,35,29,W,False
+6,672,2018-11-03,League,Greater Noida,U.P. Yoddha,Bengaluru Bulls,29,35,L,True
+6,673,2018-11-04,League,Greater Noida,Dabang Delhi K.C.,Gujarat Giants,38,45,L,False
+6,673,2018-11-04,League,Greater Noida,Gujarat Giants,Dabang Delhi K.C.,45,38,W,False
+6,674,2018-11-04,League,Greater Noida,Bengal Warriors,U.P. Yoddha,30,30,T,False
+6,674,2018-11-04,League,Greater Noida,U.P. Yoddha,Bengal Warriors,30,30,T,True
+6,675,2018-11-06,League,Greater Noida,Haryana Steelers,Jaipur Pink Panthers,32,38,L,False
+6,675,2018-11-06,League,Greater Noida,Jaipur Pink Panthers,Haryana Steelers,38,32,W,False
+6,676,2018-11-06,League,Greater Noida,Telugu Titans,U.P. Yoddha,26,26,T,False
+6,676,2018-11-06,League,Greater Noida,U.P. Yoddha,Telugu Titans,26,26,T,True
+6,677,2018-10-11,League,Chennai,Patna Pirates,U.P. Yoddha,43,41,W,False
+6,677,2018-10-11,League,Chennai,U.P. Yoddha,Patna Pirates,41,43,L,False
+6,678,2018-11-08,League,Greater Noida,Dabang Delhi K.C.,Haryana Steelers,39,33,W,False
+6,678,2018-11-08,League,Greater Noida,Haryana Steelers,Dabang Delhi K.C.,33,39,L,False
+6,679,2018-11-08,League,Greater Noida,Bengaluru Bulls,U.P. Yoddha,37,27,W,False
+6,679,2018-11-08,League,Greater Noida,U.P. Yoddha,Bengaluru Bulls,27,37,L,True
+6,680,2018-11-09,League,Mumbai,Jaipur Pink Panthers,U Mumba,24,48,L,False
+6,680,2018-11-09,League,Mumbai,U Mumba,Jaipur Pink Panthers,48,24,W,True
+6,681,2018-11-09,League,Mumbai,Bengal Warriors,Telugu Titans,30,25,W,False
+6,681,2018-11-09,League,Mumbai,Telugu Titans,Bengal Warriors,25,30,L,False
+6,682,2018-11-10,League,Mumbai,Bengal Warriors,Patna Pirates,30,50,L,False
+6,682,2018-11-10,League,Mumbai,Patna Pirates,Bengal Warriors,50,30,W,False
+6,683,2018-11-10,League,Mumbai,Gujarat Giants,U Mumba,38,36,W,False
+6,683,2018-11-10,League,Mumbai,U Mumba,Gujarat Giants,36,38,L,True
+6,684,2018-11-11,League,Mumbai,Haryana Steelers,U Mumba,35,31,W,False
+6,684,2018-11-11,League,Mumbai,U Mumba,Haryana Steelers,31,35,L,True
+6,685,2018-11-13,League,Mumbai,Puneri Paltan,Telugu Titans,25,28,L,False
+6,685,2018-11-13,League,Mumbai,Telugu Titans,Puneri Paltan,28,25,W,False
+6,686,2018-11-13,League,Mumbai,U Mumba,U.P. Yoddha,41,24,W,True
+6,686,2018-11-13,League,Mumbai,U.P. Yoddha,U Mumba,24,41,L,False
+6,687,2018-11-14,League,Mumbai,Haryana Steelers,Tamil Thalaivas,32,32,T,False
+6,687,2018-11-14,League,Mumbai,Tamil Thalaivas,Haryana Steelers,32,32,T,False
+6,688,2018-11-14,League,Mumbai,Bengaluru Bulls,U Mumba,29,32,L,False
+6,688,2018-11-14,League,Mumbai,U Mumba,Bengaluru Bulls,32,29,W,True
+6,689,2018-11-15,League,Mumbai,Dabang Delhi K.C.,Patna Pirates,35,38,L,False
+6,689,2018-11-15,League,Mumbai,Patna Pirates,Dabang Delhi K.C.,38,35,W,False
+6,690,2018-11-15,League,Mumbai,Tamil Thalaivas,U Mumba,22,36,L,False
+6,690,2018-11-15,League,Mumbai,U Mumba,Tamil Thalaivas,36,22,W,True
+6,691,2018-11-16,League,Ahmedabad,Bengal Warriors,Gujarat Giants,23,35,L,False
+6,691,2018-11-16,League,Ahmedabad,Gujarat Giants,Bengal Warriors,35,23,W,True
+6,692,2018-11-16,League,Ahmedabad,Jaipur Pink Panthers,U.P. Yoddha,45,28,W,False
+6,692,2018-11-16,League,Ahmedabad,U.P. Yoddha,Jaipur Pink Panthers,28,45,L,False
+6,693,2018-11-17,League,Ahmedabad,Bengal Warriors,Puneri Paltan,26,22,W,False
+6,693,2018-11-17,League,Ahmedabad,Puneri Paltan,Bengal Warriors,22,26,L,False
+6,694,2018-11-17,League,Ahmedabad,Bengaluru Bulls,Gujarat Giants,30,30,T,False
+6,694,2018-11-17,League,Ahmedabad,Gujarat Giants,Bengaluru Bulls,30,30,T,True
+6,695,2018-11-18,League,Ahmedabad,Bengaluru Bulls,Jaipur Pink Panthers,45,32,W,False
+6,695,2018-11-18,League,Ahmedabad,Jaipur Pink Panthers,Bengaluru Bulls,32,45,L,False
+6,696,2018-11-18,League,Ahmedabad,Gujarat Giants,U.P. Yoddha,37,32,W,True
+6,696,2018-11-18,League,Ahmedabad,U.P. Yoddha,Gujarat Giants,32,37,L,False
+6,697,2018-11-20,League,Ahmedabad,Tamil Thalaivas,Telugu Titans,27,23,W,False
+6,697,2018-11-20,League,Ahmedabad,Telugu Titans,Tamil Thalaivas,23,27,L,False
+6,698,2018-11-20,League,Ahmedabad,Dabang Delhi K.C.,Gujarat Giants,29,26,W,False
+6,698,2018-11-20,League,Ahmedabad,Gujarat Giants,Dabang Delhi K.C.,26,29,L,True
+6,699,2018-11-21,League,Ahmedabad,Patna Pirates,Tamil Thalaivas,45,27,W,False
+6,699,2018-11-21,League,Ahmedabad,Tamil Thalaivas,Patna Pirates,27,45,L,False
+6,700,2018-11-21,League,Ahmedabad,Gujarat Giants,U Mumba,39,35,W,True
+6,700,2018-11-21,League,Ahmedabad,U Mumba,Gujarat Giants,35,39,L,False
+6,701,2018-11-22,League,Ahmedabad,Gujarat Giants,Haryana Steelers,40,31,W,True
+6,701,2018-11-22,League,Ahmedabad,Haryana Steelers,Gujarat Giants,31,40,L,False
+6,702,2018-11-23,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,33,31,W,False
+6,702,2018-11-23,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,31,33,L,True
+6,703,2018-11-23,League,Bengaluru,Jaipur Pink Panthers,Puneri Paltan,30,30,T,False
+6,703,2018-11-23,League,Bengaluru,Puneri Paltan,Jaipur Pink Panthers,30,30,T,False
+6,704,2018-11-24,League,Bengaluru,Dabang Delhi K.C.,U Mumba,23,39,L,False
+6,704,2018-11-24,League,Bengaluru,U Mumba,Dabang Delhi K.C.,39,23,W,False
+6,705,2018-11-24,League,Bengaluru,Bengaluru Bulls,Tamil Thalaivas,36,22,W,True
+6,705,2018-11-24,League,Bengaluru,Tamil Thalaivas,Bengaluru Bulls,22,36,L,False
+6,706,2018-11-25,League,Bengaluru,Bengaluru Bulls,Patna Pirates,32,35,L,True
+6,706,2018-11-25,League,Bengaluru,Patna Pirates,Bengaluru Bulls,35,32,W,False
+6,707,2018-11-25,League,Bengaluru,Dabang Delhi K.C.,Haryana Steelers,27,34,L,False
+6,707,2018-11-25,League,Bengaluru,Haryana Steelers,Dabang Delhi K.C.,34,27,W,False
+6,708,2018-11-26,League,Bengaluru,Tamil Thalaivas,Telugu Titans,31,25,W,False
+6,708,2018-11-26,League,Bengaluru,Telugu Titans,Tamil Thalaivas,25,31,L,False
+6,709,2018-11-28,League,Bengaluru,Haryana Steelers,Puneri Paltan,33,35,L,False
+6,709,2018-11-28,League,Bengaluru,Puneri Paltan,Haryana Steelers,35,33,W,False
+6,710,2018-11-28,League,Bengaluru,Bengaluru Bulls,Telugu Titans,34,26,W,True
+6,710,2018-11-28,League,Bengaluru,Telugu Titans,Bengaluru Bulls,26,34,L,False
+6,711,2018-11-29,League,Bengaluru,Gujarat Giants,Puneri Paltan,35,20,W,False
+6,711,2018-11-29,League,Bengaluru,Puneri Paltan,Gujarat Giants,20,35,L,False
+6,712,2018-11-29,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,44,37,W,False
+6,712,2018-11-29,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,37,44,L,True
+6,713,2018-11-30,League,Delhi,Dabang Delhi K.C.,Jaipur Pink Panthers,48,35,W,True
+6,713,2018-11-30,League,Delhi,Jaipur Pink Panthers,Dabang Delhi K.C.,35,48,L,False
+6,714,2018-11-30,League,Delhi,Patna Pirates,Tamil Thalaivas,35,35,T,False
+6,714,2018-11-30,League,Delhi,Tamil Thalaivas,Patna Pirates,35,35,T,False
+6,715,2018-12-01,League,Delhi,Dabang Delhi K.C.,U Mumba,34,41,L,True
+6,715,2018-12-01,League,Delhi,U Mumba,Dabang Delhi K.C.,41,34,W,False
+6,716,2018-12-02,League,Delhi,Gujarat Giants,U Mumba,26,36,L,False
+6,716,2018-12-02,League,Delhi,U Mumba,Gujarat Giants,36,26,W,False
+6,717,2018-12-02,League,Delhi,Dabang Delhi K.C.,Puneri Paltan,35,24,W,True
+6,717,2018-12-02,League,Delhi,Puneri Paltan,Dabang Delhi K.C.,24,35,L,False
+6,718,2018-12-04,League,Delhi,Gujarat Giants,Patna Pirates,45,27,W,False
+6,718,2018-12-04,League,Delhi,Patna Pirates,Gujarat Giants,27,45,L,False
+6,719,2018-12-04,League,Delhi,Dabang Delhi K.C.,Telugu Titans,34,29,W,True
+6,719,2018-12-04,League,Delhi,Telugu Titans,Dabang Delhi K.C.,29,34,L,False
+6,720,2018-12-05,League,Delhi,Bengal Warriors,Haryana Steelers,33,35,L,False
+6,720,2018-12-05,League,Delhi,Haryana Steelers,Bengal Warriors,35,33,W,False
+6,721,2018-12-05,League,Delhi,Bengaluru Bulls,Dabang Delhi K.C.,31,32,L,False
+6,721,2018-12-05,League,Delhi,Dabang Delhi K.C.,Bengaluru Bulls,32,31,W,True
+6,722,2018-12-06,League,Delhi,Haryana Steelers,U.P. Yoddha,29,30,L,False
+6,722,2018-12-06,League,Delhi,U.P. Yoddha,Haryana Steelers,30,29,W,False
+6,723,2018-12-06,League,Delhi,Dabang Delhi K.C.,Tamil Thalaivas,37,33,W,True
+6,723,2018-12-06,League,Delhi,Tamil Thalaivas,Dabang Delhi K.C.,33,37,L,False
+6,724,2018-12-07,League,Hyderabad,Gujarat Giants,Telugu Titans,29,27,W,False
+6,724,2018-12-07,League,Hyderabad,Telugu Titans,Gujarat Giants,27,29,L,True
+6,725,2018-12-07,League,Hyderabad,Patna Pirates,Puneri Paltan,53,36,W,False
+6,725,2018-12-07,League,Hyderabad,Puneri Paltan,Patna Pirates,36,53,L,False
+6,726,2018-12-08,League,Hyderabad,Bengal Warriors,U Mumba,20,31,L,False
+6,726,2018-12-08,League,Hyderabad,U Mumba,Bengal Warriors,31,20,W,False
+6,727,2018-12-08,League,Hyderabad,Jaipur Pink Panthers,Telugu Titans,26,36,L,False
+6,727,2018-12-08,League,Hyderabad,Telugu Titans,Jaipur Pink Panthers,36,26,W,True
+6,728,2018-12-09,League,Hyderabad,Jaipur Pink Panthers,Tamil Thalaivas,37,24,W,False
+6,728,2018-12-09,League,Hyderabad,Tamil Thalaivas,Jaipur Pink Panthers,24,37,L,False
+6,729,2018-12-09,League,Hyderabad,Haryana Steelers,Telugu Titans,31,35,L,False
+6,729,2018-12-09,League,Hyderabad,Telugu Titans,Haryana Steelers,35,31,W,True
+6,730,2018-12-11,League,Hyderabad,Dabang Delhi K.C.,U Mumba,19,44,L,False
+6,730,2018-12-11,League,Hyderabad,U Mumba,Dabang Delhi K.C.,44,19,W,False
+6,731,2018-12-11,League,Hyderabad,Telugu Titans,U.P. Yoddha,20,27,L,True
+6,731,2018-12-11,League,Hyderabad,U.P. Yoddha,Telugu Titans,27,20,W,False
+6,732,2018-12-12,League,Hyderabad,Gujarat Giants,Haryana Steelers,47,37,W,False
+6,732,2018-12-12,League,Hyderabad,Haryana Steelers,Gujarat Giants,37,47,L,False
+6,733,2018-12-12,League,Hyderabad,Bengaluru Bulls,Telugu Titans,37,24,W,False
+6,733,2018-12-12,League,Hyderabad,Telugu Titans,Bengaluru Bulls,24,37,L,True
+6,734,2018-12-13,League,Hyderabad,Patna Pirates,Telugu Titans,36,41,L,False
+6,734,2018-12-13,League,Hyderabad,Telugu Titans,Patna Pirates,41,36,W,True
+6,735,2018-12-14,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,36,23,W,True
+6,735,2018-12-14,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,23,36,L,False
+6,736,2018-12-14,League,Jaipur,Bengal Warriors,Tamil Thalaivas,28,21,W,False
+6,736,2018-12-14,League,Jaipur,Tamil Thalaivas,Bengal Warriors,21,28,L,False
+6,737,2018-12-15,League,Jaipur,Tamil Thalaivas,U.P. Yoddha,25,25,T,False
+6,737,2018-12-15,League,Jaipur,U.P. Yoddha,Tamil Thalaivas,25,25,T,False
+6,738,2018-12-15,League,Jaipur,Jaipur Pink Panthers,U Mumba,35,35,T,True
+6,738,2018-12-15,League,Jaipur,U Mumba,Jaipur Pink Panthers,35,35,T,False
+6,739,2018-12-16,League,Jaipur,Patna Pirates,U.P. Yoddha,31,47,L,False
+6,739,2018-12-16,League,Jaipur,U.P. Yoddha,Patna Pirates,47,31,W,False
+6,740,2018-12-16,League,Jaipur,Gujarat Giants,Jaipur Pink Panthers,34,29,W,False
+6,740,2018-12-16,League,Jaipur,Jaipur Pink Panthers,Gujarat Giants,29,34,L,True
+6,741,2018-12-18,League,Jaipur,Bengaluru Bulls,Telugu Titans,44,28,W,False
+6,741,2018-12-18,League,Jaipur,Telugu Titans,Bengaluru Bulls,28,44,L,False
+6,742,2018-12-18,League,Jaipur,Haryana Steelers,Jaipur Pink Panthers,30,39,L,False
+6,742,2018-12-18,League,Jaipur,Jaipur Pink Panthers,Haryana Steelers,39,30,W,True
+6,743,2018-12-19,League,Jaipur,Bengaluru Bulls,Patna Pirates,40,40,T,False
+6,743,2018-12-19,League,Jaipur,Patna Pirates,Bengaluru Bulls,40,40,T,False
+6,744,2018-12-19,League,Jaipur,Gujarat Giants,Jaipur Pink Panthers,33,31,W,False
+6,744,2018-12-19,League,Jaipur,Jaipur Pink Panthers,Gujarat Giants,31,33,L,True
+6,745,2018-12-20,League,Jaipur,Dabang Delhi K.C.,Jaipur Pink Panthers,37,37,T,False
+6,745,2018-12-20,League,Jaipur,Jaipur Pink Panthers,Dabang Delhi K.C.,37,37,T,True
+6,746,2018-12-21,League,Kolkata,Puneri Paltan,Telugu Titans,35,20,W,False
+6,746,2018-12-21,League,Kolkata,Telugu Titans,Puneri Paltan,20,35,L,False
+6,747,2018-12-22,League,Kolkata,U Mumba,U.P. Yoddha,32,34,L,False
+6,747,2018-12-22,League,Kolkata,U.P. Yoddha,U Mumba,34,32,W,False
+6,748,2018-12-22,League,Kolkata,Bengal Warriors,Patna Pirates,39,23,W,True
+6,748,2018-12-22,League,Kolkata,Patna Pirates,Bengal Warriors,23,39,L,False
+6,749,2018-12-23,League,Kolkata,Bengal Warriors,Dabang Delhi K.C.,31,37,L,True
+6,749,2018-12-23,League,Kolkata,Dabang Delhi K.C.,Bengal Warriors,37,31,W,False
+6,750,2018-12-21,League,Kolkata,Bengal Warriors,Tamil Thalaivas,27,24,W,True
+6,750,2018-12-21,League,Kolkata,Tamil Thalaivas,Bengal Warriors,24,27,L,False
+6,751,2018-12-25,League,Kolkata,Haryana Steelers,Tamil Thalaivas,40,40,T,False
+6,751,2018-12-25,League,Kolkata,Tamil Thalaivas,Haryana Steelers,40,40,T,False
+6,752,2018-12-25,League,Kolkata,Bengal Warriors,Telugu Titans,39,34,W,True
+6,752,2018-12-25,League,Kolkata,Telugu Titans,Bengal Warriors,34,39,L,False
+6,753,2018-12-26,League,Kolkata,Gujarat Giants,Patna Pirates,37,29,W,False
+6,753,2018-12-26,League,Kolkata,Patna Pirates,Gujarat Giants,29,37,L,False
+6,754,2018-12-26,League,Kolkata,Bengal Warriors,Bengaluru Bulls,37,31,W,True
+6,754,2018-12-26,League,Kolkata,Bengaluru Bulls,Bengal Warriors,31,37,L,False
+6,755,2018-12-27,League,Kolkata,Bengaluru Bulls,Jaipur Pink Panthers,40,32,W,False
+6,755,2018-12-27,League,Kolkata,Jaipur Pink Panthers,Bengaluru Bulls,32,40,L,False
+6,756,2018-12-27,League,Kolkata,Bengal Warriors,U.P. Yoddha,25,41,L,True
+6,756,2018-12-27,League,Kolkata,U.P. Yoddha,Bengal Warriors,41,25,W,False
+6,757,2018-12-30,Playoffs,Kochi,U Mumba,U.P. Yoddha,29,34,L,False
+6,757,2018-12-30,Playoffs,Kochi,U.P. Yoddha,U Mumba,34,29,W,False
+6,758,2018-12-30,Playoffs,Kochi,Bengal Warriors,Dabang Delhi K.C.,28,39,L,False
+6,758,2018-12-30,Playoffs,Kochi,Dabang Delhi K.C.,Bengal Warriors,39,28,W,False
+6,759,2018-12-31,Playoffs,Kochi,Bengaluru Bulls,Gujarat Giants,41,29,W,False
+6,759,2018-12-31,Playoffs,Kochi,Gujarat Giants,Bengaluru Bulls,29,41,L,False
+6,760,2018-12-31,Playoffs,Kochi,Dabang Delhi K.C.,U.P. Yoddha,33,45,L,False
+6,760,2018-12-31,Playoffs,Kochi,U.P. Yoddha,Dabang Delhi K.C.,45,33,W,False
+6,761,2019-01-03,Playoffs,Mumbai,Gujarat Giants,U.P. Yoddha,38,31,W,False
+6,761,2019-01-03,Playoffs,Mumbai,U.P. Yoddha,Gujarat Giants,31,38,L,False
+6,762,2019-01-05,Final,Mumbai,Bengaluru Bulls,Gujarat Giants,38,33,W,False
+6,762,2019-01-05,Final,Mumbai,Gujarat Giants,Bengaluru Bulls,33,38,L,False
+7,1685,2019-07-20,League,Hyderabad,Telugu Titans,U Mumba,25,31,L,True
+7,1685,2019-07-20,League,Hyderabad,U Mumba,Telugu Titans,31,25,W,False
+7,1686,2019-07-20,League,Hyderabad,Bengaluru Bulls,Patna Pirates,34,32,W,False
+7,1686,2019-07-20,League,Hyderabad,Patna Pirates,Bengaluru Bulls,32,34,L,False
+7,1687,2019-07-21,League,Hyderabad,Bengaluru Bulls,Gujarat Giants,24,42,L,False
+7,1687,2019-07-21,League,Hyderabad,Gujarat Giants,Bengaluru Bulls,42,24,W,False
+7,1688,2019-07-21,League,Hyderabad,Tamil Thalaivas,Telugu Titans,39,26,W,False
+7,1688,2019-07-21,League,Hyderabad,Telugu Titans,Tamil Thalaivas,26,39,L,True
+7,1689,2019-07-22,League,Hyderabad,Jaipur Pink Panthers,U Mumba,42,23,W,False
+7,1689,2019-07-22,League,Hyderabad,U Mumba,Jaipur Pink Panthers,23,42,L,False
+7,1690,2019-07-22,League,Hyderabad,Haryana Steelers,Puneri Paltan,34,24,W,False
+7,1690,2019-07-22,League,Hyderabad,Puneri Paltan,Haryana Steelers,24,34,L,False
+7,1691,2019-07-24,League,Hyderabad,Bengal Warriors,U.P. Yoddha,48,17,W,False
+7,1691,2019-07-24,League,Hyderabad,U.P. Yoddha,Bengal Warriors,17,48,L,False
+7,1692,2019-07-24,League,Hyderabad,Dabang Delhi K.C.,Telugu Titans,34,33,W,False
+7,1692,2019-07-24,League,Hyderabad,Telugu Titans,Dabang Delhi K.C.,33,34,L,True
+7,1693,2019-07-25,League,Hyderabad,Dabang Delhi K.C.,Tamil Thalaivas,30,29,W,False
+7,1693,2019-07-25,League,Hyderabad,Tamil Thalaivas,Dabang Delhi K.C.,29,30,L,False
+7,1694,2019-07-26,League,Hyderabad,Gujarat Giants,U.P. Yoddha,44,19,W,False
+7,1694,2019-07-26,League,Hyderabad,U.P. Yoddha,Gujarat Giants,19,44,L,False
+7,1695,2019-07-26,League,Hyderabad,Patna Pirates,Telugu Titans,34,22,W,False
+7,1695,2019-07-26,League,Hyderabad,Telugu Titans,Patna Pirates,22,34,L,True
+7,1696,2019-07-27,League,Mumbai,Puneri Paltan,U Mumba,23,33,L,False
+7,1696,2019-07-27,League,Mumbai,U Mumba,Puneri Paltan,33,23,W,True
+7,1697,2019-07-27,League,Mumbai,Bengal Warriors,Jaipur Pink Panthers,25,27,L,False
+7,1697,2019-07-27,League,Mumbai,Jaipur Pink Panthers,Bengal Warriors,27,25,W,False
+7,1698,2019-07-28,League,Mumbai,Dabang Delhi K.C.,Haryana Steelers,41,21,W,False
+7,1698,2019-07-28,League,Mumbai,Haryana Steelers,Dabang Delhi K.C.,21,41,L,False
+7,1699,2019-07-28,League,Mumbai,Bengaluru Bulls,U Mumba,30,26,W,False
+7,1699,2019-07-28,League,Mumbai,U Mumba,Bengaluru Bulls,26,30,L,True
+7,1700,2019-07-29,League,Mumbai,Patna Pirates,Tamil Thalaivas,24,23,W,False
+7,1700,2019-07-29,League,Mumbai,Tamil Thalaivas,Patna Pirates,23,24,L,False
+7,1701,2019-07-29,League,Mumbai,Bengal Warriors,Puneri Paltan,43,23,W,False
+7,1701,2019-07-29,League,Mumbai,Puneri Paltan,Bengal Warriors,23,43,L,False
+7,1702,2019-07-31,League,Mumbai,Haryana Steelers,Jaipur Pink Panthers,21,37,L,False
+7,1702,2019-07-31,League,Mumbai,Jaipur Pink Panthers,Haryana Steelers,37,21,W,False
+7,1703,2019-07-31,League,Mumbai,U Mumba,U.P. Yoddha,23,27,L,True
+7,1703,2019-07-31,League,Mumbai,U.P. Yoddha,U Mumba,27,23,W,False
+7,1704,2019-08-01,League,Mumbai,Dabang Delhi K.C.,Gujarat Giants,26,31,L,False
+7,1704,2019-08-01,League,Mumbai,Gujarat Giants,Dabang Delhi K.C.,31,26,W,False
+7,1705,2019-08-02,League,Mumbai,Telugu Titans,U.P. Yoddha,20,20,T,False
+7,1705,2019-08-02,League,Mumbai,U.P. Yoddha,Telugu Titans,20,20,T,False
+7,1706,2019-08-02,League,Mumbai,Gujarat Giants,U Mumba,20,32,L,False
+7,1706,2019-08-02,League,Mumbai,U Mumba,Gujarat Giants,32,20,W,True
+7,1707,2019-08-03,League,Patna,Jaipur Pink Panthers,Patna Pirates,34,21,W,False
+7,1707,2019-08-03,League,Patna,Patna Pirates,Jaipur Pink Panthers,21,34,L,True
+7,1708,2019-08-03,League,Patna,Bengal Warriors,Bengaluru Bulls,42,43,L,False
+7,1708,2019-08-03,League,Patna,Bengaluru Bulls,Bengal Warriors,43,42,W,False
+7,1709,2019-08-04,League,Patna,Haryana Steelers,Tamil Thalaivas,28,35,L,False
+7,1709,2019-08-04,League,Patna,Tamil Thalaivas,Haryana Steelers,35,28,W,False
+7,1710,2019-08-04,League,Patna,Patna Pirates,Puneri Paltan,20,41,L,True
+7,1710,2019-08-04,League,Patna,Puneri Paltan,Patna Pirates,41,20,W,False
+7,1711,2019-08-05,League,Patna,Dabang Delhi K.C.,Jaipur Pink Panthers,35,24,W,False
+7,1711,2019-08-05,League,Patna,Jaipur Pink Panthers,Dabang Delhi K.C.,24,35,L,False
+7,1712,2019-08-05,League,Patna,Gujarat Giants,Puneri Paltan,31,33,L,False
+7,1712,2019-08-05,League,Patna,Puneri Paltan,Gujarat Giants,33,31,W,False
+7,1713,2019-08-07,League,Patna,Tamil Thalaivas,U.P. Yoddha,28,28,T,False
+7,1713,2019-08-07,League,Patna,U.P. Yoddha,Tamil Thalaivas,28,28,T,False
+7,1714,2019-08-07,League,Patna,Haryana Steelers,Patna Pirates,35,26,W,False
+7,1714,2019-08-07,League,Patna,Patna Pirates,Haryana Steelers,26,35,L,True
+7,1715,2019-08-08,League,Patna,Bengaluru Bulls,Telugu Titans,47,26,W,False
+7,1715,2019-08-08,League,Patna,Telugu Titans,Bengaluru Bulls,26,47,L,False
+7,1716,2019-08-09,League,Patna,Bengal Warriors,U Mumba,32,30,W,False
+7,1716,2019-08-09,League,Patna,U Mumba,Bengal Warriors,30,32,L,False
+7,1717,2019-08-09,League,Patna,Patna Pirates,U.P. Yoddha,41,20,W,True
+7,1717,2019-08-09,League,Patna,U.P. Yoddha,Patna Pirates,20,41,L,False
+7,1718,2019-08-10,League,Ahmedabad,Gujarat Giants,Tamil Thalaivas,28,34,L,True
+7,1718,2019-08-10,League,Ahmedabad,Tamil Thalaivas,Gujarat Giants,34,28,W,False
+7,1719,2019-08-10,League,Ahmedabad,Dabang Delhi K.C.,Puneri Paltan,32,30,W,False
+7,1719,2019-08-10,League,Ahmedabad,Puneri Paltan,Dabang Delhi K.C.,30,32,L,False
+7,1720,2019-08-11,League,Ahmedabad,Bengaluru Bulls,Haryana Steelers,30,33,L,False
+7,1720,2019-08-11,League,Ahmedabad,Haryana Steelers,Bengaluru Bulls,33,30,W,False
+7,1721,2019-08-11,League,Ahmedabad,Gujarat Giants,Telugu Titans,24,30,L,True
+7,1721,2019-08-11,League,Ahmedabad,Telugu Titans,Gujarat Giants,30,24,W,False
+7,1722,2019-08-12,League,Ahmedabad,Bengal Warriors,Telugu Titans,29,29,T,False
+7,1722,2019-08-12,League,Ahmedabad,Telugu Titans,Bengal Warriors,29,29,T,False
+7,1723,2019-08-12,League,Ahmedabad,Bengaluru Bulls,U.P. Yoddha,33,35,L,False
+7,1723,2019-08-12,League,Ahmedabad,U.P. Yoddha,Bengaluru Bulls,35,33,W,False
+7,1724,2019-08-14,League,Ahmedabad,Haryana Steelers,U.P. Yoddha,36,33,W,False
+7,1724,2019-08-14,League,Ahmedabad,U.P. Yoddha,Haryana Steelers,33,36,L,False
+7,1725,2019-08-14,League,Ahmedabad,Bengal Warriors,Gujarat Giants,28,26,W,False
+7,1725,2019-08-14,League,Ahmedabad,Gujarat Giants,Bengal Warriors,26,28,L,True
+7,1726,2019-08-15,League,Ahmedabad,Jaipur Pink Panthers,Puneri Paltan,33,25,W,False
+7,1726,2019-08-15,League,Ahmedabad,Puneri Paltan,Jaipur Pink Panthers,25,33,L,False
+7,1727,2019-08-16,League,Ahmedabad,Patna Pirates,U Mumba,30,34,L,False
+7,1727,2019-08-16,League,Ahmedabad,U Mumba,Patna Pirates,34,30,W,False
+7,1728,2019-08-16,League,Ahmedabad,Gujarat Giants,Jaipur Pink Panthers,19,22,L,True
+7,1728,2019-08-16,League,Ahmedabad,Jaipur Pink Panthers,Gujarat Giants,22,19,W,False
+7,1729,2019-08-17,League,Chennai,Bengaluru Bulls,Tamil Thalaivas,32,21,W,False
+7,1729,2019-08-17,League,Chennai,Tamil Thalaivas,Bengaluru Bulls,21,32,L,True
+7,1730,2019-08-17,League,Chennai,Bengal Warriors,Dabang Delhi K.C.,30,30,T,False
+7,1730,2019-08-17,League,Chennai,Dabang Delhi K.C.,Bengal Warriors,30,30,T,False
+7,1731,2019-08-18,League,Chennai,Haryana Steelers,Telugu Titans,29,40,L,False
+7,1731,2019-08-18,League,Chennai,Telugu Titans,Haryana Steelers,40,29,W,False
+7,1732,2019-08-18,League,Chennai,Puneri Paltan,Tamil Thalaivas,31,31,T,False
+7,1732,2019-08-18,League,Chennai,Tamil Thalaivas,Puneri Paltan,31,31,T,True
+7,1733,2019-08-19,League,Chennai,Haryana Steelers,U Mumba,30,27,W,False
+7,1733,2019-08-19,League,Chennai,U Mumba,Haryana Steelers,27,30,L,False
+7,1734,2019-08-19,League,Chennai,Jaipur Pink Panthers,U.P. Yoddha,24,31,L,False
+7,1734,2019-08-19,League,Chennai,U.P. Yoddha,Jaipur Pink Panthers,31,24,W,False
+7,1735,2019-08-21,League,Chennai,Bengaluru Bulls,Puneri Paltan,23,31,L,False
+7,1735,2019-08-21,League,Chennai,Puneri Paltan,Bengaluru Bulls,31,23,W,False
+7,1736,2019-08-21,League,Chennai,Jaipur Pink Panthers,Tamil Thalaivas,28,26,W,False
+7,1736,2019-08-21,League,Chennai,Tamil Thalaivas,Jaipur Pink Panthers,26,28,L,True
+7,1737,2019-08-22,League,Chennai,Bengal Warriors,Patna Pirates,35,26,W,False
+7,1737,2019-08-22,League,Chennai,Patna Pirates,Bengal Warriors,26,35,L,False
+7,1738,2019-08-23,League,Chennai,Gujarat Giants,Patna Pirates,29,26,W,False
+7,1738,2019-08-23,League,Chennai,Patna Pirates,Gujarat Giants,26,29,L,False
+7,1739,2019-08-23,League,Chennai,Tamil Thalaivas,U Mumba,24,29,L,True
+7,1739,2019-08-23,League,Chennai,U Mumba,Tamil Thalaivas,29,24,W,False
+7,1740,2019-08-24,League,Delhi,Bengaluru Bulls,Dabang Delhi K.C.,31,33,L,False
+7,1740,2019-08-24,League,Delhi,Dabang Delhi K.C.,Bengaluru Bulls,33,31,W,True
+7,1741,2019-08-24,League,Delhi,Jaipur Pink Panthers,Telugu Titans,21,24,L,False
+7,1741,2019-08-24,League,Delhi,Telugu Titans,Jaipur Pink Panthers,24,21,W,False
+7,1742,2019-08-25,League,Delhi,Bengaluru Bulls,Jaipur Pink Panthers,41,30,W,False
+7,1742,2019-08-25,League,Delhi,Jaipur Pink Panthers,Bengaluru Bulls,30,41,L,False
+7,1743,2019-08-25,League,Delhi,Dabang Delhi K.C.,U.P. Yoddha,36,27,W,True
+7,1743,2019-08-25,League,Delhi,U.P. Yoddha,Dabang Delhi K.C.,27,36,L,False
+7,1744,2019-08-26,League,Delhi,Bengal Warriors,Haryana Steelers,33,36,L,False
+7,1744,2019-08-26,League,Delhi,Haryana Steelers,Bengal Warriors,36,33,W,False
+7,1745,2019-08-26,League,Delhi,Puneri Paltan,U.P. Yoddha,30,35,L,False
+7,1745,2019-08-26,League,Delhi,U.P. Yoddha,Puneri Paltan,35,30,W,False
+7,1746,2019-08-28,League,Delhi,Gujarat Giants,Haryana Steelers,25,41,L,False
+7,1746,2019-08-28,League,Delhi,Haryana Steelers,Gujarat Giants,41,25,W,False
+7,1747,2019-08-28,League,Delhi,Dabang Delhi K.C.,U Mumba,40,24,W,True
+7,1747,2019-08-28,League,Delhi,U Mumba,Dabang Delhi K.C.,24,40,L,False
+7,1748,2019-08-29,League,Delhi,Bengal Warriors,Tamil Thalaivas,35,26,W,False
+7,1748,2019-08-29,League,Delhi,Tamil Thalaivas,Bengal Warriors,26,35,L,False
+7,1749,2019-08-30,League,Delhi,Puneri Paltan,Telugu Titans,34,27,W,False
+7,1749,2019-08-30,League,Delhi,Telugu Titans,Puneri Paltan,27,34,L,False
+7,1750,2019-08-30,League,Delhi,Dabang Delhi K.C.,Patna Pirates,38,35,W,True
+7,1750,2019-08-30,League,Delhi,Patna Pirates,Dabang Delhi K.C.,35,38,L,False
+7,1751,2019-08-31,League,Bengaluru,Bengaluru Bulls,Gujarat Giants,23,32,L,True
+7,1751,2019-08-31,League,Bengaluru,Gujarat Giants,Bengaluru Bulls,32,23,W,False
+7,1752,2019-08-31,League,Bengaluru,Jaipur Pink Panthers,U Mumba,21,47,L,False
+7,1752,2019-08-31,League,Bengaluru,U Mumba,Jaipur Pink Panthers,47,21,W,False
+7,1753,2019-09-01,League,Bengaluru,Bengal Warriors,U.P. Yoddha,29,32,L,False
+7,1753,2019-09-01,League,Bengaluru,U.P. Yoddha,Bengal Warriors,32,29,W,False
+7,1754,2019-09-01,League,Bengaluru,Bengaluru Bulls,Tamil Thalaivas,33,27,W,True
+7,1754,2019-09-01,League,Bengaluru,Tamil Thalaivas,Bengaluru Bulls,27,33,L,False
+7,1755,2019-09-02,League,Bengaluru,Haryana Steelers,Puneri Paltan,41,27,W,False
+7,1755,2019-09-02,League,Bengaluru,Puneri Paltan,Haryana Steelers,27,41,L,False
+7,1756,2019-09-02,League,Bengaluru,Tamil Thalaivas,Telugu Titans,30,35,L,False
+7,1756,2019-09-02,League,Bengaluru,Telugu Titans,Tamil Thalaivas,35,30,W,False
+7,1757,2019-09-04,League,Bengaluru,Dabang Delhi K.C.,Jaipur Pink Panthers,46,44,W,False
+7,1757,2019-09-04,League,Bengaluru,Jaipur Pink Panthers,Dabang Delhi K.C.,44,46,L,False
+7,1758,2019-09-04,League,Bengaluru,Bengaluru Bulls,Patna Pirates,40,39,W,True
+7,1758,2019-09-04,League,Bengaluru,Patna Pirates,Bengaluru Bulls,39,40,L,False
+7,1759,2019-09-05,League,Bengaluru,Puneri Paltan,U Mumba,33,33,T,False
+7,1759,2019-09-05,League,Bengaluru,U Mumba,Puneri Paltan,33,33,T,False
+7,1760,2019-09-06,League,Bengaluru,Patna Pirates,U.P. Yoddha,29,41,L,False
+7,1760,2019-09-06,League,Bengaluru,U.P. Yoddha,Patna Pirates,41,29,W,False
+7,1761,2019-09-06,League,Bengaluru,Bengaluru Bulls,Telugu Titans,40,39,W,True
+7,1761,2019-09-06,League,Bengaluru,Telugu Titans,Bengaluru Bulls,39,40,L,False
+7,1762,2019-09-07,League,Kolkata,Bengal Warriors,Gujarat Giants,25,25,T,True
+7,1762,2019-09-07,League,Kolkata,Gujarat Giants,Bengal Warriors,25,25,T,False
+7,1763,2019-09-07,League,Kolkata,Dabang Delhi K.C.,Haryana Steelers,25,47,L,False
+7,1763,2019-09-07,League,Kolkata,Haryana Steelers,Dabang Delhi K.C.,47,25,W,False
+7,1764,2019-09-08,League,Kolkata,Dabang Delhi K.C.,Tamil Thalaivas,50,34,W,False
+7,1764,2019-09-08,League,Kolkata,Tamil Thalaivas,Dabang Delhi K.C.,34,50,L,False
+7,1765,2019-09-08,League,Kolkata,Bengal Warriors,Puneri Paltan,42,39,W,True
+7,1765,2019-09-08,League,Kolkata,Puneri Paltan,Bengal Warriors,39,42,L,False
+7,1766,2019-09-09,League,Kolkata,Gujarat Giants,U.P. Yoddha,26,33,L,False
+7,1766,2019-09-09,League,Kolkata,U.P. Yoddha,Gujarat Giants,33,26,W,False
+7,1767,2019-09-09,League,Kolkata,Patna Pirates,Tamil Thalaivas,51,25,W,False
+7,1767,2019-09-09,League,Kolkata,Tamil Thalaivas,Patna Pirates,25,51,L,False
+7,1768,2019-09-11,League,Kolkata,Haryana Steelers,Jaipur Pink Panthers,32,32,T,False
+7,1768,2019-09-11,League,Kolkata,Jaipur Pink Panthers,Haryana Steelers,32,32,T,False
+7,1769,2019-09-11,League,Kolkata,Bengal Warriors,U Mumba,29,26,W,True
+7,1769,2019-09-11,League,Kolkata,U Mumba,Bengal Warriors,26,29,L,False
+7,1770,2019-09-12,League,Kolkata,Jaipur Pink Panthers,Patna Pirates,33,36,L,False
+7,1770,2019-09-12,League,Kolkata,Patna Pirates,Jaipur Pink Panthers,36,33,W,False
+7,1771,2019-09-10,League,Kolkata,Telugu Titans,U Mumba,27,41,L,False
+7,1771,2019-09-10,League,Kolkata,U Mumba,Telugu Titans,41,27,W,False
+7,1772,2019-09-12,League,Kolkata,Bengal Warriors,Bengaluru Bulls,42,40,W,True
+7,1772,2019-09-12,League,Kolkata,Bengaluru Bulls,Bengal Warriors,40,42,L,False
+7,1773,2019-09-14,League,Pune,Gujarat Giants,Puneri Paltan,33,43,L,False
+7,1773,2019-09-14,League,Pune,Puneri Paltan,Gujarat Giants,43,33,W,True
+7,1774,2019-09-14,League,Pune,Haryana Steelers,Tamil Thalaivas,43,35,W,False
+7,1774,2019-09-14,League,Pune,Tamil Thalaivas,Haryana Steelers,35,43,L,False
+7,1775,2019-09-15,League,Pune,Dabang Delhi K.C.,Gujarat Giants,34,30,W,False
+7,1775,2019-09-15,League,Pune,Gujarat Giants,Dabang Delhi K.C.,30,34,L,False
+7,1776,2019-09-15,League,Pune,Patna Pirates,Puneri Paltan,55,33,W,False
+7,1776,2019-09-15,League,Pune,Puneri Paltan,Patna Pirates,33,55,L,True
+7,1777,2019-09-16,League,Pune,Jaipur Pink Panthers,U.P. Yoddha,32,38,L,False
+7,1777,2019-09-16,League,Pune,U.P. Yoddha,Jaipur Pink Panthers,38,32,W,False
+7,1778,2019-09-16,League,Pune,Dabang Delhi K.C.,Telugu Titans,37,29,W,False
+7,1778,2019-09-16,League,Pune,Telugu Titans,Dabang Delhi K.C.,29,37,L,False
+7,1779,2019-09-18,League,Pune,U Mumba,U.P. Yoddha,39,36,W,False
+7,1779,2019-09-18,League,Pune,U.P. Yoddha,U Mumba,36,39,L,False
+7,1780,2019-09-18,League,Pune,Puneri Paltan,Tamil Thalaivas,36,36,T,True
+7,1780,2019-09-18,League,Pune,Tamil Thalaivas,Puneri Paltan,36,36,T,False
+7,1781,2019-09-19,League,Pune,Bengal Warriors,Haryana Steelers,48,36,W,False
+7,1781,2019-09-19,League,Pune,Haryana Steelers,Bengal Warriors,36,48,L,False
+7,1782,2019-09-20,League,Pune,Patna Pirates,Telugu Titans,42,42,T,False
+7,1782,2019-09-20,League,Pune,Telugu Titans,Patna Pirates,42,42,T,False
+7,1783,2019-09-20,League,Pune,Bengaluru Bulls,Puneri Paltan,38,42,L,False
+7,1783,2019-09-20,League,Pune,Puneri Paltan,Bengaluru Bulls,42,38,W,True
+7,1784,2019-09-21,League,Jaipur,Gujarat Giants,Jaipur Pink Panthers,28,28,T,False
+7,1784,2019-09-21,League,Jaipur,Jaipur Pink Panthers,Gujarat Giants,28,28,T,True
+7,1785,2019-09-21,League,Jaipur,Tamil Thalaivas,U.P. Yoddha,22,42,L,False
+7,1785,2019-09-21,League,Jaipur,U.P. Yoddha,Tamil Thalaivas,42,22,W,False
+7,1786,2019-09-22,League,Jaipur,Gujarat Giants,U Mumba,25,31,L,False
+7,1786,2019-09-22,League,Jaipur,U Mumba,Gujarat Giants,31,25,W,False
+7,1787,2019-09-22,League,Jaipur,Bengal Warriors,Jaipur Pink Panthers,41,40,W,False
+7,1787,2019-09-22,League,Jaipur,Jaipur Pink Panthers,Bengal Warriors,40,41,L,True
+7,1788,2019-09-23,League,Jaipur,Haryana Steelers,Patna Pirates,39,34,W,False
+7,1788,2019-09-23,League,Jaipur,Patna Pirates,Haryana Steelers,34,39,L,False
+7,1789,2019-09-23,League,Jaipur,Bengaluru Bulls,Dabang Delhi K.C.,39,39,T,False
+7,1789,2019-09-23,League,Jaipur,Dabang Delhi K.C.,Bengaluru Bulls,39,39,T,False
+7,1790,2019-09-25,League,Jaipur,Bengal Warriors,Telugu Titans,40,39,W,False
+7,1790,2019-09-25,League,Jaipur,Telugu Titans,Bengal Warriors,39,40,L,False
+7,1791,2019-09-25,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,43,34,W,True
+7,1791,2019-09-25,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,34,43,L,False
+7,1792,2019-09-26,League,Jaipur,Dabang Delhi K.C.,Patna Pirates,43,39,W,False
+7,1792,2019-09-26,League,Jaipur,Patna Pirates,Dabang Delhi K.C.,39,43,L,False
+7,1793,2019-09-27,League,Jaipur,Bengaluru Bulls,U Mumba,35,33,W,False
+7,1793,2019-09-27,League,Jaipur,U Mumba,Bengaluru Bulls,33,35,L,False
+7,1794,2019-09-27,League,Jaipur,Jaipur Pink Panthers,Telugu Titans,31,51,L,True
+7,1794,2019-09-27,League,Jaipur,Telugu Titans,Jaipur Pink Panthers,51,31,W,False
+7,1795,2019-09-28,League,Panchkula,Haryana Steelers,U.P. Yoddha,30,37,L,True
+7,1795,2019-09-28,League,Panchkula,U.P. Yoddha,Haryana Steelers,37,30,W,False
+7,1796,2019-09-28,League,Panchkula,Gujarat Giants,Tamil Thalaivas,50,21,W,False
+7,1796,2019-09-28,League,Panchkula,Tamil Thalaivas,Gujarat Giants,21,50,L,False
+7,1797,2019-09-29,League,Panchkula,Dabang Delhi K.C.,Puneri Paltan,60,40,W,False
+7,1797,2019-09-29,League,Panchkula,Puneri Paltan,Dabang Delhi K.C.,40,60,L,False
+7,1798,2019-09-29,League,Panchkula,Gujarat Giants,Haryana Steelers,37,38,L,False
+7,1798,2019-09-29,League,Panchkula,Haryana Steelers,Gujarat Giants,38,37,W,True
+7,1799,2019-09-30,League,Panchkula,Bengal Warriors,Dabang Delhi K.C.,42,33,W,False
+7,1799,2019-09-30,League,Panchkula,Dabang Delhi K.C.,Bengal Warriors,33,42,L,False
+7,1800,2019-09-30,League,Panchkula,Tamil Thalaivas,U Mumba,32,36,L,False
+7,1800,2019-09-30,League,Panchkula,U Mumba,Tamil Thalaivas,36,32,W,False
+7,1801,2019-10-02,League,Panchkula,Patna Pirates,U Mumba,26,30,L,False
+7,1801,2019-10-02,League,Panchkula,U Mumba,Patna Pirates,30,26,W,False
+7,1802,2019-10-02,League,Panchkula,Bengaluru Bulls,Haryana Steelers,59,36,W,False
+7,1802,2019-10-02,League,Panchkula,Haryana Steelers,Bengaluru Bulls,36,59,L,True
+7,1803,2019-10-03,League,Panchkula,Puneri Paltan,Telugu Titans,53,50,W,False
+7,1803,2019-10-03,League,Panchkula,Telugu Titans,Puneri Paltan,50,53,L,False
+7,1804,2019-10-04,League,Panchkula,Bengaluru Bulls,Jaipur Pink Panthers,34,41,L,False
+7,1804,2019-10-04,League,Panchkula,Jaipur Pink Panthers,Bengaluru Bulls,41,34,W,False
+7,1805,2019-10-04,League,Panchkula,Haryana Steelers,Telugu Titans,52,32,W,True
+7,1805,2019-10-04,League,Panchkula,Telugu Titans,Haryana Steelers,32,52,L,False
+7,1806,2019-10-05,League,Greater Noida,Dabang Delhi K.C.,U.P. Yoddha,33,50,L,False
+7,1806,2019-10-05,League,Greater Noida,U.P. Yoddha,Dabang Delhi K.C.,50,33,W,True
+7,1807,2019-10-05,League,Greater Noida,Gujarat Giants,Patna Pirates,33,39,L,False
+7,1807,2019-10-05,League,Greater Noida,Patna Pirates,Gujarat Giants,39,33,W,False
+7,1808,2019-10-06,League,Greater Noida,Bengal Warriors,Patna Pirates,41,69,L,False
+7,1808,2019-10-06,League,Greater Noida,Patna Pirates,Bengal Warriors,69,41,W,False
+7,1809,2019-10-06,League,Greater Noida,Puneri Paltan,U.P. Yoddha,39,43,L,False
+7,1809,2019-10-06,League,Greater Noida,U.P. Yoddha,Puneri Paltan,43,39,W,True
+7,1810,2019-10-07,League,Greater Noida,Gujarat Giants,Telugu Titans,48,38,W,False
+7,1810,2019-10-07,League,Greater Noida,Telugu Titans,Gujarat Giants,38,48,L,False
+7,1811,2019-10-07,League,Greater Noida,Jaipur Pink Panthers,Tamil Thalaivas,33,35,L,False
+7,1811,2019-10-07,League,Greater Noida,Tamil Thalaivas,Jaipur Pink Panthers,35,33,W,False
+7,1812,2019-10-09,League,Greater Noida,Bengal Warriors,Tamil Thalaivas,33,29,W,False
+7,1812,2019-10-09,League,Greater Noida,Tamil Thalaivas,Bengal Warriors,29,33,L,False
+7,1813,2019-10-09,League,Greater Noida,Telugu Titans,U.P. Yoddha,41,36,W,False
+7,1813,2019-10-09,League,Greater Noida,U.P. Yoddha,Telugu Titans,36,41,L,True
+7,1814,2019-10-10,League,Greater Noida,Haryana Steelers,U Mumba,33,39,L,False
+7,1814,2019-10-10,League,Greater Noida,U Mumba,Haryana Steelers,39,33,W,False
+7,1815,2019-10-11,League,Greater Noida,Dabang Delhi K.C.,U Mumba,37,37,T,False
+7,1815,2019-10-11,League,Greater Noida,U Mumba,Dabang Delhi K.C.,37,37,T,False
+7,1816,2019-10-11,League,Greater Noida,Bengaluru Bulls,U.P. Yoddha,33,45,L,False
+7,1816,2019-10-11,League,Greater Noida,U.P. Yoddha,Bengaluru Bulls,45,33,W,True
+7,1817,2019-10-14,Playoffs,Ahmedabad,Bengaluru Bulls,U.P. Yoddha,48,45,W,False
+7,1817,2019-10-14,Playoffs,Ahmedabad,U.P. Yoddha,Bengaluru Bulls,45,48,L,False
+7,1818,2019-10-14,Playoffs,Ahmedabad,Haryana Steelers,U Mumba,38,46,L,False
+7,1818,2019-10-14,Playoffs,Ahmedabad,U Mumba,Haryana Steelers,46,38,W,False
+7,1819,2019-10-16,Semi Final,Ahmedabad,Bengaluru Bulls,Dabang Delhi K.C.,38,44,L,False
+7,1819,2019-10-16,Semi Final,Ahmedabad,Dabang Delhi K.C.,Bengaluru Bulls,44,38,W,False
+7,1820,2019-10-16,Semi Final,Ahmedabad,Bengal Warriors,U Mumba,37,35,W,False
+7,1820,2019-10-16,Semi Final,Ahmedabad,U Mumba,Bengal Warriors,35,37,L,False
+7,1821,2019-10-19,Final,Ahmedabad,Bengal Warriors,Dabang Delhi K.C.,39,34,W,False
+7,1821,2019-10-19,Final,Ahmedabad,Dabang Delhi K.C.,Bengal Warriors,34,39,L,False
+8,2700,2021-12-22,League,Bengaluru,Bengaluru Bulls,U Mumba,30,46,L,False
+8,2700,2021-12-22,League,Bengaluru,U Mumba,Bengaluru Bulls,46,30,W,False
+8,2701,2021-12-22,League,Bengaluru,Tamil Thalaivas,Telugu Titans,40,40,T,False
+8,2701,2021-12-22,League,Bengaluru,Telugu Titans,Tamil Thalaivas,40,40,T,False
+8,2702,2021-12-22,League,Bengaluru,Bengal Warriors,U.P. Yoddha,38,33,W,False
+8,2702,2021-12-22,League,Bengaluru,U.P. Yoddha,Bengal Warriors,33,38,L,False
+8,2703,2021-12-23,League,Bengaluru,Gujarat Giants,Jaipur Pink Panthers,34,27,W,False
+8,2703,2021-12-23,League,Bengaluru,Jaipur Pink Panthers,Gujarat Giants,27,34,L,False
+8,2704,2021-12-23,League,Bengaluru,Dabang Delhi K.C.,Puneri Paltan,41,30,W,False
+8,2704,2021-12-23,League,Bengaluru,Puneri Paltan,Dabang Delhi K.C.,30,41,L,False
+8,2705,2021-12-23,League,Bengaluru,Haryana Steelers,Patna Pirates,39,42,L,False
+8,2705,2021-12-23,League,Bengaluru,Patna Pirates,Haryana Steelers,42,39,W,False
+8,2706,2021-12-24,League,Bengaluru,Dabang Delhi K.C.,U Mumba,31,27,W,False
+8,2706,2021-12-24,League,Bengaluru,U Mumba,Dabang Delhi K.C.,27,31,L,False
+8,2707,2021-12-24,League,Bengaluru,Bengaluru Bulls,Tamil Thalaivas,38,30,W,False
+8,2707,2021-12-24,League,Bengaluru,Tamil Thalaivas,Bengaluru Bulls,30,38,L,False
+8,2708,2021-12-24,League,Bengaluru,Bengal Warriors,Gujarat Giants,31,28,W,False
+8,2708,2021-12-24,League,Bengaluru,Gujarat Giants,Bengal Warriors,28,31,L,False
+8,2709,2021-12-25,League,Bengaluru,Patna Pirates,U.P. Yoddha,35,36,L,False
+8,2709,2021-12-25,League,Bengaluru,U.P. Yoddha,Patna Pirates,36,35,W,False
+8,2710,2021-12-25,League,Bengaluru,Puneri Paltan,Telugu Titans,34,33,W,False
+8,2710,2021-12-25,League,Bengaluru,Telugu Titans,Puneri Paltan,33,34,L,False
+8,2711,2021-12-25,League,Bengaluru,Haryana Steelers,Jaipur Pink Panthers,38,40,L,False
+8,2711,2021-12-25,League,Bengaluru,Jaipur Pink Panthers,Haryana Steelers,40,38,W,False
+8,2712,2021-12-26,League,Bengaluru,Dabang Delhi K.C.,Gujarat Giants,24,24,T,False
+8,2712,2021-12-26,League,Bengaluru,Gujarat Giants,Dabang Delhi K.C.,24,24,T,False
+8,2713,2021-12-26,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,35,36,L,False
+8,2713,2021-12-26,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,36,35,W,False
+8,2714,2021-12-27,League,Bengaluru,Tamil Thalaivas,U Mumba,30,30,T,False
+8,2714,2021-12-27,League,Bengaluru,U Mumba,Tamil Thalaivas,30,30,T,False
+8,2715,2021-12-27,League,Bengaluru,Jaipur Pink Panthers,U.P. Yoddha,32,29,W,False
+8,2715,2021-12-27,League,Bengaluru,U.P. Yoddha,Jaipur Pink Panthers,29,32,L,False
+8,2716,2021-12-28,League,Bengaluru,Patna Pirates,Puneri Paltan,38,26,W,False
+8,2716,2021-12-28,League,Bengaluru,Puneri Paltan,Patna Pirates,26,38,L,False
+8,2717,2021-12-28,League,Bengaluru,Haryana Steelers,Telugu Titans,39,37,W,False
+8,2717,2021-12-28,League,Bengaluru,Telugu Titans,Haryana Steelers,37,39,L,False
+8,2718,2021-12-29,League,Bengaluru,Bengal Warriors,Dabang Delhi K.C.,35,52,L,False
+8,2718,2021-12-29,League,Bengaluru,Dabang Delhi K.C.,Bengal Warriors,52,35,W,False
+8,2719,2021-12-29,League,Bengaluru,Gujarat Giants,U.P. Yoddha,32,32,T,False
+8,2719,2021-12-29,League,Bengaluru,U.P. Yoddha,Gujarat Giants,32,32,T,False
+8,2720,2021-12-30,League,Bengaluru,Jaipur Pink Panthers,U Mumba,28,37,L,False
+8,2720,2021-12-30,League,Bengaluru,U Mumba,Jaipur Pink Panthers,37,28,W,False
+8,2721,2021-12-30,League,Bengaluru,Bengaluru Bulls,Haryana Steelers,42,28,W,False
+8,2721,2021-12-30,League,Bengaluru,Haryana Steelers,Bengaluru Bulls,28,42,L,False
+8,2722,2021-12-31,League,Bengaluru,Puneri Paltan,Tamil Thalaivas,26,36,L,False
+8,2722,2021-12-31,League,Bengaluru,Tamil Thalaivas,Puneri Paltan,36,26,W,False
+8,2723,2021-12-31,League,Bengaluru,Bengal Warriors,Patna Pirates,30,44,L,False
+8,2723,2021-12-31,League,Bengaluru,Patna Pirates,Bengal Warriors,44,30,W,False
+8,2724,2022-01-01,League,Bengaluru,U Mumba,U.P. Yoddha,28,28,T,False
+8,2724,2022-01-01,League,Bengaluru,U.P. Yoddha,U Mumba,28,28,T,False
+8,2725,2022-01-01,League,Bengaluru,Bengaluru Bulls,Telugu Titans,34,34,T,False
+8,2725,2022-01-01,League,Bengaluru,Telugu Titans,Bengaluru Bulls,34,34,T,False
+8,2726,2022-01-01,League,Bengaluru,Dabang Delhi K.C.,Tamil Thalaivas,30,30,T,False
+8,2726,2022-01-01,League,Bengaluru,Tamil Thalaivas,Dabang Delhi K.C.,30,30,T,False
+8,2727,2022-01-02,League,Bengaluru,Gujarat Giants,Haryana Steelers,36,38,L,False
+8,2727,2022-01-02,League,Bengaluru,Haryana Steelers,Gujarat Giants,38,36,W,False
+8,2728,2022-01-02,League,Bengaluru,Bengaluru Bulls,Puneri Paltan,40,29,W,False
+8,2728,2022-01-02,League,Bengaluru,Puneri Paltan,Bengaluru Bulls,29,40,L,False
+8,2729,2022-01-03,League,Bengaluru,Bengal Warriors,Jaipur Pink Panthers,31,28,W,False
+8,2729,2022-01-03,League,Bengaluru,Jaipur Pink Panthers,Bengal Warriors,28,31,L,False
+8,2730,2022-01-03,League,Bengaluru,Patna Pirates,Telugu Titans,31,30,W,False
+8,2730,2022-01-03,League,Bengaluru,Telugu Titans,Patna Pirates,30,31,L,False
+8,2731,2022-01-04,League,Bengaluru,Haryana Steelers,U Mumba,24,24,T,False
+8,2731,2022-01-04,League,Bengaluru,U Mumba,Haryana Steelers,24,24,T,False
+8,2732,2022-01-04,League,Bengaluru,Tamil Thalaivas,U.P. Yoddha,39,33,W,False
+8,2732,2022-01-04,League,Bengaluru,U.P. Yoddha,Tamil Thalaivas,33,39,L,False
+8,2733,2022-01-05,League,Bengaluru,Gujarat Giants,Puneri Paltan,26,33,L,False
+8,2733,2022-01-05,League,Bengaluru,Puneri Paltan,Gujarat Giants,33,26,W,False
+8,2734,2022-01-05,League,Bengaluru,Dabang Delhi K.C.,Telugu Titans,36,35,W,False
+8,2734,2022-01-05,League,Bengaluru,Telugu Titans,Dabang Delhi K.C.,35,36,L,False
+8,2735,2022-01-06,League,Bengaluru,Patna Pirates,Tamil Thalaivas,30,30,T,False
+8,2735,2022-01-06,League,Bengaluru,Tamil Thalaivas,Patna Pirates,30,30,T,False
+8,2736,2022-01-06,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,38,31,W,False
+8,2736,2022-01-06,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,31,38,L,False
+8,2737,2022-01-07,League,Bengaluru,Bengal Warriors,Haryana Steelers,37,41,L,False
+8,2737,2022-01-07,League,Bengaluru,Haryana Steelers,Bengal Warriors,41,37,W,False
+8,2738,2022-01-07,League,Bengaluru,Jaipur Pink Panthers,Puneri Paltan,31,26,W,False
+8,2738,2022-01-07,League,Bengaluru,Puneri Paltan,Jaipur Pink Panthers,26,31,L,False
+8,2739,2022-01-08,League,Bengaluru,Dabang Delhi K.C.,U.P. Yoddha,37,33,W,False
+8,2739,2022-01-08,League,Bengaluru,U.P. Yoddha,Dabang Delhi K.C.,33,37,L,False
+8,2740,2022-01-08,League,Bengaluru,Telugu Titans,U Mumba,38,48,L,False
+8,2740,2022-01-08,League,Bengaluru,U Mumba,Telugu Titans,48,38,W,False
+8,2741,2022-01-08,League,Bengaluru,Gujarat Giants,Patna Pirates,26,27,L,False
+8,2741,2022-01-08,League,Bengaluru,Patna Pirates,Gujarat Giants,27,26,W,False
+8,2742,2022-01-09,League,Bengaluru,Bengal Warriors,Puneri Paltan,27,39,L,False
+8,2742,2022-01-09,League,Bengaluru,Puneri Paltan,Bengal Warriors,39,27,W,False
+8,2743,2022-01-09,League,Bengaluru,Bengaluru Bulls,U.P. Yoddha,27,42,L,False
+8,2743,2022-01-09,League,Bengaluru,U.P. Yoddha,Bengaluru Bulls,42,27,W,False
+8,2744,2022-01-10,League,Bengaluru,Haryana Steelers,Tamil Thalaivas,26,45,L,False
+8,2744,2022-01-10,League,Bengaluru,Tamil Thalaivas,Haryana Steelers,45,26,W,False
+8,2745,2022-01-10,League,Bengaluru,Dabang Delhi K.C.,Jaipur Pink Panthers,28,30,L,False
+8,2745,2022-01-10,League,Bengaluru,Jaipur Pink Panthers,Dabang Delhi K.C.,30,28,W,False
+8,2746,2022-01-11,League,Bengaluru,Patna Pirates,U Mumba,43,23,W,False
+8,2746,2022-01-11,League,Bengaluru,U Mumba,Patna Pirates,23,43,L,False
+8,2747,2022-01-11,League,Bengaluru,Gujarat Giants,Telugu Titans,40,22,W,False
+8,2747,2022-01-11,League,Bengaluru,Telugu Titans,Gujarat Giants,22,40,L,False
+8,2748,2022-01-12,League,Bengaluru,Haryana Steelers,U.P. Yoddha,36,36,T,False
+8,2748,2022-01-12,League,Bengaluru,U.P. Yoddha,Haryana Steelers,36,36,T,False
+8,2749,2022-01-12,League,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,61,22,W,False
+8,2749,2022-01-12,League,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,22,61,L,False
+8,2750,2022-01-13,League,Bengaluru,Bengal Warriors,Tamil Thalaivas,37,28,W,False
+8,2750,2022-01-13,League,Bengaluru,Tamil Thalaivas,Bengal Warriors,28,37,L,False
+8,2751,2022-01-13,League,Bengaluru,Puneri Paltan,U Mumba,42,23,W,False
+8,2751,2022-01-13,League,Bengaluru,U Mumba,Puneri Paltan,23,42,L,False
+8,2752,2022-01-14,League,Bengaluru,Jaipur Pink Panthers,Patna Pirates,38,28,W,False
+8,2752,2022-01-14,League,Bengaluru,Patna Pirates,Jaipur Pink Panthers,28,38,L,False
+8,2753,2022-01-14,League,Bengaluru,Bengaluru Bulls,Gujarat Giants,46,37,W,False
+8,2753,2022-01-14,League,Bengaluru,Gujarat Giants,Bengaluru Bulls,37,46,L,False
+8,2754,2022-01-15,League,Bengaluru,Dabang Delhi K.C.,Haryana Steelers,28,25,W,False
+8,2754,2022-01-15,League,Bengaluru,Haryana Steelers,Dabang Delhi K.C.,25,28,L,False
+8,2755,2022-01-15,League,Bengaluru,Telugu Titans,U.P. Yoddha,33,39,L,False
+8,2755,2022-01-15,League,Bengaluru,U.P. Yoddha,Telugu Titans,39,33,W,False
+8,2756,2022-01-15,League,Bengaluru,Bengal Warriors,U Mumba,32,32,T,False
+8,2756,2022-01-15,League,Bengaluru,U Mumba,Bengal Warriors,32,32,T,False
+8,2757,2022-01-16,League,Bengaluru,Jaipur Pink Panthers,Tamil Thalaivas,31,31,T,False
+8,2757,2022-01-16,League,Bengaluru,Tamil Thalaivas,Jaipur Pink Panthers,31,31,T,False
+8,2758,2022-01-16,League,Bengaluru,Bengaluru Bulls,Patna Pirates,31,38,L,False
+8,2758,2022-01-16,League,Bengaluru,Patna Pirates,Bengaluru Bulls,38,31,W,False
+8,2759,2022-01-17,League,Bengaluru,Puneri Paltan,U.P. Yoddha,40,50,L,False
+8,2759,2022-01-17,League,Bengaluru,U.P. Yoddha,Puneri Paltan,50,40,W,False
+8,2760,2022-01-17,League,Bengaluru,Bengal Warriors,Telugu Titans,28,27,W,False
+8,2760,2022-01-17,League,Bengaluru,Telugu Titans,Bengal Warriors,27,28,L,False
+8,2761,2022-01-18,League,Bengaluru,Dabang Delhi K.C.,Patna Pirates,32,29,W,False
+8,2761,2022-01-18,League,Bengaluru,Patna Pirates,Dabang Delhi K.C.,29,32,L,False
+8,2762,2022-01-18,League,Bengaluru,Gujarat Giants,U Mumba,24,24,T,False
+8,2762,2022-01-18,League,Bengaluru,U Mumba,Gujarat Giants,24,24,T,False
+8,2763,2022-01-19,League,Bengaluru,Haryana Steelers,Puneri Paltan,37,30,W,False
+8,2763,2022-01-19,League,Bengaluru,Puneri Paltan,Haryana Steelers,30,37,L,False
+8,2764,2022-01-19,League,Bengaluru,Jaipur Pink Panthers,Telugu Titans,34,35,L,False
+8,2764,2022-01-19,League,Bengaluru,Telugu Titans,Jaipur Pink Panthers,35,34,W,False
+8,2765,2022-01-20,League,Bengaluru,Gujarat Giants,Tamil Thalaivas,37,35,W,False
+8,2765,2022-01-20,League,Bengaluru,Tamil Thalaivas,Gujarat Giants,35,37,L,False
+8,2789,2022-01-21,League,Bengaluru,Dabang Delhi K.C.,Haryana Steelers,33,36,L,False
+8,2789,2022-01-21,League,Bengaluru,Haryana Steelers,Dabang Delhi K.C.,36,33,W,False
+8,2790,2022-01-21,League,Bengaluru,Bengal Warriors,U.P. Yoddha,36,40,L,False
+8,2790,2022-01-21,League,Bengaluru,U.P. Yoddha,Bengal Warriors,40,36,W,False
+8,2792,2022-01-22,League,Bengaluru,Telugu Titans,U Mumba,35,42,L,False
+8,2792,2022-01-22,League,Bengaluru,U Mumba,Telugu Titans,42,35,W,False
+8,2793,2022-01-22,League,Bengaluru,Jaipur Pink Panthers,Tamil Thalaivas,34,34,T,False
+8,2793,2022-01-22,League,Bengaluru,Tamil Thalaivas,Jaipur Pink Panthers,34,34,T,False
+8,2794,2022-01-23,League,Bengaluru,Haryana Steelers,U.P. Yoddha,36,35,W,False
+8,2794,2022-01-23,League,Bengaluru,U.P. Yoddha,Haryana Steelers,35,36,L,False
+8,2796,2022-01-24,League,Bengaluru,Bengal Warriors,Jaipur Pink Panthers,41,22,W,False
+8,2796,2022-01-24,League,Bengaluru,Jaipur Pink Panthers,Bengal Warriors,22,41,L,False
+8,2797,2022-01-24,League,Bengaluru,Dabang Delhi K.C.,Puneri Paltan,25,42,L,False
+8,2797,2022-01-24,League,Bengaluru,Puneri Paltan,Dabang Delhi K.C.,42,25,W,False
+8,2804,2022-01-28,League,Bengaluru,Patna Pirates,Tamil Thalaivas,52,24,W,False
+8,2804,2022-01-28,League,Bengaluru,Tamil Thalaivas,Patna Pirates,24,52,L,False
+8,2821,2022-01-20,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,40,39,W,False
+8,2821,2022-01-20,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,39,40,L,False
+8,2822,2022-01-22,League,Bengaluru,Bengaluru Bulls,Puneri Paltan,35,37,L,False
+8,2822,2022-01-22,League,Bengaluru,Puneri Paltan,Bengaluru Bulls,37,35,W,False
+8,2823,2022-01-23,League,Bengaluru,Bengaluru Bulls,Telugu Titans,36,31,W,False
+8,2823,2022-01-23,League,Bengaluru,Telugu Titans,Bengaluru Bulls,31,36,L,False
+8,2824,2022-01-25,League,Bengaluru,Haryana Steelers,Telugu Titans,39,39,T,False
+8,2824,2022-01-25,League,Bengaluru,Telugu Titans,Haryana Steelers,39,39,T,False
+8,2825,2022-01-26,League,Bengaluru,Bengaluru Bulls,U Mumba,34,45,L,False
+8,2825,2022-01-26,League,Bengaluru,U Mumba,Bengaluru Bulls,45,34,W,False
+8,2826,2022-01-27,League,Bengaluru,Puneri Paltan,U.P. Yoddha,44,38,W,False
+8,2826,2022-01-27,League,Bengaluru,U.P. Yoddha,Puneri Paltan,38,44,L,False
+8,2827,2022-01-29,League,Bengaluru,Dabang Delhi K.C.,Gujarat Giants,41,22,W,False
+8,2827,2022-01-29,League,Bengaluru,Gujarat Giants,Dabang Delhi K.C.,22,41,L,False
+8,2829,2022-01-30,League,Bengaluru,Jaipur Pink Panthers,Patna Pirates,51,30,W,False
+8,2829,2022-01-30,League,Bengaluru,Patna Pirates,Jaipur Pink Panthers,30,51,L,False
+8,2830,2022-01-30,League,Bengaluru,Bengaluru Bulls,Tamil Thalaivas,24,42,L,False
+8,2830,2022-01-30,League,Bengaluru,Tamil Thalaivas,Bengaluru Bulls,42,24,W,False
+8,2831,2022-01-31,League,Bengaluru,Gujarat Giants,Haryana Steelers,32,26,W,False
+8,2831,2022-01-31,League,Bengaluru,Haryana Steelers,Gujarat Giants,26,32,L,False
+8,2832,2022-01-31,League,Bengaluru,Dabang Delhi K.C.,U Mumba,36,30,W,False
+8,2832,2022-01-31,League,Bengaluru,U Mumba,Dabang Delhi K.C.,30,36,L,False
+8,2833,2022-02-01,League,Bengaluru,Bengal Warriors,Gujarat Giants,25,34,L,False
+8,2833,2022-02-01,League,Bengaluru,Gujarat Giants,Bengal Warriors,34,25,W,False
+8,2834,2022-02-01,League,Bengaluru,Bengaluru Bulls,U.P. Yoddha,31,26,W,False
+8,2834,2022-02-01,League,Bengaluru,U.P. Yoddha,Bengaluru Bulls,26,31,L,False
+8,2835,2022-02-02,League,Bengaluru,Patna Pirates,U.P. Yoddha,37,35,W,False
+8,2835,2022-02-02,League,Bengaluru,U.P. Yoddha,Patna Pirates,35,37,L,False
+8,2836,2022-02-02,League,Bengaluru,Puneri Paltan,U Mumba,36,34,W,False
+8,2836,2022-02-02,League,Bengaluru,U Mumba,Puneri Paltan,34,36,L,False
+8,2837,2022-02-03,League,Bengaluru,Dabang Delhi K.C.,Jaipur Pink Panthers,30,36,L,False
+8,2837,2022-02-03,League,Bengaluru,Jaipur Pink Panthers,Dabang Delhi K.C.,36,30,W,False
+8,2838,2022-02-03,League,Bengaluru,Tamil Thalaivas,Telugu Titans,43,25,W,False
+8,2838,2022-02-03,League,Bengaluru,Telugu Titans,Tamil Thalaivas,25,43,L,False
+8,2839,2022-02-04,League,Bengaluru,Bengal Warriors,Haryana Steelers,29,46,L,False
+8,2839,2022-02-04,League,Bengaluru,Haryana Steelers,Bengal Warriors,46,29,W,False
+8,2840,2022-02-04,League,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,36,36,T,False
+8,2840,2022-02-04,League,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,36,36,T,False
+8,2841,2022-02-04,League,Bengaluru,Gujarat Giants,Patna Pirates,23,43,L,False
+8,2841,2022-02-04,League,Bengaluru,Patna Pirates,Gujarat Giants,43,23,W,False
+8,2842,2022-02-05,League,Bengaluru,Tamil Thalaivas,U Mumba,33,35,L,False
+8,2842,2022-02-05,League,Bengaluru,U Mumba,Tamil Thalaivas,35,33,W,False
+8,2843,2022-02-05,League,Bengaluru,Telugu Titans,U.P. Yoddha,35,39,L,False
+8,2843,2022-02-05,League,Bengaluru,U.P. Yoddha,Telugu Titans,39,35,W,False
+8,2845,2022-02-06,League,Bengaluru,Bengal Warriors,Patna Pirates,29,38,L,False
+8,2845,2022-02-06,League,Bengaluru,Patna Pirates,Bengal Warriors,38,29,W,False
+8,2846,2022-02-06,League,Bengaluru,Bengaluru Bulls,Gujarat Giants,36,40,L,False
+8,2846,2022-02-06,League,Bengaluru,Gujarat Giants,Bengaluru Bulls,40,36,W,False
+8,2848,2022-02-05,League,Bengaluru,Haryana Steelers,Jaipur Pink Panthers,35,28,W,False
+8,2848,2022-02-05,League,Bengaluru,Jaipur Pink Panthers,Haryana Steelers,28,35,L,False
+8,2850,2022-02-07,League,Bengaluru,Gujarat Giants,Jaipur Pink Panthers,31,36,L,False
+8,2850,2022-02-07,League,Bengaluru,Jaipur Pink Panthers,Gujarat Giants,36,31,W,False
+8,2851,2022-02-07,League,Bengaluru,Bengal Warriors,Telugu Titans,32,32,T,False
+8,2851,2022-02-07,League,Bengaluru,Telugu Titans,Bengal Warriors,32,32,T,False
+8,2852,2022-02-08,League,Bengaluru,Haryana Steelers,Tamil Thalaivas,37,29,W,False
+8,2852,2022-02-08,League,Bengaluru,Tamil Thalaivas,Haryana Steelers,29,37,L,False
+8,2853,2022-02-08,League,Bengaluru,Patna Pirates,U Mumba,47,36,W,False
+8,2853,2022-02-08,League,Bengaluru,U Mumba,Patna Pirates,36,47,L,False
+8,2854,2022-02-09,League,Bengaluru,Tamil Thalaivas,U.P. Yoddha,39,41,L,False
+8,2854,2022-02-09,League,Bengaluru,U.P. Yoddha,Tamil Thalaivas,41,39,W,False
+8,2855,2022-02-09,League,Bengaluru,Gujarat Giants,Telugu Titans,34,32,W,False
+8,2855,2022-02-09,League,Bengaluru,Telugu Titans,Gujarat Giants,32,34,L,False
+8,2856,2022-02-10,League,Bengaluru,Bengal Warriors,Dabang Delhi K.C.,39,39,T,False
+8,2856,2022-02-10,League,Bengaluru,Dabang Delhi K.C.,Bengal Warriors,39,39,T,False
+8,2857,2022-02-10,League,Bengaluru,Patna Pirates,Puneri Paltan,43,26,W,False
+8,2857,2022-02-10,League,Bengaluru,Puneri Paltan,Patna Pirates,26,43,L,False
+8,2858,2022-02-11,League,Bengaluru,Haryana Steelers,Puneri Paltan,27,45,L,False
+8,2858,2022-02-11,League,Bengaluru,Puneri Paltan,Haryana Steelers,45,27,W,False
+8,2861,2022-02-12,League,Bengaluru,Dabang Delhi K.C.,Tamil Thalaivas,32,31,W,False
+8,2861,2022-02-12,League,Bengaluru,Tamil Thalaivas,Dabang Delhi K.C.,31,32,L,False
+8,2862,2022-02-12,League,Bengaluru,Bengal Warriors,U Mumba,27,37,L,False
+8,2862,2022-02-12,League,Bengaluru,U Mumba,Bengal Warriors,37,27,W,False
+8,2863,2022-02-12,League,Bengaluru,Puneri Paltan,Telugu Titans,51,31,W,False
+8,2863,2022-02-12,League,Bengaluru,Telugu Titans,Puneri Paltan,31,51,L,False
+8,2864,2022-02-13,League,Bengaluru,Haryana Steelers,U Mumba,37,26,W,False
+8,2864,2022-02-13,League,Bengaluru,U Mumba,Haryana Steelers,26,37,L,False
+8,2867,2022-02-11,League,Bengaluru,Jaipur Pink Panthers,U.P. Yoddha,34,41,L,False
+8,2867,2022-02-11,League,Bengaluru,U.P. Yoddha,Jaipur Pink Panthers,41,34,W,False
+8,2868,2022-02-13,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,45,37,W,False
+8,2868,2022-02-13,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,37,45,L,False
+8,2869,2022-02-13,League,Bengaluru,Gujarat Giants,U.P. Yoddha,38,31,W,False
+8,2869,2022-02-13,League,Bengaluru,U.P. Yoddha,Gujarat Giants,31,38,L,False
+8,2870,2022-02-14,League,Bengaluru,Patna Pirates,Telugu Titans,38,30,W,False
+8,2870,2022-02-14,League,Bengaluru,Telugu Titans,Patna Pirates,30,38,L,False
+8,2871,2022-02-14,League,Bengaluru,Dabang Delhi K.C.,U.P. Yoddha,28,44,L,False
+8,2871,2022-02-14,League,Bengaluru,U.P. Yoddha,Dabang Delhi K.C.,44,28,W,False
+8,2872,2022-02-14,League,Bengaluru,Gujarat Giants,Puneri Paltan,31,31,T,False
+8,2872,2022-02-14,League,Bengaluru,Puneri Paltan,Gujarat Giants,31,31,T,False
+8,2873,2022-02-15,League,Bengaluru,Jaipur Pink Panthers,U Mumba,44,28,W,False
+8,2873,2022-02-15,League,Bengaluru,U Mumba,Jaipur Pink Panthers,28,44,L,False
+8,2874,2022-02-15,League,Bengaluru,Bengaluru Bulls,Patna Pirates,34,36,L,False
+8,2874,2022-02-15,League,Bengaluru,Patna Pirates,Bengaluru Bulls,36,34,W,False
+8,2875,2022-02-15,League,Bengaluru,Puneri Paltan,Tamil Thalaivas,43,31,W,False
+8,2875,2022-02-15,League,Bengaluru,Tamil Thalaivas,Puneri Paltan,31,43,L,False
+8,2876,2022-02-16,League,Bengaluru,Bengal Warriors,Tamil Thalaivas,52,21,W,False
+8,2876,2022-02-16,League,Bengaluru,Tamil Thalaivas,Bengal Warriors,21,52,L,False
+8,2877,2022-02-16,League,Bengaluru,Jaipur Pink Panthers,Telugu Titans,54,35,W,False
+8,2877,2022-02-16,League,Bengaluru,Telugu Titans,Jaipur Pink Panthers,35,54,L,False
+8,2878,2022-02-17,League,Bengaluru,U Mumba,U.P. Yoddha,28,35,L,False
+8,2878,2022-02-17,League,Bengaluru,U.P. Yoddha,U Mumba,35,28,W,False
+8,2879,2022-02-17,League,Bengaluru,Bengaluru Bulls,Haryana Steelers,46,24,W,False
+8,2879,2022-02-17,League,Bengaluru,Haryana Steelers,Bengaluru Bulls,24,46,L,False
+8,2880,2022-02-17,League,Bengaluru,Dabang Delhi K.C.,Patna Pirates,26,23,W,False
+8,2880,2022-02-17,League,Bengaluru,Patna Pirates,Dabang Delhi K.C.,23,26,L,False
+8,2881,2022-02-18,League,Bengaluru,Bengal Warriors,Puneri Paltan,43,36,W,False
+8,2881,2022-02-18,League,Bengaluru,Puneri Paltan,Bengal Warriors,36,43,L,False
+8,2882,2022-02-18,League,Bengaluru,Dabang Delhi K.C.,Telugu Titans,40,32,W,False
+8,2882,2022-02-18,League,Bengaluru,Telugu Titans,Dabang Delhi K.C.,32,40,L,False
+8,2883,2022-02-18,League,Bengaluru,Gujarat Giants,Tamil Thalaivas,43,33,W,False
+8,2883,2022-02-18,League,Bengaluru,Tamil Thalaivas,Gujarat Giants,33,43,L,False
+8,2884,2022-02-19,League,Bengaluru,Jaipur Pink Panthers,Puneri Paltan,30,37,L,False
+8,2884,2022-02-19,League,Bengaluru,Puneri Paltan,Jaipur Pink Panthers,37,30,W,False
+8,2885,2022-02-19,League,Bengaluru,Gujarat Giants,U Mumba,36,33,W,False
+8,2885,2022-02-19,League,Bengaluru,U Mumba,Gujarat Giants,33,36,L,False
+8,2886,2022-02-19,League,Bengaluru,Haryana Steelers,Patna Pirates,27,30,L,False
+8,2886,2022-02-19,League,Bengaluru,Patna Pirates,Haryana Steelers,30,27,W,False
+8,2887,2022-02-21,Playoffs,Bengaluru,Puneri Paltan,U.P. Yoddha,31,42,L,False
+8,2887,2022-02-21,Playoffs,Bengaluru,U.P. Yoddha,Puneri Paltan,42,31,W,False
+8,2888,2022-02-21,Playoffs,Bengaluru,Bengaluru Bulls,Gujarat Giants,49,29,W,False
+8,2888,2022-02-21,Playoffs,Bengaluru,Gujarat Giants,Bengaluru Bulls,29,49,L,False
+8,2889,2022-02-23,Semi Final,Bengaluru,Patna Pirates,U.P. Yoddha,38,27,W,False
+8,2889,2022-02-23,Semi Final,Bengaluru,U.P. Yoddha,Patna Pirates,27,38,L,False
+8,2890,2022-02-23,Semi Final,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,35,40,L,False
+8,2890,2022-02-23,Semi Final,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,40,35,W,False
+8,2891,2022-02-25,Final,Bengaluru,Dabang Delhi K.C.,Patna Pirates,37,36,W,False
+8,2891,2022-02-25,Final,Bengaluru,Patna Pirates,Dabang Delhi K.C.,36,37,L,False
+9,2892,2022-10-07,League,Bengaluru,Dabang Delhi K.C.,U Mumba,41,27,W,False
+9,2892,2022-10-07,League,Bengaluru,U Mumba,Dabang Delhi K.C.,27,41,L,False
+9,2893,2022-10-07,League,Bengaluru,Bengaluru Bulls,Telugu Titans,34,29,W,True
+9,2893,2022-10-07,League,Bengaluru,Telugu Titans,Bengaluru Bulls,29,34,L,False
+9,2894,2022-10-07,League,Bengaluru,Jaipur Pink Panthers,U.P. Yoddha,32,34,L,False
+9,2894,2022-10-07,League,Bengaluru,U.P. Yoddha,Jaipur Pink Panthers,34,32,W,False
+9,2895,2022-10-08,League,Bengaluru,Patna Pirates,Puneri Paltan,34,34,T,False
+9,2895,2022-10-08,League,Bengaluru,Puneri Paltan,Patna Pirates,34,34,T,False
+9,2896,2022-10-08,League,Bengaluru,Gujarat Giants,Tamil Thalaivas,31,31,T,False
+9,2896,2022-10-08,League,Bengaluru,Tamil Thalaivas,Gujarat Giants,31,31,T,False
+9,2897,2022-10-08,League,Bengaluru,Bengal Warriors,Haryana Steelers,33,41,L,False
+9,2897,2022-10-08,League,Bengaluru,Haryana Steelers,Bengal Warriors,41,33,W,False
+9,2898,2022-10-09,League,Bengaluru,Jaipur Pink Panthers,Patna Pirates,35,30,W,False
+9,2898,2022-10-09,League,Bengaluru,Patna Pirates,Jaipur Pink Panthers,30,35,L,False
+9,2899,2022-10-09,League,Bengaluru,Bengal Warriors,Telugu Titans,45,25,W,False
+9,2899,2022-10-09,League,Bengaluru,Telugu Titans,Bengal Warriors,25,45,L,False
+9,2900,2022-10-09,League,Bengaluru,Bengaluru Bulls,Puneri Paltan,41,39,W,True
+9,2900,2022-10-09,League,Bengaluru,Puneri Paltan,Bengaluru Bulls,39,41,L,False
+9,2901,2022-10-10,League,Bengaluru,U Mumba,U.P. Yoddha,30,23,W,False
+9,2901,2022-10-10,League,Bengaluru,U.P. Yoddha,U Mumba,23,30,L,False
+9,2902,2022-10-10,League,Bengaluru,Dabang Delhi K.C.,Gujarat Giants,53,33,W,False
+9,2902,2022-10-10,League,Bengaluru,Gujarat Giants,Dabang Delhi K.C.,33,53,L,False
+9,2903,2022-10-11,League,Bengaluru,Haryana Steelers,Tamil Thalaivas,27,22,W,False
+9,2903,2022-10-11,League,Bengaluru,Tamil Thalaivas,Haryana Steelers,22,27,L,False
+9,2904,2022-10-11,League,Bengaluru,Patna Pirates,Telugu Titans,21,30,L,False
+9,2904,2022-10-11,League,Bengaluru,Telugu Titans,Patna Pirates,30,21,W,False
+9,2905,2022-10-12,League,Bengaluru,Bengal Warriors,Bengaluru Bulls,42,33,W,False
+9,2905,2022-10-12,League,Bengaluru,Bengaluru Bulls,Bengal Warriors,33,42,L,True
+9,2906,2022-10-12,League,Bengaluru,Dabang Delhi K.C.,U.P. Yoddha,44,42,W,False
+9,2906,2022-10-12,League,Bengaluru,U.P. Yoddha,Dabang Delhi K.C.,42,44,L,False
+9,2907,2022-10-14,League,Bengaluru,Tamil Thalaivas,U Mumba,32,39,L,False
+9,2907,2022-10-14,League,Bengaluru,U Mumba,Tamil Thalaivas,39,32,W,False
+9,2908,2022-10-14,League,Bengaluru,Haryana Steelers,Jaipur Pink Panthers,31,44,L,False
+9,2908,2022-10-14,League,Bengaluru,Jaipur Pink Panthers,Haryana Steelers,44,31,W,False
+9,2909,2022-10-14,League,Bengaluru,Gujarat Giants,Puneri Paltan,47,37,W,False
+9,2909,2022-10-14,League,Bengaluru,Puneri Paltan,Gujarat Giants,37,47,L,False
+9,2910,2022-10-15,League,Bengaluru,Gujarat Giants,Jaipur Pink Panthers,18,25,L,False
+9,2910,2022-10-15,League,Bengaluru,Jaipur Pink Panthers,Gujarat Giants,25,18,W,False
+9,2911,2022-10-15,League,Bengaluru,Dabang Delhi K.C.,Telugu Titans,46,26,W,False
+9,2911,2022-10-15,League,Bengaluru,Telugu Titans,Dabang Delhi K.C.,26,46,L,False
+9,2912,2022-10-15,League,Bengaluru,Bengal Warriors,Patna Pirates,54,26,W,False
+9,2912,2022-10-15,League,Bengaluru,Patna Pirates,Bengal Warriors,26,54,L,False
+9,2913,2022-10-16,League,Bengaluru,Puneri Paltan,U Mumba,30,28,W,False
+9,2913,2022-10-16,League,Bengaluru,U Mumba,Puneri Paltan,28,30,L,False
+9,2914,2022-10-16,League,Bengaluru,Bengaluru Bulls,U.P. Yoddha,37,44,L,True
+9,2914,2022-10-16,League,Bengaluru,U.P. Yoddha,Bengaluru Bulls,44,37,W,False
+9,2915,2022-10-17,League,Bengaluru,Patna Pirates,Tamil Thalaivas,32,33,L,False
+9,2915,2022-10-17,League,Bengaluru,Tamil Thalaivas,Patna Pirates,33,32,W,False
+9,2916,2022-10-17,League,Bengaluru,Dabang Delhi K.C.,Haryana Steelers,38,36,W,False
+9,2916,2022-10-17,League,Bengaluru,Haryana Steelers,Dabang Delhi K.C.,36,38,L,False
+9,2917,2022-10-18,League,Bengaluru,Bengal Warriors,Jaipur Pink Panthers,24,39,L,False
+9,2917,2022-10-18,League,Bengaluru,Jaipur Pink Panthers,Bengal Warriors,39,24,W,False
+9,2918,2022-10-18,League,Bengaluru,Puneri Paltan,Telugu Titans,26,25,W,False
+9,2918,2022-10-18,League,Bengaluru,Telugu Titans,Puneri Paltan,25,26,L,False
+9,2919,2022-10-19,League,Bengaluru,Gujarat Giants,U.P. Yoddha,51,45,W,False
+9,2919,2022-10-19,League,Bengaluru,U.P. Yoddha,Gujarat Giants,45,51,L,False
+9,2920,2022-10-19,League,Bengaluru,Bengaluru Bulls,Tamil Thalaivas,45,28,W,True
+9,2920,2022-10-19,League,Bengaluru,Tamil Thalaivas,Bengaluru Bulls,28,45,L,False
+9,2921,2022-10-21,League,Bengaluru,Haryana Steelers,U Mumba,31,32,L,False
+9,2921,2022-10-21,League,Bengaluru,U Mumba,Haryana Steelers,32,31,W,False
+9,2922,2022-10-21,League,Bengaluru,Bengal Warriors,Puneri Paltan,25,27,L,False
+9,2922,2022-10-21,League,Bengaluru,Puneri Paltan,Bengal Warriors,27,25,W,False
+9,2923,2022-10-21,League,Bengaluru,Dabang Delhi K.C.,Patna Pirates,33,37,L,False
+9,2923,2022-10-21,League,Bengaluru,Patna Pirates,Dabang Delhi K.C.,37,33,W,False
+9,2924,2022-10-22,League,Bengaluru,Bengaluru Bulls,U Mumba,42,32,W,True
+9,2924,2022-10-22,League,Bengaluru,U Mumba,Bengaluru Bulls,32,42,L,False
+9,2925,2022-10-22,League,Bengaluru,Jaipur Pink Panthers,Telugu Titans,51,27,W,False
+9,2925,2022-10-22,League,Bengaluru,Telugu Titans,Jaipur Pink Panthers,27,51,L,False
+9,2926,2022-10-22,League,Bengaluru,Gujarat Giants,Haryana Steelers,42,38,W,False
+9,2926,2022-10-22,League,Bengaluru,Haryana Steelers,Gujarat Giants,38,42,L,False
+9,2927,2022-10-23,League,Bengaluru,Bengaluru Bulls,Patna Pirates,31,31,T,True
+9,2927,2022-10-23,League,Bengaluru,Patna Pirates,Bengaluru Bulls,31,31,T,False
+9,2928,2022-10-23,League,Bengaluru,Tamil Thalaivas,U.P. Yoddha,24,41,L,False
+9,2928,2022-10-23,League,Bengaluru,U.P. Yoddha,Tamil Thalaivas,41,24,W,False
+9,2929,2022-10-25,League,Bengaluru,Jaipur Pink Panthers,Puneri Paltan,24,32,L,False
+9,2929,2022-10-25,League,Bengaluru,Puneri Paltan,Jaipur Pink Panthers,32,24,W,False
+9,2930,2022-10-25,League,Bengaluru,Haryana Steelers,Telugu Titans,43,24,W,False
+9,2930,2022-10-25,League,Bengaluru,Telugu Titans,Haryana Steelers,24,43,L,False
+9,2931,2022-10-26,League,Bengaluru,Gujarat Giants,U Mumba,29,37,L,False
+9,2931,2022-10-26,League,Bengaluru,U Mumba,Gujarat Giants,37,29,W,False
+9,2932,2022-10-26,League,Bengaluru,Bengal Warriors,Dabang Delhi K.C.,35,30,W,False
+9,2932,2022-10-26,League,Bengaluru,Dabang Delhi K.C.,Bengal Warriors,30,35,L,False
+9,2933,2022-10-28,League,Pune,Jaipur Pink Panthers,Tamil Thalaivas,27,38,L,False
+9,2933,2022-10-28,League,Pune,Tamil Thalaivas,Jaipur Pink Panthers,38,27,W,False
+9,2934,2022-10-28,League,Pune,Haryana Steelers,Puneri Paltan,27,27,T,False
+9,2934,2022-10-28,League,Pune,Puneri Paltan,Haryana Steelers,27,27,T,True
+9,2935,2022-10-28,League,Pune,Patna Pirates,U.P. Yoddha,34,29,W,False
+9,2935,2022-10-28,League,Pune,U.P. Yoddha,Patna Pirates,29,34,L,False
+9,2936,2022-10-29,League,Pune,Bengaluru Bulls,Dabang Delhi K.C.,47,43,W,False
+9,2936,2022-10-29,League,Pune,Dabang Delhi K.C.,Bengaluru Bulls,43,47,L,False
+9,2937,2022-10-29,League,Pune,Gujarat Giants,Telugu Titans,30,19,W,False
+9,2937,2022-10-29,League,Pune,Telugu Titans,Gujarat Giants,19,30,L,False
+9,2938,2022-10-29,League,Pune,Bengal Warriors,U Mumba,25,36,L,False
+9,2938,2022-10-29,League,Pune,U Mumba,Bengal Warriors,36,25,W,False
+9,2939,2022-10-30,League,Pune,Bengaluru Bulls,Jaipur Pink Panthers,37,31,W,False
+9,2939,2022-10-30,League,Pune,Jaipur Pink Panthers,Bengaluru Bulls,31,37,L,False
+9,2940,2022-10-30,League,Pune,Dabang Delhi K.C.,Tamil Thalaivas,39,49,L,False
+9,2940,2022-10-30,League,Pune,Tamil Thalaivas,Dabang Delhi K.C.,49,39,W,False
+9,2941,2022-10-31,League,Pune,Gujarat Giants,Patna Pirates,28,34,L,False
+9,2941,2022-10-31,League,Pune,Patna Pirates,Gujarat Giants,34,28,W,False
+9,2942,2022-10-31,League,Pune,Telugu Titans,U.P. Yoddha,24,43,L,False
+9,2942,2022-10-31,League,Pune,U.P. Yoddha,Telugu Titans,43,24,W,False
+9,2943,2022-11-01,League,Pune,Dabang Delhi K.C.,Puneri Paltan,38,43,L,False
+9,2943,2022-11-01,League,Pune,Puneri Paltan,Dabang Delhi K.C.,43,38,W,True
+9,2944,2022-11-01,League,Pune,Bengaluru Bulls,Haryana Steelers,27,29,L,False
+9,2944,2022-11-01,League,Pune,Haryana Steelers,Bengaluru Bulls,29,27,W,False
+9,2945,2022-11-02,League,Pune,Telugu Titans,U Mumba,37,40,L,False
+9,2945,2022-11-02,League,Pune,U Mumba,Telugu Titans,40,37,W,False
+9,2946,2022-11-02,League,Pune,Bengal Warriors,Tamil Thalaivas,41,41,T,False
+9,2946,2022-11-02,League,Pune,Tamil Thalaivas,Bengal Warriors,41,41,T,False
+9,2947,2022-11-04,League,Pune,Patna Pirates,U Mumba,34,31,W,False
+9,2947,2022-11-04,League,Pune,U Mumba,Patna Pirates,31,34,L,False
+9,2948,2022-11-04,League,Pune,Dabang Delhi K.C.,Jaipur Pink Panthers,40,45,L,False
+9,2948,2022-11-04,League,Pune,Jaipur Pink Panthers,Dabang Delhi K.C.,45,40,W,False
+9,2949,2022-11-04,League,Pune,Puneri Paltan,U.P. Yoddha,40,31,W,True
+9,2949,2022-11-04,League,Pune,U.P. Yoddha,Puneri Paltan,31,40,L,False
+9,2950,2022-11-05,League,Pune,Bengal Warriors,Gujarat Giants,45,40,W,False
+9,2950,2022-11-05,League,Pune,Gujarat Giants,Bengal Warriors,40,45,L,False
+9,2951,2022-11-05,League,Pune,Tamil Thalaivas,Telugu Titans,39,31,W,False
+9,2951,2022-11-05,League,Pune,Telugu Titans,Tamil Thalaivas,31,39,L,False
+9,2952,2022-11-05,League,Pune,Haryana Steelers,U.P. Yoddha,36,36,T,False
+9,2952,2022-11-05,League,Pune,U.P. Yoddha,Haryana Steelers,36,36,T,False
+9,2953,2022-11-06,League,Pune,Bengaluru Bulls,Gujarat Giants,44,46,L,False
+9,2953,2022-11-06,League,Pune,Gujarat Giants,Bengaluru Bulls,46,44,W,False
+9,2954,2022-11-06,League,Pune,Puneri Paltan,Tamil Thalaivas,34,35,L,True
+9,2954,2022-11-06,League,Pune,Tamil Thalaivas,Puneri Paltan,35,34,W,False
+9,2955,2022-11-07,League,Pune,Jaipur Pink Panthers,U Mumba,42,39,W,False
+9,2955,2022-11-07,League,Pune,U Mumba,Jaipur Pink Panthers,39,42,L,False
+9,2956,2022-11-07,League,Pune,Haryana Steelers,Patna Pirates,32,41,L,False
+9,2956,2022-11-07,League,Pune,Patna Pirates,Haryana Steelers,41,32,W,False
+9,2957,2022-11-08,League,Pune,Bengal Warriors,U.P. Yoddha,41,41,T,False
+9,2957,2022-11-08,League,Pune,U.P. Yoddha,Bengal Warriors,41,41,T,False
+9,2958,2022-11-08,League,Pune,Dabang Delhi K.C.,Telugu Titans,40,33,W,False
+9,2958,2022-11-08,League,Pune,Telugu Titans,Dabang Delhi K.C.,33,40,L,False
+9,2959,2022-11-09,League,Pune,Bengaluru Bulls,Haryana Steelers,36,33,W,False
+9,2959,2022-11-09,League,Pune,Haryana Steelers,Bengaluru Bulls,33,36,L,False
+9,2960,2022-11-09,League,Pune,Puneri Paltan,Tamil Thalaivas,35,34,W,True
+9,2960,2022-11-09,League,Pune,Tamil Thalaivas,Puneri Paltan,34,35,L,False
+9,2961,2022-11-11,League,Pune,Haryana Steelers,U.P. Yoddha,34,40,L,False
+9,2961,2022-11-11,League,Pune,U.P. Yoddha,Haryana Steelers,40,34,W,False
+9,2962,2022-11-11,League,Pune,Puneri Paltan,U Mumba,33,34,L,True
+9,2962,2022-11-11,League,Pune,U Mumba,Puneri Paltan,34,33,W,False
+9,2963,2022-11-11,League,Pune,Jaipur Pink Panthers,Patna Pirates,30,37,L,False
+9,2963,2022-11-11,League,Pune,Patna Pirates,Jaipur Pink Panthers,37,30,W,False
+9,2964,2022-11-12,League,Pune,Bengal Warriors,Gujarat Giants,46,27,W,False
+9,2964,2022-11-12,League,Pune,Gujarat Giants,Bengal Warriors,27,46,L,False
+9,2965,2022-11-12,League,Pune,Telugu Titans,U.P. Yoddha,30,41,L,False
+9,2965,2022-11-12,League,Pune,U.P. Yoddha,Telugu Titans,41,30,W,False
+9,2966,2022-11-12,League,Pune,Dabang Delhi K.C.,Jaipur Pink Panthers,32,57,L,False
+9,2966,2022-11-12,League,Pune,Jaipur Pink Panthers,Dabang Delhi K.C.,57,32,W,False
+9,2967,2022-11-13,League,Pune,Patna Pirates,U Mumba,23,36,L,False
+9,2967,2022-11-13,League,Pune,U Mumba,Patna Pirates,36,23,W,False
+9,2968,2022-11-13,League,Pune,Bengaluru Bulls,Tamil Thalaivas,40,34,W,False
+9,2968,2022-11-13,League,Pune,Tamil Thalaivas,Bengaluru Bulls,34,40,L,False
+9,2969,2022-11-14,League,Pune,Bengal Warriors,Puneri Paltan,27,43,L,False
+9,2969,2022-11-14,League,Pune,Puneri Paltan,Bengal Warriors,43,27,W,True
+9,2970,2022-11-14,League,Pune,Gujarat Giants,Haryana Steelers,32,33,L,False
+9,2970,2022-11-14,League,Pune,Haryana Steelers,Gujarat Giants,33,32,W,False
+9,2971,2022-11-15,League,Pune,Jaipur Pink Panthers,U Mumba,32,22,W,False
+9,2971,2022-11-15,League,Pune,U Mumba,Jaipur Pink Panthers,22,32,L,False
+9,2972,2022-11-15,League,Pune,Bengaluru Bulls,Telugu Titans,49,38,W,False
+9,2972,2022-11-15,League,Pune,Telugu Titans,Bengaluru Bulls,38,49,L,False
+9,2973,2022-11-16,League,Pune,Patna Pirates,Tamil Thalaivas,33,33,T,False
+9,2973,2022-11-16,League,Pune,Tamil Thalaivas,Patna Pirates,33,33,T,False
+9,2974,2022-11-16,League,Pune,Dabang Delhi K.C.,U.P. Yoddha,31,50,L,False
+9,2974,2022-11-16,League,Pune,U.P. Yoddha,Dabang Delhi K.C.,50,31,W,False
+9,2975,2022-11-18,League,Hyderabad,Haryana Steelers,Puneri Paltan,28,41,L,False
+9,2975,2022-11-18,League,Hyderabad,Puneri Paltan,Haryana Steelers,41,28,W,False
+9,2976,2022-11-18,League,Hyderabad,Bengal Warriors,Telugu Titans,36,28,W,False
+9,2976,2022-11-18,League,Hyderabad,Telugu Titans,Bengal Warriors,28,36,L,True
+9,2977,2022-11-18,League,Hyderabad,Bengaluru Bulls,Gujarat Giants,45,38,W,False
+9,2977,2022-11-18,League,Hyderabad,Gujarat Giants,Bengaluru Bulls,38,45,L,False
+9,2978,2022-11-19,League,Hyderabad,Jaipur Pink Panthers,U.P. Yoddha,42,29,W,False
+9,2978,2022-11-19,League,Hyderabad,U.P. Yoddha,Jaipur Pink Panthers,29,42,L,False
+9,2979,2022-11-19,League,Hyderabad,Telugu Titans,U Mumba,32,26,W,True
+9,2979,2022-11-19,League,Hyderabad,U Mumba,Telugu Titans,26,32,L,False
+9,2980,2022-11-19,League,Hyderabad,Dabang Delhi K.C.,Patna Pirates,30,27,W,False
+9,2980,2022-11-19,League,Hyderabad,Patna Pirates,Dabang Delhi K.C.,27,30,L,False
+9,2981,2022-11-20,League,Hyderabad,Dabang Delhi K.C.,Haryana Steelers,42,30,W,False
+9,2981,2022-11-20,League,Hyderabad,Haryana Steelers,Dabang Delhi K.C.,30,42,L,False
+9,2982,2022-11-20,League,Hyderabad,Bengaluru Bulls,Puneri Paltan,33,35,L,False
+9,2982,2022-11-20,League,Hyderabad,Puneri Paltan,Bengaluru Bulls,35,33,W,False
+9,2983,2022-11-21,League,Hyderabad,Bengal Warriors,Tamil Thalaivas,30,35,L,False
+9,2983,2022-11-21,League,Hyderabad,Tamil Thalaivas,Bengal Warriors,35,30,W,False
+9,2984,2022-11-21,League,Hyderabad,Gujarat Giants,U.P. Yoddha,31,35,L,False
+9,2984,2022-11-21,League,Hyderabad,U.P. Yoddha,Gujarat Giants,35,31,W,False
+9,2985,2022-11-22,League,Hyderabad,Tamil Thalaivas,U Mumba,34,20,W,False
+9,2985,2022-11-22,League,Hyderabad,U Mumba,Tamil Thalaivas,20,34,L,False
+9,2986,2022-11-22,League,Hyderabad,Patna Pirates,Telugu Titans,36,35,W,False
+9,2986,2022-11-22,League,Hyderabad,Telugu Titans,Patna Pirates,35,36,L,True
+9,2987,2022-11-23,League,Hyderabad,Jaipur Pink Panthers,Puneri Paltan,32,39,L,False
+9,2987,2022-11-23,League,Hyderabad,Puneri Paltan,Jaipur Pink Panthers,39,32,W,False
+9,2988,2022-11-23,League,Hyderabad,Bengal Warriors,Bengaluru Bulls,41,38,W,False
+9,2988,2022-11-23,League,Hyderabad,Bengaluru Bulls,Bengal Warriors,38,41,L,False
+9,2989,2022-11-25,League,Hyderabad,Dabang Delhi K.C.,Gujarat Giants,50,47,W,False
+9,2989,2022-11-25,League,Hyderabad,Gujarat Giants,Dabang Delhi K.C.,47,50,L,False
+9,2990,2022-11-25,League,Hyderabad,Jaipur Pink Panthers,Tamil Thalaivas,41,26,W,False
+9,2990,2022-11-25,League,Hyderabad,Tamil Thalaivas,Jaipur Pink Panthers,26,41,L,False
+9,2991,2022-11-25,League,Hyderabad,Haryana Steelers,Patna Pirates,33,23,W,False
+9,2991,2022-11-25,League,Hyderabad,Patna Pirates,Haryana Steelers,23,33,L,False
+9,2992,2022-11-26,League,Hyderabad,Bengal Warriors,U Mumba,41,49,L,False
+9,2992,2022-11-26,League,Hyderabad,U Mumba,Bengal Warriors,49,41,W,False
+9,2993,2022-11-26,League,Hyderabad,Puneri Paltan,Telugu Titans,38,25,W,False
+9,2993,2022-11-26,League,Hyderabad,Telugu Titans,Puneri Paltan,25,38,L,True
+9,2994,2022-11-26,League,Hyderabad,Patna Pirates,U.P. Yoddha,33,35,L,False
+9,2994,2022-11-26,League,Hyderabad,U.P. Yoddha,Patna Pirates,35,33,W,False
+9,2995,2022-11-27,League,Hyderabad,Gujarat Giants,Tamil Thalaivas,39,42,L,False
+9,2995,2022-11-27,League,Hyderabad,Tamil Thalaivas,Gujarat Giants,42,39,W,False
+9,2996,2022-11-27,League,Hyderabad,Bengaluru Bulls,Dabang Delhi K.C.,52,49,W,False
+9,2996,2022-11-27,League,Hyderabad,Dabang Delhi K.C.,Bengaluru Bulls,49,52,L,False
+9,2997,2022-11-28,League,Hyderabad,Bengal Warriors,U.P. Yoddha,32,33,L,False
+9,2997,2022-11-28,League,Hyderabad,U.P. Yoddha,Bengal Warriors,33,32,W,False
+9,2998,2022-11-28,League,Hyderabad,Jaipur Pink Panthers,Telugu Titans,48,28,W,False
+9,2998,2022-11-28,League,Hyderabad,Telugu Titans,Jaipur Pink Panthers,28,48,L,True
+9,2999,2022-11-29,League,Hyderabad,Gujarat Giants,Puneri Paltan,51,39,W,False
+9,2999,2022-11-29,League,Hyderabad,Puneri Paltan,Gujarat Giants,39,51,L,False
+9,3000,2022-11-29,League,Hyderabad,Haryana Steelers,U Mumba,35,33,W,False
+9,3000,2022-11-29,League,Hyderabad,U Mumba,Haryana Steelers,33,35,L,False
+9,3001,2022-11-30,League,Hyderabad,Bengaluru Bulls,Jaipur Pink Panthers,25,45,L,False
+9,3001,2022-11-30,League,Hyderabad,Jaipur Pink Panthers,Bengaluru Bulls,45,25,W,False
+9,3002,2022-11-30,League,Hyderabad,Dabang Delhi K.C.,Tamil Thalaivas,37,37,T,False
+9,3002,2022-11-30,League,Hyderabad,Tamil Thalaivas,Dabang Delhi K.C.,37,37,T,False
+9,3003,2022-12-02,League,Hyderabad,U Mumba,U.P. Yoddha,28,38,L,False
+9,3003,2022-12-02,League,Hyderabad,U.P. Yoddha,U Mumba,38,28,W,False
+9,3004,2022-12-02,League,Hyderabad,Gujarat Giants,Patna Pirates,40,34,W,False
+9,3004,2022-12-02,League,Hyderabad,Patna Pirates,Gujarat Giants,34,40,L,False
+9,3005,2022-12-02,League,Hyderabad,Bengal Warriors,Haryana Steelers,26,32,L,False
+9,3005,2022-12-02,League,Hyderabad,Haryana Steelers,Bengal Warriors,32,26,W,False
+9,3006,2022-12-03,League,Hyderabad,Dabang Delhi K.C.,Puneri Paltan,44,47,L,False
+9,3006,2022-12-03,League,Hyderabad,Puneri Paltan,Dabang Delhi K.C.,47,44,W,False
+9,3007,2022-12-03,League,Hyderabad,Tamil Thalaivas,Telugu Titans,52,24,W,False
+9,3007,2022-12-03,League,Hyderabad,Telugu Titans,Tamil Thalaivas,24,52,L,True
+9,3008,2022-12-03,League,Hyderabad,Bengal Warriors,Jaipur Pink Panthers,31,57,L,False
+9,3008,2022-12-03,League,Hyderabad,Jaipur Pink Panthers,Bengal Warriors,57,31,W,False
+9,3009,2022-12-04,League,Hyderabad,Gujarat Giants,U Mumba,38,36,W,False
+9,3009,2022-12-04,League,Hyderabad,U Mumba,Gujarat Giants,36,38,L,False
+9,3010,2022-12-04,League,Hyderabad,Bengaluru Bulls,U.P. Yoddha,38,35,W,False
+9,3010,2022-12-04,League,Hyderabad,U.P. Yoddha,Bengaluru Bulls,35,38,L,False
+9,3011,2022-12-05,League,Hyderabad,Patna Pirates,Puneri Paltan,30,44,L,False
+9,3011,2022-12-05,League,Hyderabad,Puneri Paltan,Patna Pirates,44,30,W,False
+9,3012,2022-12-05,League,Hyderabad,Haryana Steelers,Jaipur Pink Panthers,30,44,L,False
+9,3012,2022-12-05,League,Hyderabad,Jaipur Pink Panthers,Haryana Steelers,44,30,W,False
+9,3013,2022-12-06,League,Hyderabad,Dabang Delhi K.C.,U Mumba,41,24,W,False
+9,3013,2022-12-06,League,Hyderabad,U Mumba,Dabang Delhi K.C.,24,41,L,False
+9,3014,2022-12-06,League,Hyderabad,Gujarat Giants,Telugu Titans,44,30,W,False
+9,3014,2022-12-06,League,Hyderabad,Telugu Titans,Gujarat Giants,30,44,L,True
+9,3015,2022-12-07,League,Hyderabad,Bengaluru Bulls,Patna Pirates,57,44,W,False
+9,3015,2022-12-07,League,Hyderabad,Patna Pirates,Bengaluru Bulls,44,57,L,False
+9,3016,2022-12-07,League,Hyderabad,Tamil Thalaivas,U.P. Yoddha,43,28,W,False
+9,3016,2022-12-07,League,Hyderabad,U.P. Yoddha,Tamil Thalaivas,28,43,L,False
+9,3017,2022-12-08,League,Hyderabad,Bengal Warriors,Dabang Delhi K.C.,46,46,T,False
+9,3017,2022-12-08,League,Hyderabad,Dabang Delhi K.C.,Bengal Warriors,46,46,T,False
+9,3018,2022-12-08,League,Hyderabad,Haryana Steelers,Telugu Titans,50,33,W,False
+9,3018,2022-12-08,League,Hyderabad,Telugu Titans,Haryana Steelers,33,50,L,True
+9,3019,2022-12-09,League,Hyderabad,Gujarat Giants,Jaipur Pink Panthers,51,51,T,False
+9,3019,2022-12-09,League,Hyderabad,Jaipur Pink Panthers,Gujarat Giants,51,51,T,False
+9,3020,2022-12-09,League,Hyderabad,Puneri Paltan,U.P. Yoddha,41,45,L,False
+9,3020,2022-12-09,League,Hyderabad,U.P. Yoddha,Puneri Paltan,45,41,W,False
+9,3021,2022-12-10,League,Hyderabad,Bengaluru Bulls,U Mumba,30,36,L,False
+9,3021,2022-12-10,League,Hyderabad,U Mumba,Bengaluru Bulls,36,30,W,False
+9,3022,2022-12-10,League,Hyderabad,Haryana Steelers,Tamil Thalaivas,61,38,W,False
+9,3022,2022-12-10,League,Hyderabad,Tamil Thalaivas,Haryana Steelers,38,61,L,False
+9,3023,2022-12-10,League,Hyderabad,Bengal Warriors,Patna Pirates,38,49,L,False
+9,3023,2022-12-10,League,Hyderabad,Patna Pirates,Bengal Warriors,49,38,W,False
+9,3024,2022-12-13,Playoffs,Mumbai,Bengaluru Bulls,Dabang Delhi K.C.,56,24,W,False
+9,3024,2022-12-13,Playoffs,Mumbai,Dabang Delhi K.C.,Bengaluru Bulls,24,56,L,False
+9,3025,2022-12-13,Playoffs,Mumbai,Tamil Thalaivas,U.P. Yoddha,36,36,T,False
+9,3025,2022-12-13,Playoffs,Mumbai,U.P. Yoddha,Tamil Thalaivas,36,36,T,False
+9,3026,2022-12-15,Semi Final,Mumbai,Bengaluru Bulls,Jaipur Pink Panthers,29,49,L,False
+9,3026,2022-12-15,Semi Final,Mumbai,Jaipur Pink Panthers,Bengaluru Bulls,49,29,W,False
+9,3027,2022-12-15,Semi Final,Mumbai,Puneri Paltan,Tamil Thalaivas,39,37,W,False
+9,3027,2022-12-15,Semi Final,Mumbai,Tamil Thalaivas,Puneri Paltan,37,39,L,False
+9,3028,2022-12-17,Final,Mumbai,Jaipur Pink Panthers,Puneri Paltan,33,29,W,False
+9,3028,2022-12-17,Final,Mumbai,Puneri Paltan,Jaipur Pink Panthers,29,33,L,False
+10,3029,2023-12-02,League,Ahmedabad,Gujarat Giants,Telugu Titans,38,32,W,True
+10,3029,2023-12-02,League,Ahmedabad,Telugu Titans,Gujarat Giants,32,38,L,False
+10,3030,2023-12-02,League,Ahmedabad,U Mumba,U.P. Yoddha,34,31,W,False
+10,3030,2023-12-02,League,Ahmedabad,U.P. Yoddha,U Mumba,31,34,L,False
+10,3031,2023-12-03,League,Ahmedabad,Dabang Delhi K.C.,Tamil Thalaivas,31,42,L,False
+10,3031,2023-12-03,League,Ahmedabad,Tamil Thalaivas,Dabang Delhi K.C.,42,31,W,False
+10,3032,2023-12-03,League,Ahmedabad,Bengaluru Bulls,Gujarat Giants,31,34,L,False
+10,3032,2023-12-03,League,Ahmedabad,Gujarat Giants,Bengaluru Bulls,34,31,W,True
+10,3033,2023-12-04,League,Ahmedabad,Jaipur Pink Panthers,Puneri Paltan,33,37,L,False
+10,3033,2023-12-04,League,Ahmedabad,Puneri Paltan,Jaipur Pink Panthers,37,33,W,False
+10,3034,2023-12-04,League,Ahmedabad,Bengal Warriors,Bengaluru Bulls,32,30,W,False
+10,3034,2023-12-04,League,Ahmedabad,Bengaluru Bulls,Bengal Warriors,30,32,L,False
+10,3035,2023-12-05,League,Ahmedabad,Gujarat Giants,U Mumba,39,37,W,True
+10,3035,2023-12-05,League,Ahmedabad,U Mumba,Gujarat Giants,37,39,L,False
+10,3036,2023-12-06,League,Ahmedabad,Patna Pirates,Telugu Titans,50,28,W,False
+10,3036,2023-12-06,League,Ahmedabad,Telugu Titans,Patna Pirates,28,50,L,False
+10,3037,2023-12-06,League,Ahmedabad,Haryana Steelers,U.P. Yoddha,27,57,L,False
+10,3037,2023-12-06,League,Ahmedabad,U.P. Yoddha,Haryana Steelers,57,27,W,False
+10,3038,2023-12-07,League,Ahmedabad,Bengal Warriors,Jaipur Pink Panthers,28,28,T,False
+10,3038,2023-12-07,League,Ahmedabad,Jaipur Pink Panthers,Bengal Warriors,28,28,T,False
+10,3039,2023-12-07,League,Ahmedabad,Gujarat Giants,Patna Pirates,30,33,L,True
+10,3039,2023-12-07,League,Ahmedabad,Patna Pirates,Gujarat Giants,33,30,W,False
+10,3040,2023-12-08,League,Bengaluru,Bengaluru Bulls,Dabang Delhi K.C.,31,38,L,True
+10,3040,2023-12-08,League,Bengaluru,Dabang Delhi K.C.,Bengaluru Bulls,38,31,W,False
+10,3041,2023-12-08,League,Bengaluru,Puneri Paltan,U Mumba,43,32,W,False
+10,3041,2023-12-08,League,Bengaluru,U Mumba,Puneri Paltan,32,43,L,False
+10,3042,2023-12-09,League,Bengaluru,Bengaluru Bulls,Haryana Steelers,32,38,L,True
+10,3042,2023-12-09,League,Bengaluru,Haryana Steelers,Bengaluru Bulls,38,32,W,False
+10,3043,2023-12-09,League,Bengaluru,Telugu Titans,U.P. Yoddha,33,48,L,False
+10,3043,2023-12-09,League,Bengaluru,U.P. Yoddha,Telugu Titans,48,33,W,False
+10,3044,2023-12-10,League,Bengaluru,Bengal Warriors,Tamil Thalaivas,48,38,W,False
+10,3044,2023-12-10,League,Bengaluru,Tamil Thalaivas,Bengal Warriors,38,48,L,False
+10,3045,2023-12-10,League,Bengaluru,Dabang Delhi K.C.,Haryana Steelers,33,35,L,False
+10,3045,2023-12-10,League,Bengaluru,Haryana Steelers,Dabang Delhi K.C.,35,33,W,False
+10,3046,2023-12-11,League,Bengaluru,Gujarat Giants,Jaipur Pink Panthers,32,35,L,False
+10,3046,2023-12-11,League,Bengaluru,Jaipur Pink Panthers,Gujarat Giants,35,32,W,False
+10,3047,2023-12-11,League,Bengaluru,Bengaluru Bulls,U.P. Yoddha,38,36,W,True
+10,3047,2023-12-11,League,Bengaluru,U.P. Yoddha,Bengaluru Bulls,36,38,L,False
+10,3048,2023-12-12,League,Bengaluru,Bengal Warriors,Patna Pirates,60,42,W,False
+10,3048,2023-12-12,League,Bengaluru,Patna Pirates,Bengal Warriors,42,60,L,False
+10,3049,2023-12-13,League,Bengaluru,Tamil Thalaivas,Telugu Titans,38,36,W,False
+10,3049,2023-12-13,League,Bengaluru,Telugu Titans,Tamil Thalaivas,36,38,L,False
+10,3050,2023-12-13,League,Bengaluru,Bengaluru Bulls,Jaipur Pink Panthers,32,30,W,True
+10,3050,2023-12-13,League,Bengaluru,Jaipur Pink Panthers,Bengaluru Bulls,30,32,L,False
+10,3051,2023-12-15,League,Pune,Patna Pirates,U Mumba,40,42,L,False
+10,3051,2023-12-15,League,Pune,U Mumba,Patna Pirates,42,40,W,False
+10,3052,2023-12-15,League,Pune,Haryana Steelers,Puneri Paltan,44,39,W,False
+10,3052,2023-12-15,League,Pune,Puneri Paltan,Haryana Steelers,39,44,L,True
+10,3053,2023-12-16,League,Pune,Bengal Warriors,Puneri Paltan,19,49,L,False
+10,3053,2023-12-16,League,Pune,Puneri Paltan,Bengal Warriors,49,19,W,True
+10,3054,2023-12-16,League,Pune,Dabang Delhi K.C.,Telugu Titans,51,40,W,False
+10,3054,2023-12-16,League,Pune,Telugu Titans,Dabang Delhi K.C.,40,51,L,False
+10,3055,2023-12-17,League,Pune,Jaipur Pink Panthers,Patna Pirates,29,28,W,False
+10,3055,2023-12-17,League,Pune,Patna Pirates,Jaipur Pink Panthers,28,29,L,False
+10,3056,2023-12-17,League,Pune,Tamil Thalaivas,U Mumba,33,46,L,False
+10,3056,2023-12-17,League,Pune,U Mumba,Tamil Thalaivas,46,33,W,False
+10,3057,2023-12-18,League,Pune,Bengal Warriors,U.P. Yoddha,37,37,T,False
+10,3057,2023-12-18,League,Pune,U.P. Yoddha,Bengal Warriors,37,37,T,False
+10,3058,2023-12-18,League,Pune,Dabang Delhi K.C.,Puneri Paltan,23,30,L,False
+10,3058,2023-12-18,League,Pune,Puneri Paltan,Dabang Delhi K.C.,30,23,W,True
+10,3059,2023-12-19,League,Pune,Gujarat Giants,Haryana Steelers,29,31,L,False
+10,3059,2023-12-19,League,Pune,Haryana Steelers,Gujarat Giants,31,29,W,False
+10,3060,2023-12-20,League,Pune,Jaipur Pink Panthers,U.P. Yoddha,41,24,W,False
+10,3060,2023-12-20,League,Pune,U.P. Yoddha,Jaipur Pink Panthers,24,41,L,False
+10,3061,2023-12-20,League,Pune,Bengaluru Bulls,Puneri Paltan,18,43,L,False
+10,3061,2023-12-20,League,Pune,Puneri Paltan,Bengaluru Bulls,43,18,W,True
+10,3062,2023-12-22,League,Chennai,Patna Pirates,Tamil Thalaivas,46,33,W,False
+10,3062,2023-12-22,League,Chennai,Tamil Thalaivas,Patna Pirates,33,46,L,True
+10,3063,2023-12-22,League,Chennai,Haryana Steelers,Telugu Titans,36,37,L,False
+10,3063,2023-12-22,League,Chennai,Telugu Titans,Haryana Steelers,37,36,W,False
+10,3064,2023-12-23,League,Chennai,Jaipur Pink Panthers,Tamil Thalaivas,25,24,W,False
+10,3064,2023-12-23,League,Chennai,Tamil Thalaivas,Jaipur Pink Panthers,24,25,L,True
+10,3065,2023-12-23,League,Chennai,Gujarat Giants,U.P. Yoddha,38,30,W,False
+10,3065,2023-12-23,League,Chennai,U.P. Yoddha,Gujarat Giants,30,38,L,False
+10,3066,2023-12-24,League,Chennai,Bengal Warriors,U Mumba,37,39,L,False
+10,3066,2023-12-24,League,Chennai,U Mumba,Bengal Warriors,39,37,W,False
+10,3067,2023-12-24,League,Chennai,Bengaluru Bulls,Telugu Titans,33,31,W,False
+10,3067,2023-12-24,League,Chennai,Telugu Titans,Bengaluru Bulls,31,33,L,False
+10,3068,2023-12-25,League,Chennai,Bengal Warriors,Dabang Delhi K.C.,29,38,L,False
+10,3068,2023-12-25,League,Chennai,Dabang Delhi K.C.,Bengal Warriors,38,29,W,False
+10,3069,2023-12-25,League,Chennai,Haryana Steelers,Tamil Thalaivas,42,29,W,False
+10,3069,2023-12-25,League,Chennai,Tamil Thalaivas,Haryana Steelers,29,42,L,True
+10,3070,2023-12-26,League,Chennai,Patna Pirates,Puneri Paltan,28,46,L,False
+10,3070,2023-12-26,League,Chennai,Puneri Paltan,Patna Pirates,46,28,W,False
+10,3071,2023-12-27,League,Chennai,Dabang Delhi K.C.,Jaipur Pink Panthers,32,32,T,False
+10,3071,2023-12-27,League,Chennai,Jaipur Pink Panthers,Dabang Delhi K.C.,32,32,T,False
+10,3072,2023-12-27,League,Chennai,Gujarat Giants,Tamil Thalaivas,33,30,W,False
+10,3072,2023-12-27,League,Chennai,Tamil Thalaivas,Gujarat Giants,30,33,L,True
+10,3073,2023-12-29,League,Noida,Haryana Steelers,Patna Pirates,33,46,L,False
+10,3073,2023-12-29,League,Noida,Patna Pirates,Haryana Steelers,46,33,W,False
+10,3074,2023-12-29,League,Noida,Bengaluru Bulls,U.P. Yoddha,33,34,L,False
+10,3074,2023-12-29,League,Noida,U.P. Yoddha,Bengaluru Bulls,34,33,W,True
+10,3075,2023-12-30,League,Noida,Telugu Titans,U Mumba,34,52,L,False
+10,3075,2023-12-30,League,Noida,U Mumba,Telugu Titans,52,34,W,False
+10,3076,2023-12-30,League,Noida,Dabang Delhi K.C.,U.P. Yoddha,35,25,W,False
+10,3076,2023-12-30,League,Noida,U.P. Yoddha,Dabang Delhi K.C.,25,35,L,True
+10,3077,2023-12-31,League,Noida,Bengal Warriors,Gujarat Giants,42,51,L,False
+10,3077,2023-12-31,League,Noida,Gujarat Giants,Bengal Warriors,51,42,W,False
+10,3078,2023-12-31,League,Noida,Bengaluru Bulls,Tamil Thalaivas,38,37,W,False
+10,3078,2023-12-31,League,Noida,Tamil Thalaivas,Bengaluru Bulls,37,38,L,False
+10,3079,2024-01-01,League,Noida,Puneri Paltan,Telugu Titans,54,18,W,False
+10,3079,2024-01-01,League,Noida,Telugu Titans,Puneri Paltan,18,54,L,False
+10,3080,2024-01-01,League,Noida,Patna Pirates,U.P. Yoddha,48,41,W,False
+10,3080,2024-01-01,League,Noida,U.P. Yoddha,Patna Pirates,41,48,L,True
+10,3081,2024-01-02,League,Noida,Dabang Delhi K.C.,Gujarat Giants,35,28,W,False
+10,3081,2024-01-02,League,Noida,Gujarat Giants,Dabang Delhi K.C.,28,35,L,False
+10,3082,2024-01-03,League,Noida,Haryana Steelers,Jaipur Pink Panthers,34,45,L,False
+10,3082,2024-01-03,League,Noida,Jaipur Pink Panthers,Haryana Steelers,45,34,W,False
+10,3083,2024-01-03,League,Noida,Puneri Paltan,U.P. Yoddha,40,31,W,False
+10,3083,2024-01-03,League,Noida,U.P. Yoddha,Puneri Paltan,31,40,L,True
+10,3084,2024-01-05,League,Mumbai,Dabang Delhi K.C.,Patna Pirates,38,37,W,False
+10,3084,2024-01-05,League,Mumbai,Patna Pirates,Dabang Delhi K.C.,37,38,L,False
+10,3085,2024-01-05,League,Mumbai,Bengaluru Bulls,U Mumba,35,40,L,False
+10,3085,2024-01-05,League,Mumbai,U Mumba,Bengaluru Bulls,40,35,W,True
+10,3086,2024-01-06,League,Mumbai,Jaipur Pink Panthers,U Mumba,41,31,W,False
+10,3086,2024-01-06,League,Mumbai,U Mumba,Jaipur Pink Panthers,31,41,L,True
+10,3087,2024-01-06,League,Mumbai,Gujarat Giants,Telugu Titans,37,30,W,False
+10,3087,2024-01-06,League,Mumbai,Telugu Titans,Gujarat Giants,30,37,L,False
+10,3088,2024-01-07,League,Mumbai,Puneri Paltan,Tamil Thalaivas,29,26,W,False
+10,3088,2024-01-07,League,Mumbai,Tamil Thalaivas,Puneri Paltan,26,29,L,False
+10,3089,2024-01-07,League,Mumbai,Bengal Warriors,Haryana Steelers,35,41,L,False
+10,3089,2024-01-07,League,Mumbai,Haryana Steelers,Bengal Warriors,41,35,W,False
+10,3090,2024-01-08,League,Mumbai,Bengaluru Bulls,Patna Pirates,35,33,W,False
+10,3090,2024-01-08,League,Mumbai,Patna Pirates,Bengaluru Bulls,33,35,L,False
+10,3091,2024-01-08,League,Mumbai,Dabang Delhi K.C.,U Mumba,40,34,W,False
+10,3091,2024-01-08,League,Mumbai,U Mumba,Dabang Delhi K.C.,34,40,L,True
+10,3092,2024-01-09,League,Mumbai,Bengal Warriors,Telugu Titans,46,26,W,False
+10,3092,2024-01-09,League,Mumbai,Telugu Titans,Bengal Warriors,26,46,L,False
+10,3093,2024-01-10,League,Mumbai,Tamil Thalaivas,U.P. Yoddha,46,27,W,False
+10,3093,2024-01-10,League,Mumbai,U.P. Yoddha,Tamil Thalaivas,27,46,L,False
+10,3094,2024-01-10,League,Mumbai,Haryana Steelers,U Mumba,44,44,T,False
+10,3094,2024-01-10,League,Mumbai,U Mumba,Haryana Steelers,44,44,T,True
+10,3095,2024-01-12,League,Jaipur,Jaipur Pink Panthers,Telugu Titans,38,35,W,True
+10,3095,2024-01-12,League,Jaipur,Telugu Titans,Jaipur Pink Panthers,35,38,L,False
+10,3096,2024-01-12,League,Jaipur,Gujarat Giants,Puneri Paltan,17,37,L,False
+10,3096,2024-01-12,League,Jaipur,Puneri Paltan,Gujarat Giants,37,17,W,False
+10,3097,2024-01-13,League,Jaipur,Jaipur Pink Panthers,Puneri Paltan,36,34,W,True
+10,3097,2024-01-13,League,Jaipur,Puneri Paltan,Jaipur Pink Panthers,34,36,L,False
+10,3098,2024-01-13,League,Jaipur,Bengal Warriors,U.P. Yoddha,42,37,W,False
+10,3098,2024-01-13,League,Jaipur,U.P. Yoddha,Bengal Warriors,37,42,L,False
+10,3099,2024-01-14,League,Jaipur,Haryana Steelers,Tamil Thalaivas,36,31,W,False
+10,3099,2024-01-14,League,Jaipur,Tamil Thalaivas,Haryana Steelers,31,36,L,False
+10,3100,2024-01-14,League,Jaipur,Dabang Delhi K.C.,Patna Pirates,39,39,T,False
+10,3100,2024-01-14,League,Jaipur,Patna Pirates,Dabang Delhi K.C.,39,39,T,False
+10,3101,2024-01-15,League,Jaipur,Bengal Warriors,Bengaluru Bulls,35,29,W,False
+10,3101,2024-01-15,League,Jaipur,Bengaluru Bulls,Bengal Warriors,29,35,L,False
+10,3102,2024-01-15,League,Jaipur,Jaipur Pink Panthers,U Mumba,31,29,W,True
+10,3102,2024-01-15,League,Jaipur,U Mumba,Jaipur Pink Panthers,29,31,L,False
+10,3103,2024-01-16,League,Jaipur,Patna Pirates,Tamil Thalaivas,25,41,L,False
+10,3103,2024-01-16,League,Jaipur,Tamil Thalaivas,Patna Pirates,41,25,W,False
+10,3104,2024-01-17,League,Jaipur,Dabang Delhi K.C.,Gujarat Giants,26,31,L,False
+10,3104,2024-01-17,League,Jaipur,Gujarat Giants,Dabang Delhi K.C.,31,26,W,False
+10,3105,2024-01-17,League,Jaipur,Haryana Steelers,Jaipur Pink Panthers,27,37,L,False
+10,3105,2024-01-17,League,Jaipur,Jaipur Pink Panthers,Haryana Steelers,37,27,W,True
+10,3106,2024-01-19,League,Hyderabad,Bengaluru Bulls,Telugu Titans,42,26,W,False
+10,3106,2024-01-19,League,Hyderabad,Telugu Titans,Bengaluru Bulls,26,42,L,True
+10,3107,2024-01-19,League,Hyderabad,Patna Pirates,U.P. Yoddha,34,31,W,False
+10,3107,2024-01-19,League,Hyderabad,U.P. Yoddha,Patna Pirates,31,34,L,False
+10,3108,2024-01-20,League,Hyderabad,Dabang Delhi K.C.,U Mumba,39,33,W,False
+10,3108,2024-01-20,League,Hyderabad,U Mumba,Dabang Delhi K.C.,33,39,L,False
+10,3109,2024-01-20,League,Hyderabad,Telugu Titans,U.P. Yoddha,49,32,W,True
+10,3109,2024-01-20,League,Hyderabad,U.P. Yoddha,Telugu Titans,32,49,L,False
+10,3110,2024-01-21,League,Hyderabad,Bengaluru Bulls,Tamil Thalaivas,28,45,L,False
+10,3110,2024-01-21,League,Hyderabad,Tamil Thalaivas,Bengaluru Bulls,45,28,W,False
+10,3111,2024-01-21,League,Hyderabad,Gujarat Giants,Puneri Paltan,24,34,L,False
+10,3111,2024-01-21,League,Hyderabad,Puneri Paltan,Gujarat Giants,34,24,W,False
+10,3112,2024-01-22,League,Hyderabad,Bengal Warriors,Jaipur Pink Panthers,25,42,L,False
+10,3112,2024-01-22,League,Hyderabad,Jaipur Pink Panthers,Bengal Warriors,42,25,W,False
+10,3113,2024-01-22,League,Hyderabad,Haryana Steelers,Telugu Titans,37,30,W,False
+10,3113,2024-01-22,League,Hyderabad,Telugu Titans,Haryana Steelers,30,37,L,True
+10,3114,2024-01-23,League,Hyderabad,Puneri Paltan,U Mumba,32,32,T,False
+10,3114,2024-01-23,League,Hyderabad,U Mumba,Puneri Paltan,32,32,T,False
+10,3115,2024-01-24,League,Hyderabad,Dabang Delhi K.C.,Haryana Steelers,35,32,W,False
+10,3115,2024-01-24,League,Hyderabad,Haryana Steelers,Dabang Delhi K.C.,32,35,L,False
+10,3116,2024-01-24,League,Hyderabad,Tamil Thalaivas,Telugu Titans,54,29,W,False
+10,3116,2024-01-24,League,Hyderabad,Telugu Titans,Tamil Thalaivas,29,54,L,True
+10,3117,2024-01-26,League,Patna,Bengal Warriors,Patna Pirates,28,44,L,False
+10,3117,2024-01-26,League,Patna,Patna Pirates,Bengal Warriors,44,28,W,True
+10,3118,2024-01-26,League,Patna,Gujarat Giants,U Mumba,44,35,W,False
+10,3118,2024-01-26,League,Patna,U Mumba,Gujarat Giants,35,44,L,False
+10,3119,2024-01-27,League,Patna,Patna Pirates,Puneri Paltan,32,32,T,True
+10,3119,2024-01-27,League,Patna,Puneri Paltan,Patna Pirates,32,32,T,False
+10,3120,2024-01-27,League,Patna,Dabang Delhi K.C.,U.P. Yoddha,36,27,W,False
+10,3120,2024-01-27,League,Patna,U.P. Yoddha,Dabang Delhi K.C.,27,36,L,False
+10,3121,2024-01-28,League,Patna,Bengaluru Bulls,Jaipur Pink Panthers,28,28,T,False
+10,3121,2024-01-28,League,Patna,Jaipur Pink Panthers,Bengaluru Bulls,28,28,T,False
+10,3122,2024-01-28,League,Patna,Tamil Thalaivas,U Mumba,50,34,W,False
+10,3122,2024-01-28,League,Patna,U Mumba,Tamil Thalaivas,34,50,L,False
+10,3123,2024-01-29,League,Patna,Bengal Warriors,Haryana Steelers,36,41,L,False
+10,3123,2024-01-29,League,Patna,Haryana Steelers,Bengal Warriors,41,36,W,False
+10,3124,2024-01-29,League,Patna,Gujarat Giants,Patna Pirates,20,32,L,False
+10,3124,2024-01-29,League,Patna,Patna Pirates,Gujarat Giants,32,20,W,True
+10,3125,2024-01-30,League,Patna,Puneri Paltan,Telugu Titans,60,29,W,False
+10,3125,2024-01-30,League,Patna,Telugu Titans,Puneri Paltan,29,60,L,False
+10,3126,2024-01-31,League,Patna,Bengaluru Bulls,Patna Pirates,29,29,T,False
+10,3126,2024-01-31,League,Patna,Patna Pirates,Bengaluru Bulls,29,29,T,True
+10,3127,2024-01-31,League,Patna,Jaipur Pink Panthers,Tamil Thalaivas,42,27,W,False
+10,3127,2024-01-31,League,Patna,Tamil Thalaivas,Jaipur Pink Panthers,27,42,L,False
+10,3128,2024-02-02,League,Delhi,Bengal Warriors,Dabang Delhi K.C.,45,38,W,False
+10,3128,2024-02-02,League,Delhi,Dabang Delhi K.C.,Bengal Warriors,38,45,L,True
+10,3129,2024-02-02,League,Delhi,Gujarat Giants,Haryana Steelers,30,34,L,False
+10,3129,2024-02-02,League,Delhi,Haryana Steelers,Gujarat Giants,34,30,W,False
+10,3130,2024-02-03,League,Delhi,U Mumba,U.P. Yoddha,23,39,L,False
+10,3130,2024-02-03,League,Delhi,U.P. Yoddha,U Mumba,39,23,W,False
+10,3131,2024-02-03,League,Delhi,Dabang Delhi K.C.,Telugu Titans,44,33,W,True
+10,3131,2024-02-03,League,Delhi,Telugu Titans,Dabang Delhi K.C.,33,44,L,False
+10,3132,2024-02-04,League,Delhi,Bengaluru Bulls,U Mumba,42,37,W,False
+10,3132,2024-02-04,League,Delhi,U Mumba,Bengaluru Bulls,37,42,L,False
+10,3133,2024-02-04,League,Delhi,Gujarat Giants,Tamil Thalaivas,42,30,W,False
+10,3133,2024-02-04,League,Delhi,Tamil Thalaivas,Gujarat Giants,30,42,L,False
+10,3134,2024-02-05,League,Delhi,Jaipur Pink Panthers,Patna Pirates,33,36,L,False
+10,3134,2024-02-05,League,Delhi,Patna Pirates,Jaipur Pink Panthers,36,33,W,False
+10,3135,2024-02-05,League,Delhi,Dabang Delhi K.C.,Puneri Paltan,30,30,T,True
+10,3135,2024-02-05,League,Delhi,Puneri Paltan,Dabang Delhi K.C.,30,30,T,False
+10,3136,2024-02-06,League,Delhi,Tamil Thalaivas,U.P. Yoddha,32,25,W,False
+10,3136,2024-02-06,League,Delhi,U.P. Yoddha,Tamil Thalaivas,25,32,L,False
+10,3137,2024-02-07,League,Delhi,Bengaluru Bulls,Puneri Paltan,31,40,L,False
+10,3137,2024-02-07,League,Delhi,Puneri Paltan,Bengaluru Bulls,40,31,W,False
+10,3138,2024-02-07,League,Delhi,Dabang Delhi K.C.,Jaipur Pink Panthers,22,27,L,True
+10,3138,2024-02-07,League,Delhi,Jaipur Pink Panthers,Dabang Delhi K.C.,27,22,W,False
+10,3139,2024-02-09,League,Kolkata,Bengal Warriors,Gujarat Giants,32,41,L,True
+10,3139,2024-02-09,League,Kolkata,Gujarat Giants,Bengal Warriors,41,32,W,False
+10,3140,2024-02-09,League,Kolkata,Haryana Steelers,U.P. Yoddha,50,34,W,False
+10,3140,2024-02-09,League,Kolkata,U.P. Yoddha,Haryana Steelers,34,50,L,False
+10,3141,2024-02-10,League,Kolkata,Patna Pirates,U Mumba,44,23,W,False
+10,3141,2024-02-10,League,Kolkata,U Mumba,Patna Pirates,23,44,L,False
+10,3142,2024-02-10,League,Kolkata,Bengal Warriors,Telugu Titans,55,35,W,True
+10,3142,2024-02-10,League,Kolkata,Telugu Titans,Bengal Warriors,35,55,L,False
+10,3143,2024-02-11,League,Kolkata,Puneri Paltan,Tamil Thalaivas,56,29,W,False
+10,3143,2024-02-11,League,Kolkata,Tamil Thalaivas,Puneri Paltan,29,56,L,False
+10,3144,2024-02-11,League,Kolkata,Bengaluru Bulls,Gujarat Giants,28,50,L,False
+10,3144,2024-02-11,League,Kolkata,Gujarat Giants,Bengaluru Bulls,50,28,W,False
+10,3145,2024-02-12,League,Kolkata,Jaipur Pink Panthers,U.P. Yoddha,67,30,W,False
+10,3145,2024-02-12,League,Kolkata,U.P. Yoddha,Jaipur Pink Panthers,30,67,L,False
+10,3146,2024-02-12,League,Kolkata,Bengal Warriors,U Mumba,46,34,W,True
+10,3146,2024-02-12,League,Kolkata,U Mumba,Bengal Warriors,34,46,L,False
+10,3147,2024-02-13,League,Kolkata,Patna Pirates,Telugu Titans,38,36,W,False
+10,3147,2024-02-13,League,Kolkata,Telugu Titans,Patna Pirates,36,38,L,False
+10,3148,2024-02-14,League,Kolkata,Dabang Delhi K.C.,Tamil Thalaivas,45,43,W,False
+10,3148,2024-02-14,League,Kolkata,Tamil Thalaivas,Dabang Delhi K.C.,43,45,L,False
+10,3149,2024-02-14,League,Kolkata,Bengal Warriors,Puneri Paltan,26,29,L,True
+10,3149,2024-02-14,League,Kolkata,Puneri Paltan,Bengal Warriors,29,26,W,False
+10,3150,2024-02-16,League,Panchkula,Haryana Steelers,Patna Pirates,39,32,W,True
+10,3150,2024-02-16,League,Panchkula,Patna Pirates,Haryana Steelers,32,39,L,False
+10,3151,2024-02-16,League,Panchkula,Jaipur Pink Panthers,Telugu Titans,51,44,W,False
+10,3151,2024-02-16,League,Panchkula,Telugu Titans,Jaipur Pink Panthers,44,51,L,False
+10,3152,2024-02-17,League,Panchkula,Haryana Steelers,U Mumba,46,40,W,True
+10,3152,2024-02-17,League,Panchkula,U Mumba,Haryana Steelers,40,46,L,False
+10,3153,2024-02-17,League,Panchkula,Gujarat Giants,U.P. Yoddha,36,29,W,False
+10,3153,2024-02-17,League,Panchkula,U.P. Yoddha,Gujarat Giants,29,36,L,False
+10,3154,2024-02-18,League,Panchkula,Bengal Warriors,Tamil Thalaivas,37,74,L,False
+10,3154,2024-02-18,League,Panchkula,Tamil Thalaivas,Bengal Warriors,74,37,W,False
+10,3155,2024-02-18,League,Panchkula,Bengaluru Bulls,Dabang Delhi K.C.,38,46,L,False
+10,3155,2024-02-18,League,Panchkula,Dabang Delhi K.C.,Bengaluru Bulls,46,38,W,False
+10,3156,2024-02-19,League,Panchkula,Gujarat Giants,Jaipur Pink Panthers,36,45,L,False
+10,3156,2024-02-19,League,Panchkula,Jaipur Pink Panthers,Gujarat Giants,45,36,W,False
+10,3157,2024-02-19,League,Panchkula,Haryana Steelers,Puneri Paltan,36,51,L,True
+10,3157,2024-02-19,League,Panchkula,Puneri Paltan,Haryana Steelers,51,36,W,False
+10,3158,2024-02-20,League,Panchkula,Telugu Titans,U Mumba,45,45,T,False
+10,3158,2024-02-20,League,Panchkula,U Mumba,Telugu Titans,45,45,T,False
+10,3159,2024-02-21,League,Panchkula,Puneri Paltan,U.P. Yoddha,40,38,W,False
+10,3159,2024-02-21,League,Panchkula,U.P. Yoddha,Puneri Paltan,38,40,L,False
+10,3160,2024-02-21,League,Panchkula,Bengaluru Bulls,Haryana Steelers,53,39,W,False
+10,3160,2024-02-21,League,Panchkula,Haryana Steelers,Bengaluru Bulls,39,53,L,True
+10,3161,2024-02-26,Playoffs,Hyderabad,Dabang Delhi K.C.,Patna Pirates,35,37,L,False
+10,3161,2024-02-26,Playoffs,Hyderabad,Patna Pirates,Dabang Delhi K.C.,37,35,W,False
+10,3162,2024-02-26,Playoffs,Hyderabad,Gujarat Giants,Haryana Steelers,25,42,L,False
+10,3162,2024-02-26,Playoffs,Hyderabad,Haryana Steelers,Gujarat Giants,42,25,W,False
+10,3163,2024-02-28,Semi Final,Hyderabad,Patna Pirates,Puneri Paltan,21,37,L,False
+10,3163,2024-02-28,Semi Final,Hyderabad,Puneri Paltan,Patna Pirates,37,21,W,False
+10,3164,2024-02-28,Semi Final,Hyderabad,Haryana Steelers,Jaipur Pink Panthers,31,27,W,False
+10,3164,2024-02-28,Semi Final,Hyderabad,Jaipur Pink Panthers,Haryana Steelers,27,31,L,False
+10,3165,2024-03-01,Final,Hyderabad,Haryana Steelers,Puneri Paltan,25,28,L,False
+10,3165,2024-03-01,Final,Hyderabad,Puneri Paltan,Haryana Steelers,28,25,W,False

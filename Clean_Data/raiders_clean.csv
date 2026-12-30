@@ -1,0 +1,841 @@
+season,team,player_id,player_name,total_raids,successful_raids,success_pct,is_named_player
+5,Puneri Paltan,41,Deepak Hooda,360,132,36.67,True
+5,Puneri Paltan,85,Rajesh Mondal,269,79,29.37,True
+5,Puneri Paltan,142,Sandeep Narwal,117,30,25.64,True
+5,Puneri Paltan,3082,Monu,77,16,20.78,True
+5,Puneri Paltan,217,Rohit Kumar Choudary,46,10,21.74,True
+5,Puneri Paltan,772,More G B,45,13,28.89,True
+5,Puneri Paltan,365,Akshay Jadhav,39,9,23.08,True
+5,Puneri Paltan,771,Suresh Kumar,35,12,34.29,True
+5,Puneri Paltan,161,Girish Maruti Ernak,18,1,5.56,True
+5,Puneri Paltan,42,Dharmaraj Cheralathan,15,0,0.0,True
+5,Puneri Paltan,272,Umesh Mhatre,11,1,9.09,True
+5,Puneri Paltan,3084,Rinku Narwal,8,1,12.5,True
+5,Puneri Paltan,240,Ravi Kumar,2,0,0.0,True
+5,Tamil Thalaivas,26,Ajay Thakur,400,186,46.5,True
+5,Tamil Thalaivas,219,K. Prapanjan,306,105,34.31,True
+5,Tamil Thalaivas,,Vineet Kumar,104,16,15.38,True
+5,Tamil Thalaivas,522,Dong Geon Lee,68,25,36.76,True
+5,Tamil Thalaivas,3085,D. Pradap,49,6,12.24,True
+5,Tamil Thalaivas,696,M. Thivakaran,36,11,30.56,True
+5,Tamil Thalaivas,191,C. Arun,16,0,0.0,True
+5,Tamil Thalaivas,660,Bhavani Rajput,10,2,20.0,True
+5,Tamil Thalaivas,212,Amit Hooda,7,0,0.0,True
+5,Tamil Thalaivas,,Sujit Maharana,5,0,0.0,True
+5,Tamil Thalaivas,386,Anil Kumar,4,0,0.0,True
+5,Tamil Thalaivas,768,Vijay Kumar,3,0,0.0,True
+5,Tamil Thalaivas,724,Darshan J.,3,0,0.0,True
+5,Tamil Thalaivas,185,Vijin Thangadurai,2,0,0.0,True
+5,Tamil Thalaivas,360,Sanket Chavan,1,0,0.0,True
+5,Tamil Thalaivas,776,Muruthu M,1,0,0.0,True
+5,Dabang Delhi K.C.,251,Meraj Sheykh,292,79,27.05,True
+5,Dabang Delhi K.C.,,Abolfazl Maghsodlou,230,80,34.78,True
+5,Dabang Delhi K.C.,261,Rohit Baliyan,165,55,33.33,True
+5,Dabang Delhi K.C.,576,Anand Patil,102,25,24.51,True
+5,Dabang Delhi K.C.,718,R. Sriram,79,29,36.71,True
+5,Dabang Delhi K.C.,92,Ravi Dalal,28,4,14.29,True
+5,Dabang Delhi K.C.,,Shubham Ashok Palkar,24,6,25.0,True
+5,Dabang Delhi K.C.,73,Nilesh Shinde,14,2,14.29,True
+5,Dabang Delhi K.C.,173,Suresu Kumar,12,2,16.67,True
+5,Dabang Delhi K.C.,3159,Vishal,7,1,14.29,True
+5,Dabang Delhi K.C.,773,Satpal,7,0,0.0,True
+5,Dabang Delhi K.C.,97,Rupesh Tomar,7,0,0.0,True
+5,Dabang Delhi K.C.,,Vipin Malik,3,0,0.0,True
+5,Dabang Delhi K.C.,207,Sunil,2,0,0.0,True
+5,Dabang Delhi K.C.,736,Yatharth,1,0,0.0,True
+5,Haryana Steelers,124,Wazir Singh,271,90,33.21,True
+5,Haryana Steelers,174,Deepak Kumar Dahiya,196,62,31.63,True
+5,Haryana Steelers,155,Prashanth Kumar Rai,149,63,42.28,True
+5,Haryana Steelers,119,Surjeet Singh,146,47,32.19,True
+5,Haryana Steelers,,Vikash Khandola,136,45,33.09,True
+5,Haryana Steelers,195,Ashish Chhokar,32,6,18.75,True
+5,Haryana Steelers,3045,Mayur Shivtarkar,25,6,24.0,True
+5,Haryana Steelers,146,Surender Nada,22,2,9.09,True
+5,Haryana Steelers,275,Deepak Kumar,17,3,17.65,True
+5,Haryana Steelers,150,Parmod Narwal,12,0,0.0,True
+5,Haryana Steelers,71,Mohit Chhillar,9,1,11.11,True
+5,Haryana Steelers,266,David Mosambayi,6,2,33.33,True
+5,Haryana Steelers,158,Rakesh Singh Kumar,3,0,0.0,True
+5,Haryana Steelers,734,Vikas,2,0,0.0,True
+5,Haryana Steelers,,Khomsan Thongkham,2,0,0.0,True
+5,Haryana Steelers,637,Neeraj Kumar,1,0,0.0,True
+5,Haryana Steelers,732,Kuldeep Singh,1,0,0.0,True
+5,Telugu Titans,81,Rahul Chaudhari,412,163,39.56,True
+5,Telugu Titans,293,Nilesh Salunke,247,80,32.39,True
+5,Telugu Titans,,Vikas,86,26,30.23,True
+5,Telugu Titans,567,Mohsen Maghsoudlou,83,27,32.53,True
+5,Telugu Titans,88,Rakesh Kumar,43,7,16.28,True
+5,Telugu Titans,172,Vinoth Kumar,23,5,21.74,True
+5,Telugu Titans,667,Elangeshwaran R,23,7,30.43,True
+5,Telugu Titans,3090,Rakshith,22,11,50.0,True
+5,Telugu Titans,482,Farhad Milaghardan,18,5,27.78,True
+5,Telugu Titans,3083,Vishal Bhardwaj,5,0,0.0,True
+5,Telugu Titans,746,Vikrant,5,1,20.0,True
+5,Telugu Titans,774,Munish,4,0,0.0,True
+5,Jaipur Pink Panthers,,Pawan Kumar,284,97,34.15,True
+5,Jaipur Pink Panthers,52,Jasvir Singh,210,56,26.67,True
+5,Jaipur Pink Panthers,242,Tushar Patil,156,54,34.62,True
+5,Jaipur Pink Panthers,3065,Nitin Rawal,148,49,33.11,True
+5,Jaipur Pink Panthers,3056,Ajit Singh,57,17,29.82,True
+5,Jaipur Pink Panthers,611,Sidharth,32,3,9.38,True
+5,Jaipur Pink Panthers,69,Manjeet Chhillar,29,4,13.79,True
+5,Jaipur Pink Panthers,738,Rahul Choudhary,17,5,29.41,True
+5,Jaipur Pink Panthers,264,Selvamani K,14,3,21.43,True
+5,Jaipur Pink Panthers,,Kamal Kishor,9,0,0.0,True
+5,Jaipur Pink Panthers,613,Sunil Siddhgavali,2,0,0.0,True
+5,Jaipur Pink Panthers,,Navneet Gautam,2,0,0.0,True
+5,Jaipur Pink Panthers,,Abhishek N,2,0,0.0,True
+5,Gujarat Giants,757,Sachin,295,134,45.42,True
+5,Gujarat Giants,111,Sukesh Hegde,235,59,25.11,True
+5,Gujarat Giants,3023,Rohit Gulia,160,33,20.62,True
+5,Gujarat Giants,36,Chandran Ranjit,122,44,36.07,True
+5,Gujarat Giants,163,Mahendra Rajput,109,44,40.37,True
+5,Gujarat Giants,204,Rakesh Narwal,56,15,26.79,True
+5,Gujarat Giants,368,Sunil Kumar,31,1,3.23,True
+5,Gujarat Giants,318,Pawan Sehrawat,24,5,20.83,True
+5,Gujarat Giants,259,Fazel Atrachali,11,0,0.0,True
+5,Gujarat Giants,489,Abozar Mighani,6,0,0.0,True
+5,Gujarat Giants,,Amit Rathi,3,0,0.0,True
+5,Gujarat Giants,70,Manoj Kumar,2,0,0.0,True
+5,Gujarat Giants,,Mahipal Narwal,1,0,0.0,True
+5,U.P. Yoddha,320,Nitin Tomar,327,137,41.9,True
+5,U.P. Yoddha,94,Rishank Devadiga,305,128,41.97,True
+5,U.P. Yoddha,234,Surender Singh,131,47,35.88,True
+5,U.P. Yoddha,66,Mahesh Goud,90,31,34.44,True
+5,U.P. Yoddha,86,Rajesh Narwal,80,7,8.75,True
+5,U.P. Yoddha,,Santhosh B.S,18,1,5.56,True
+5,U.P. Yoddha,301,Hadi Tajik,12,2,16.67,True
+5,U.P. Yoddha,347,Sagar Krishna,10,1,10.0,True
+5,U.P. Yoddha,647,Gulveer Singh,8,1,12.5,True
+5,U.P. Yoddha,3089,Pankaj,6,0,0.0,True
+5,U.P. Yoddha,,Sunil,3,0,0.0,True
+5,U.P. Yoddha,,Sulieman Kabir,3,0,0.0,True
+5,U.P. Yoddha,640,Sanoj Kumar,2,2,100.0,True
+5,U.P. Yoddha,712,Rohit Kumar,2,1,50.0,True
+5,U.P. Yoddha,3088,Nitesh Kumar,2,0,0.0,True
+5,U.P. Yoddha,54,Jeeva Kumar,2,0,0.0,True
+5,U.P. Yoddha,705,Ajvender Singh,1,0,0.0,True
+5,Bengaluru Bulls,326,Rohit Kumar,418,196,46.89,True
+5,Bengaluru Bulls,389,Ajay Kumar,257,72,28.02,True
+5,Bengaluru Bulls,,Ashish Kumar,70,18,25.71,True
+5,Bengaluru Bulls,141,Sunil Jaipal,54,13,24.07,True
+5,Bengaluru Bulls,3091,Harish Naik,53,21,39.62,True
+5,Bengaluru Bulls,46,Gurvinder Singh,37,10,27.03,True
+5,Bengaluru Bulls,167,Preetam Chhillar,29,1,3.45,True
+5,Bengaluru Bulls,218,Sachin Kumar,7,0,0.0,True
+5,Bengaluru Bulls,157,Ravinder Pahal,6,1,16.67,True
+5,Bengaluru Bulls,,Sumit Singh,5,0,0.0,True
+5,Bengaluru Bulls,3066,Rohit,5,3,60.0,True
+5,Bengaluru Bulls,769,Mahender Singh,2,1,50.0,True
+5,Bengal Warriors,143,Maninder Singh,367,160,43.6,True
+5,Bengal Warriors,12,Jang Kun Lee,212,82,38.68,True
+5,Bengal Warriors,211,Deepak Narwal,187,73,39.04,True
+5,Bengal Warriors,387,Vinod Kumar,123,28,22.76,True
+5,Bengal Warriors,34,Bhupender Singh,83,16,19.28,True
+5,Bengal Warriors,322,Surjeet Singh,52,3,5.77,True
+5,Bengal Warriors,160,Ran Singh,27,10,37.04,True
+5,Bengal Warriors,,Virender,11,3,27.27,True
+5,Bengal Warriors,,Ravindra Ramesh Kumaw..,7,2,28.57,True
+5,Bengal Warriors,107,Shrikant Tewthia,5,2,40.0,True
+5,Bengal Warriors,,Kuldeep,3,0,0.0,True
+5,Bengal Warriors,288,Rahul Kumar,1,0,0.0,True
+5,Bengal Warriors,765,Anil Kumar,1,0,0.0,True
+5,Patna Pirates,197,Pardeep Narwal,586,278,47.44,True
+5,Patna Pirates,388,Monu Goyat,365,160,43.84,True
+5,Patna Pirates,,Vijay,83,18,21.69,True
+5,Patna Pirates,764,Vinod Kumar,75,20,26.67,True
+5,Patna Pirates,,Vikas Jaglan,25,8,32.0,True
+5,Patna Pirates,,Jawahar Dagar,23,3,13.04,True
+5,Patna Pirates,580,Vishnu Uthaman,7,0,0.0,True
+5,Patna Pirates,579,Jaideep,5,0,0.0,True
+5,Patna Pirates,728,Manish,2,0,0.0,True
+5,Patna Pirates,123,Vishal Mane,1,0,0.0,True
+5,Patna Pirates,790,Satish,1,0,0.0,True
+5,U Mumba,29,Anup Kumar,281,85,30.25,True
+5,U Mumba,58,Kashiling Adake,223,84,37.67,True
+5,U Mumba,106,Shrikant Jadhav,170,72,42.35,True
+5,U Mumba,105,Shabeer Bappu,108,32,29.63,True
+5,U Mumba,324,Darshan Kadian,72,25,34.72,True
+5,U Mumba,75,Nitin Madane,51,12,23.53,True
+5,U Mumba,252,Kuldeep Singh,41,7,17.07,True
+5,U Mumba,689,Mohan Raman G,9,4,44.44,True
+5,U Mumba,3086,Surinder Singh,3,0,0.0,True
+5,U Mumba,513,Yong Joo Ok,2,1,50.0,True
+5,U Mumba,694,Deepak Yadav,2,0,0.0,True
+5,U Mumba,11,Dong Ju Hong,1,0,0.0,True
+6,Patna Pirates,197,Pardeep Narwal,391,192,49.1,True
+6,Patna Pirates,763,Manjeet,189,78,41.27,True
+6,Patna Pirates,211,Deepak Narwal,140,58,41.43,True
+6,Patna Pirates,3081,Vijay,111,50,45.05,True
+6,Patna Pirates,,Vikas Jaglan,42,13,30.95,True
+6,Patna Pirates,242,Tushar Patil,38,13,34.21,True
+6,Patna Pirates,579,Jaideep,8,0,0.0,True
+6,Patna Pirates,390,Jawahar Dagar,5,1,20.0,True
+6,Patna Pirates,179,Vikas Kale,4,0,0.0,True
+6,Patna Pirates,768,Vijay Kumar,2,1,50.0,True
+6,Patna Pirates,,Tae Deok Eom,2,0,0.0,True
+6,Patna Pirates,,Surender Singh,1,0,0.0,True
+6,Patna Pirates,252,Kuldeep Singh,1,0,0.0,True
+6,Bengaluru Bulls,318,Pawan Sehrawat,375,214,57.07,True
+6,Bengaluru Bulls,326,Rohit Kumar,341,134,39.3,True
+6,Bengaluru Bulls,58,Kashiling Adake,164,51,31.1,True
+6,Bengaluru Bulls,3091,Harish Naik,29,14,48.28,True
+6,Bengaluru Bulls,3104,Sumit Singh,27,7,25.93,True
+6,Bengaluru Bulls,202,Ashish Kumar,27,3,11.11,True
+6,Bengaluru Bulls,2021,Anand V,15,3,20.0,True
+6,Bengaluru Bulls,,Mahesh Maruti Magdum,12,5,41.67,True
+6,Bengaluru Bulls,769,Mahender Singh,10,0,0.0,True
+6,Bengaluru Bulls,299,Sandeep,2,0,0.0,True
+6,Bengaluru Bulls,3099,Ankit,2,0,0.0,True
+6,Bengaluru Bulls,,Gyung Tae Kim,1,0,0.0,True
+6,Bengal Warriors,143,Maninder Singh,377,163,43.24,True
+6,Bengal Warriors,,Jang Kun Lee,171,63,36.84,True
+6,Bengal Warriors,66,Mahesh Goud,92,27,29.35,True
+6,Bengal Warriors,,Ravindra Ramesh Kumaw..,91,30,32.97,True
+6,Bengal Warriors,160,Ran Singh,72,23,31.94,True
+6,Bengal Warriors,322,Surjeet Singh,54,2,3.7,True
+6,Bengal Warriors,371,Amit Nagar,36,15,41.67,True
+6,Bengal Warriors,34,Bhupender Singh,20,6,30.0,True
+6,Bengal Warriors,204,Rakesh Narwal,16,5,31.25,True
+6,Bengal Warriors,2302,Mithin Kumar,10,2,20.0,True
+6,Bengal Warriors,107,Shrikant Tewthia,9,2,22.22,True
+6,Bengal Warriors,267,Amit Kumar,7,1,14.29,True
+6,Bengal Warriors,,Amaresh Mondal,3,0,0.0,True
+6,Bengal Warriors,185,Vijin Thangadurai,2,0,0.0,True
+6,Bengal Warriors,621,Baldev Singh,1,0,0.0,True
+6,Bengal Warriors,,Ashish Chhokar,1,0,0.0,True
+6,Bengal Warriors,3095,Adarsh T,1,1,100.0,True
+6,U.P. Yoddha,106,Shrikant Jadhav,332,112,33.73,True
+6,U.P. Yoddha,94,Rishank Devadiga,262,84,32.06,True
+6,U.P. Yoddha,,Prashanth Kumar Rai,262,115,43.89,True
+6,U.P. Yoddha,218,Sachin Kumar,89,21,23.6,True
+6,U.P. Yoddha,2316,Azad Singh,48,14,29.17,True
+6,U.P. Yoddha,,Rohit Kumar Choudary,22,2,9.09,True
+6,U.P. Yoddha,2278,Bhanu Tomar,22,6,27.27,True
+6,U.P. Yoddha,698,Vishav Chaudhary,11,1,9.09,True
+6,U.P. Yoddha,,Sagar Krishna,9,0,0.0,True
+6,U.P. Yoddha,3088,Nitesh Kumar,6,0,0.0,True
+6,U.P. Yoddha,2262,Md Masud Karim,3,2,66.67,True
+6,U.P. Yoddha,,MD.Masud Karim,1,0,0.0,True
+6,U.P. Yoddha,54,Jeeva Kumar,1,0,0.0,True
+6,Gujarat Giants,757,Sachin,366,166,45.36,True
+6,Gujarat Giants,,K. Prapanjan,255,97,38.04,True
+6,Gujarat Giants,3023,Rohit Gulia,152,50,32.89,True
+6,Gujarat Giants,389,Ajay Kumar,88,26,29.55,True
+6,Gujarat Giants,163,Mahendra Rajput,66,19,28.79,True
+6,Gujarat Giants,522,Dong Geon Lee,65,23,35.38,True
+6,Gujarat Giants,368,Sunil Kumar,30,0,0.0,True
+6,Gujarat Giants,605,Shubham Ashok Palkar,13,2,15.38,True
+6,Gujarat Giants,249,Hadi Oshtorak,11,4,36.36,True
+6,Gujarat Giants,2306,Lalit Chaudhary,7,1,14.29,True
+6,Gujarat Giants,2314,Dharmender,6,2,33.33,True
+6,Gujarat Giants,,Sachin V.,5,2,40.0,True
+6,Gujarat Giants,,Anil,4,0,0.0,True
+6,Gujarat Giants,,Ruturaj Shivaji Koravi,3,0,0.0,True
+6,Gujarat Giants,357,Parvesh Bhainswal,1,0,0.0,True
+6,U Mumba,,Siddharth Sirish Desai,321,174,54.21,True
+6,U Mumba,261,Rohit Baliyan,188,82,43.62,True
+6,U Mumba,,Darshan Kadian,141,40,28.37,True
+6,U Mumba,2028,Abhishek Singh,117,38,32.48,True
+6,U Mumba,,Abolfazl Maghsodloumah..,77,19,24.68,True
+6,U Mumba,764,Vinod Kumar,68,15,22.06,True
+6,U Mumba,42,Dharmaraj Cheralathan,22,0,0.0,True
+6,U Mumba,259,Fazel Atrachali,14,0,0.0,True
+6,U Mumba,2024,Arjun Deshwal,11,3,27.27,True
+6,U Mumba,2313,Gaurav Kumar,10,2,20.0,True
+6,U Mumba,,R. Sriram,4,0,0.0,True
+6,U Mumba,,Surender Singh,3,0,0.0,True
+6,U Mumba,,Anil,2,0,0.0,True
+6,Haryana Steelers,366,Vikash Khandola,347,141,40.63,True
+6,Haryana Steelers,388,Monu Goyat,301,131,43.52,True
+6,Haryana Steelers,2357,Naveen,193,75,38.86,True
+6,Haryana Steelers,3045,Mayur Shivtarkar,36,1,2.78,True
+6,Haryana Steelers,,Anand Surendra Tomar,20,7,35.0,True
+6,Haryana Steelers,124,Wazir Singh,10,2,20.0,True
+6,Haryana Steelers,608,Prateek,8,1,12.5,True
+6,Haryana Steelers,3100,Parveen,7,1,14.29,True
+6,Haryana Steelers,2315,Bhuvneshwar Gaur,7,3,42.86,True
+6,Haryana Steelers,,Arun Kumar HN,5,1,20.0,True
+6,Haryana Steelers,3106,Sunil,3,0,0.0,True
+6,Haryana Steelers,165,Sachin Shingade,2,0,0.0,True
+6,Haryana Steelers,732,Kuldeep Singh,2,0,0.0,True
+6,Tamil Thalaivas,26,Ajay Thakur,388,180,46.39,True
+6,Tamil Thalaivas,111,Sukesh Hegde,176,50,28.41,True
+6,Tamil Thalaivas,52,Jasvir Singh,117,34,29.06,True
+6,Tamil Thalaivas,,Athul MS,105,46,43.81,True
+6,Tamil Thalaivas,119,Surjeet Singh,45,10,22.22,True
+6,Tamil Thalaivas,69,Manjeet Chhillar,29,5,17.24,True
+6,Tamil Thalaivas,,D. Pradap,17,5,29.41,True
+6,Tamil Thalaivas,2325,Anand,17,7,41.18,True
+6,Tamil Thalaivas,2335,Vimal Raj V,10,2,20.0,True
+6,Tamil Thalaivas,,Victor Obiero,7,4,57.14,True
+6,Tamil Thalaivas,,K. Jayaseelan,3,0,0.0,True
+6,Tamil Thalaivas,,C. Arun,3,0,0.0,True
+6,Tamil Thalaivas,765,Anil Kumar,3,0,0.0,True
+6,Tamil Thalaivas,207,Sunil,2,0,0.0,True
+6,Tamil Thalaivas,212,Amit Hooda,2,0,0.0,True
+6,Tamil Thalaivas,724,Darshan J.,1,0,0.0,True
+6,Dabang Delhi K.C.,36,Chandran Ranjit,316,133,42.09,True
+6,Dabang Delhi K.C.,2296,Naveen Kumar,307,147,47.88,True
+6,Dabang Delhi K.C.,251,Meraj Sheykh,213,72,33.8,True
+6,Dabang Delhi K.C.,156,Pawan Kumar,90,36,40.0,True
+6,Dabang Delhi K.C.,105,Shabeer Bappu,26,6,23.08,True
+6,Dabang Delhi K.C.,86,Rajesh Narwal,20,5,25.0,True
+6,Dabang Delhi K.C.,245,Yogesh Hooda,13,1,7.69,True
+6,Dabang Delhi K.C.,3159,Vishal,6,1,16.67,True
+6,Dabang Delhi K.C.,,Aman Kadian,3,0,0.0,True
+6,Dabang Delhi K.C.,773,Satpal,2,0,0.0,True
+6,Dabang Delhi K.C.,,Sumit Kumar,1,0,0.0,True
+6,Puneri Paltan,320,Nitin Tomar,192,90,46.88,True
+6,Puneri Paltan,772,More G B,173,60,34.68,True
+6,Puneri Paltan,3082,Monu,123,39,31.71,True
+6,Puneri Paltan,365,Akshay Jadhav,108,26,24.07,True
+6,Puneri Paltan,,Deepak Kumar Dahiya,88,26,29.55,True
+6,Puneri Paltan,142,Sandeep Narwal,86,17,19.77,True
+6,Puneri Paltan,85,Rajesh Mondal,75,13,17.33,True
+6,Puneri Paltan,786,Parvesh,30,5,16.67,True
+6,Puneri Paltan,3110,Amit Kumar,29,5,17.24,True
+6,Puneri Paltan,3103,Shubham Shinde,11,0,0.0,True
+6,Puneri Paltan,3102,Sandeep,9,4,44.44,True
+6,Puneri Paltan,161,Girish Maruti Ernak,8,0,0.0,True
+6,Puneri Paltan,3084,Rinku Narwal,7,1,14.29,True
+6,Puneri Paltan,240,Ravi Kumar,1,0,0.0,True
+6,Telugu Titans,81,Rahul Chaudhari,350,139,39.71,True
+6,Telugu Titans,293,Nilesh Salunke,201,61,30.35,True
+6,Telugu Titans,567,Mohsen Maghsoudlou,111,26,23.42,True
+6,Telugu Titans,482,Farhad Milaghardan,61,17,27.87,True
+6,Telugu Titans,,Vishal Bhardwaj,40,0,0.0,True
+6,Telugu Titans,3090,Rakshith,39,12,30.77,True
+6,Telugu Titans,2307,Kamal Singh,35,7,20.0,True
+6,Telugu Titans,2290,Rajnish,26,8,30.77,True
+6,Telugu Titans,489,Abozar Mighani,26,0,0.0,True
+6,Telugu Titans,2298,Armaan,23,10,43.48,True
+6,Telugu Titans,2274,C Manoj Kumar,21,7,33.33,True
+6,Telugu Titans,311,Anil Kumar,9,0,0.0,True
+6,Telugu Titans,2336,Anuj Kumar,5,1,20.0,True
+6,Telugu Titans,274,Krushna Madane,3,1,33.33,True
+6,Telugu Titans,,Ankit Beniwal,3,0,0.0,True
+6,Jaipur Pink Panthers,41,Deepak Hooda,367,164,44.69,True
+6,Jaipur Pink Panthers,3097,Ajinkya Ashok Pawar,163,59,36.2,True
+6,Jaipur Pink Panthers,29,Anup Kumar,127,30,23.62,True
+6,Jaipur Pink Panthers,264,Selvamani K,82,27,32.93,True
+6,Jaipur Pink Panthers,3065,Nitin Rawal,57,20,35.09,True
+6,Jaipur Pink Panthers,576,Anand Patil,52,9,17.31,True
+6,Jaipur Pink Panthers,3133,Amit Kumar,35,10,28.57,True
+6,Jaipur Pink Panthers,3056,Ajit Singh,19,7,36.84,True
+6,Jaipur Pink Panthers,613,Sunil Siddhgavali,15,4,26.67,True
+6,Jaipur Pink Panthers,599,Lokesh Kaushik,11,2,18.18,True
+6,Jaipur Pink Panthers,44,Gangadhari Mallesh,9,1,11.11,True
+6,Jaipur Pink Panthers,266,David Mosambayi,6,1,16.67,True
+6,Jaipur Pink Panthers,71,Mohit Chhillar,4,0,0.0,True
+6,Jaipur Pink Panthers,3076,Santhapanaselvam,1,0,0.0,True
+6,Jaipur Pink Panthers,290,Sandeep Dhull,1,0,0.0,True
+7,Haryana Steelers,366,Vikash Khandola,384,152,39.58,True
+7,Haryana Steelers,3054,Vinay,230,90,39.13,True
+7,Haryana Steelers,,Prashanth Kumar Rai,135,71,52.59,True
+7,Haryana Steelers,2357,Naveen,130,50,38.46,True
+7,Haryana Steelers,264,Selvamani K,36,7,19.44,True
+7,Haryana Steelers,42,Dharmaraj Cheralathan,18,1,5.56,True
+7,Haryana Steelers,240,Ravi Kumar,11,0,0.0,True
+7,Haryana Steelers,3229,Vikas Chhillar,6,3,50.0,True
+7,Haryana Steelers,335,Phonchoo Tin,5,1,20.0,True
+7,Haryana Steelers,,Arun Kumar HN,5,1,20.0,True
+7,Haryana Steelers,179,Vikas Kale,4,0,0.0,True
+7,Haryana Steelers,,Vikram Kandola,1,0,0.0,True
+7,Haryana Steelers,3221,Chand Singh,1,1,100.0,True
+7,U Mumba,2028,Abhishek Singh,332,144,43.37,True
+7,U Mumba,2024,Arjun Deshwal,191,82,42.93,True
+7,U Mumba,261,Rohit Baliyan,150,37,24.67,True
+7,U Mumba,,Athul MS,125,40,32.0,True
+7,U Mumba,142,Sandeep Narwal,67,16,23.88,True
+7,U Mumba,522,Dong Geon Lee,46,15,32.61,True
+7,U Mumba,,Ajinkya Rohidas Kapre,26,10,38.46,True
+7,U Mumba,259,Fazel Atrachali,15,1,6.67,True
+7,U Mumba,3238,Navneet,8,3,37.5,True
+7,U Mumba,,Surender Singh,7,1,14.29,True
+7,U Mumba,,Vinoth Kumar,4,0,0.0,True
+7,U Mumba,84,Rajaguru Subramanian,2,0,0.0,True
+7,U Mumba,2345,Anil,1,1,100.0,True
+7,Dabang Delhi K.C.,2296,Naveen Kumar,472,261,55.3,True
+7,Dabang Delhi K.C.,36,Chandran Ranjit,262,91,34.73,True
+7,Dabang Delhi K.C.,3081,Vijay,107,38,35.51,True
+7,Dabang Delhi K.C.,251,Meraj Sheykh,90,31,34.44,True
+7,Dabang Delhi K.C.,3038,Neeraj Narwal,19,5,26.32,True
+7,Dabang Delhi K.C.,3098,Aman Kadian,11,3,27.27,True
+7,Dabang Delhi K.C.,311,Anil Kumar,6,1,16.67,True
+7,Dabang Delhi K.C.,,Sumit Kumar,3,0,0.0,True
+7,Dabang Delhi K.C.,3000,Sombir,3,1,33.33,True
+7,Dabang Delhi K.C.,3222,Balram,3,1,33.33,True
+7,Dabang Delhi K.C.,123,Vishal Mane,2,0,0.0,True
+7,Dabang Delhi K.C.,,Saeid Ghaﬀari,1,0,0.0,True
+7,Dabang Delhi K.C.,157,Ravinder Pahal,1,0,0.0,True
+7,Tamil Thalaivas,81,Rahul Chaudhari,325,112,34.46,True
+7,Tamil Thalaivas,,V. Ajith Kumar,217,102,47.0,True
+7,Tamil Thalaivas,26,Ajay Thakur,171,50,29.24,True
+7,Tamil Thalaivas,105,Shabeer Bappu,93,17,18.28,True
+7,Tamil Thalaivas,,Vineet Kumar,21,4,19.05,True
+7,Tamil Thalaivas,69,Manjeet Chhillar,19,0,0.0,True
+7,Tamil Thalaivas,,Victor Obiero,17,8,47.06,True
+7,Tamil Thalaivas,160,Ran Singh,17,7,41.18,True
+7,Tamil Thalaivas,2325,Anand,13,3,23.08,True
+7,Tamil Thalaivas,2282,Yashwant Bishnoi,9,2,22.22,True
+7,Tamil Thalaivas,3161,Himanshu,7,2,28.57,True
+7,Tamil Thalaivas,3073,Hemant Chauhan,6,1,16.67,True
+7,Tamil Thalaivas,71,Mohit Chhillar,2,0,0.0,True
+7,Tamil Thalaivas,3236,Sagar,1,0,0.0,True
+7,Tamil Thalaivas,,Milad Sheibak,1,0,0.0,True
+7,Puneri Paltan,763,Manjeet,270,108,40.0,True
+7,Puneri Paltan,3233,Pankaj Mohite,207,88,42.51,True
+7,Puneri Paltan,320,Nitin Tomar,142,60,42.25,True
+7,Puneri Paltan,3110,Amit Kumar,103,24,23.3,True
+7,Puneri Paltan,156,Pawan Kumar,59,19,32.2,True
+7,Puneri Paltan,3235,Sushant Sail,50,15,30.0,True
+7,Puneri Paltan,,Darshan Kadian,32,5,15.62,True
+7,Puneri Paltan,322,Surjeet Singh,18,1,5.56,True
+7,Puneri Paltan,3179,Emad Sedaghatnia,17,8,47.06,True
+7,Puneri Paltan,3103,Shubham Shinde,8,1,12.5,True
+7,Puneri Paltan,,R. Sriram,6,0,0.0,True
+7,Puneri Paltan,301,Hadi Tajik,6,1,16.67,True
+7,Puneri Paltan,3102,Sandeep,1,0,0.0,True
+7,Puneri Paltan,,Sagar Krishna,1,0,0.0,True
+7,Puneri Paltan,,Jadhav Balasaheb Shahaji,1,0,0.0,True
+7,Puneri Paltan,161,Girish Maruti Ernak,1,0,0.0,True
+7,Jaipur Pink Panthers,41,Deepak Hooda,304,115,37.83,True
+7,Jaipur Pink Panthers,211,Deepak Narwal,182,62,34.07,True
+7,Jaipur Pink Panthers,293,Nilesh Salunke,154,52,33.77,True
+7,Jaipur Pink Panthers,3065,Nitin Rawal,98,23,23.47,True
+7,Jaipur Pink Panthers,3097,Ajinkya Ashok Pawar,68,17,25.0,True
+7,Jaipur Pink Panthers,3052,Sushil Gulia,47,12,25.53,True
+7,Jaipur Pink Panthers,3154,Sachin Narwal,36,8,22.22,True
+7,Jaipur Pink Panthers,3032,Guman Singh,10,3,30.0,True
+7,Jaipur Pink Panthers,599,Lokesh Kaushik,8,3,37.5,True
+7,Jaipur Pink Panthers,212,Amit Hooda,6,0,0.0,True
+7,Jaipur Pink Panthers,290,Sandeep Dhull,3,0,0.0,True
+7,Jaipur Pink Panthers,613,Sunil Siddhgavali,2,0,0.0,True
+7,Jaipur Pink Panthers,3159,Vishal,1,0,0.0,True
+7,Jaipur Pink Panthers,,Milinda Chathuranga,1,0,0.0,True
+7,Bengal Warriors,143,Maninder Singh,318,172,54.09,True
+7,Bengal Warriors,,Mohammad Esmaeil Nabi..,232,80,34.48,True
+7,Bengal Warriors,,K. Prapanjan,205,77,37.56,True
+7,Bengal Warriors,111,Sukesh Hegde,142,44,30.99,True
+7,Bengal Warriors,204,Rakesh Narwal,27,13,48.15,True
+7,Bengal Warriors,,Sourabh Tanaji Patil,26,15,57.69,True
+7,Bengal Warriors,,Ravindra Ramesh Kumaw..,17,6,35.29,True
+7,Bengal Warriors,,Mohammad Taghi Paein ..,11,4,36.36,True
+7,Bengal Warriors,621,Baldev Singh,7,1,14.29,True
+7,Bengal Warriors,,Avinash A. R.,4,2,50.0,True
+7,Bengal Warriors,3084,Rinku Narwal,3,0,0.0,True
+7,Bengal Warriors,,Sunil Manik Dubile,2,0,0.0,True
+7,Patna Pirates,197,Pardeep Narwal,453,243,53.64,True
+7,Patna Pirates,,Jang Kun Lee,138,49,35.51,True
+7,Patna Pirates,,Mohammad Esmaeil Mag..,129,31,24.03,True
+7,Patna Pirates,3082,Monu,66,9,13.64,True
+7,Patna Pirates,,Vikas Jaglan,58,7,12.07,True
+7,Patna Pirates,249,Hadi Oshtorak,42,5,11.9,True
+7,Patna Pirates,3028,Ashish,16,3,18.75,True
+7,Patna Pirates,3075,Purna Singh,15,4,26.67,True
+7,Patna Pirates,,Amit Kumar,8,3,37.5,True
+7,Patna Pirates,3107,Neeraj Kumar,4,0,0.0,True
+7,Patna Pirates,,Naveen,3,0,0.0,True
+7,Patna Pirates,390,Jawahar Dagar,1,0,0.0,True
+7,Gujarat Giants,3023,Rohit Gulia,315,109,34.6,True
+7,Gujarat Giants,757,Sachin,207,69,33.33,True
+7,Gujarat Giants,772,More G B,161,49,30.43,True
+7,Gujarat Giants,,Sonu Jaglan,137,56,40.88,True
+7,Gujarat Giants,764,Vinod Kumar,25,6,24.0,True
+7,Gujarat Giants,368,Sunil Kumar,13,1,7.69,True
+7,Gujarat Giants,2306,Lalit Chaudhary,13,3,23.08,True
+7,Gujarat Giants,3225,Harmanjit Singh,13,6,46.15,True
+7,Gujarat Giants,,Abolfazl Maghsodloumah..,10,3,30.0,True
+7,Gujarat Giants,46,Gurvinder Singh,7,3,42.86,True
+7,Gujarat Giants,,Ruturaj Shivaji Koravi,3,0,0.0,True
+7,Gujarat Giants,3089,Pankaj,2,0,0.0,True
+7,Telugu Titans,,Siddharth Sirish Desai,331,180,54.38,True
+7,Telugu Titans,3046,Rakesh Gowda,114,41,35.96,True
+7,Telugu Titans,3058,Suraj Desai,103,36,34.95,True
+7,Telugu Titans,482,Farhad Milaghardan,102,38,37.25,True
+7,Telugu Titans,2290,Rajnish,98,35,35.71,True
+7,Telugu Titans,267,Amit Kumar,47,2,4.26,True
+7,Telugu Titans,2298,Armaan,32,7,21.88,True
+7,Telugu Titans,2322,Ankit Beniwal,26,10,38.46,True
+7,Telugu Titans,,Vishal Bhardwaj,16,0,0.0,True
+7,Telugu Titans,3062,Palle Mallikarjun,15,5,33.33,True
+7,Telugu Titans,274,Krushna Madane,12,0,0.0,True
+7,Telugu Titans,2307,Kamal Singh,8,0,0.0,True
+7,Telugu Titans,489,Abozar Mighani,6,0,0.0,True
+7,Telugu Titans,,C. Arun,4,1,25.0,True
+7,Telugu Titans,,Mula Siva Ganesh Reddy,2,0,0.0,True
+7,Bengaluru Bulls,,Pawan Sehrawat,461,267,57.92,True
+7,Bengaluru Bulls,326,Rohit Kumar,248,75,30.24,True
+7,Bengaluru Bulls,3104,Sumit Singh,142,46,32.39,True
+7,Bengaluru Bulls,3029,Banty,70,17,24.29,True
+7,Bengaluru Bulls,3019,Mohit Sehrawat,46,4,8.7,True
+7,Bengaluru Bulls,3099,Ankit,14,1,7.14,True
+7,Bengaluru Bulls,202,Ashish Kumar,12,0,0.0,True
+7,Bengaluru Bulls,769,Mahender Singh,9,0,0.0,True
+7,Bengaluru Bulls,768,Vijay Kumar,4,0,0.0,True
+7,Bengaluru Bulls,3096,Ajay,4,1,25.0,True
+7,Bengaluru Bulls,3228,Saurabh Nandal,1,1,100.0,True
+7,Bengaluru Bulls,3115,Amit Sheoran,1,0,0.0,True
+7,U.P. Yoddha,106,Shrikant Jadhav,294,113,38.44,True
+7,U.P. Yoddha,94,Rishank Devadiga,194,65,33.51,True
+7,U.P. Yoddha,3241,Surender Gill,189,58,30.69,True
+7,U.P. Yoddha,388,Monu Goyat,151,58,38.41,True
+7,U.P. Yoddha,234,Surender Singh,37,12,32.43,True
+7,U.P. Yoddha,567,Mohsen Maghsoudlou,33,5,15.15,True
+7,U.P. Yoddha,2316,Azad Singh,26,5,19.23,True
+7,U.P. Yoddha,218,Sachin Kumar,19,3,15.79,True
+7,U.P. Yoddha,3126,Amit,14,1,7.14,True
+7,U.P. Yoddha,3027,Ankush,13,6,46.15,True
+7,U.P. Yoddha,3240,Sumit,8,2,25.0,True
+7,U.P. Yoddha,3088,Nitesh Kumar,2,0,0.0,True
+7,U.P. Yoddha,3239,Ashu Singh,1,0,0.0,True
+8,U Mumba,2028,Abhishek Singh,363,149,41.05,True
+8,U Mumba,,V. Ajith Kumar,291,130,44.67,True
+8,U Mumba,4970,Shivam,57,26,45.61,True
+8,U Mumba,2025,Ajinkya Kapre,46,12,26.09,True
+8,U Mumba,567,Mohsen Maghsoudlou,44,10,22.73,True
+8,U Mumba,,Rahul Rana,20,5,25.0,True
+8,U Mumba,3059,Jashandeep Singh,12,2,16.67,True
+8,U Mumba,259,Fazel Atrachali,12,0,0.0,True
+8,U Mumba,,Ashish Kumar,11,2,18.18,True
+8,U Mumba,3473,Prathap S,8,2,25.0,True
+8,U Mumba,4968,Kamlesh,7,1,14.29,True
+8,U Mumba,,Rinku Hc,2,0,0.0,True
+8,U Mumba,613,Sunil Siddhgavali,1,0,0.0,True
+8,U Mumba,3138,Harendra Kumar,1,0,0.0,True
+8,U Mumba,3111,Ajeet,1,0,0.0,True
+8,Jaipur Pink Panthers,2024,Arjun Deshwal,421,226,53.68,True
+8,Jaipur Pink Panthers,41,Deepak Hooda,281,105,37.37,True
+8,Jaipur Pink Panthers,3065,Nitin Rawal,47,4,8.51,True
+8,Jaipur Pink Panthers,2357,Naveen,45,9,20.0,True
+8,Jaipur Pink Panthers,3154,Sachin Narwal,30,13,43.33,True
+8,Jaipur Pink Panthers,3070,Brijendra Singh Chaudhary,29,13,44.83,True
+8,Jaipur Pink Panthers,371,Amit Nagar,18,5,27.78,True
+8,Jaipur Pink Panthers,3715,Ashok,6,2,33.33,True
+8,Jaipur Pink Panthers,,Amirhossein Maleki,5,4,80.0,True
+8,Jaipur Pink Panthers,,Amin Nosrati,5,0,0.0,True
+8,Jaipur Pink Panthers,,Vishal Lather,2,0,0.0,True
+8,Jaipur Pink Panthers,,Sushil Gulia,2,0,0.0,True
+8,Jaipur Pink Panthers,,Shaul Kumar,2,0,0.0,True
+8,Jaipur Pink Panthers,,Deepak Rajendar Singh,1,0,0.0,True
+8,U.P. Yoddha,3241,Surender Gill,355,143,40.28,True
+8,U.P. Yoddha,197,Pardeep Narwal,349,144,41.26,True
+8,U.P. Yoddha,106,Shrikant Jadhav,190,73,38.42,True
+8,U.P. Yoddha,4222,Rohit Tomar,36,16,44.44,True
+8,U.P. Yoddha,4801,Ankit,23,5,21.74,True
+8,U.P. Yoddha,3239,Ashu Singh,22,2,9.09,True
+8,U.P. Yoddha,,Mohammad Taghi,18,5,27.78,True
+8,U.P. Yoddha,3594,Sahil,8,3,37.5,True
+8,U.P. Yoddha,,Aman Hooda,6,0,0.0,True
+8,U.P. Yoddha,3027,Ankush,3,0,0.0,True
+8,U.P. Yoddha,3240,Sumit,2,0,0.0,True
+8,U.P. Yoddha,4228,Shubham Kumar,1,0,0.0,True
+8,U.P. Yoddha,3088,Nitesh Kumar,1,0,0.0,True
+8,Dabang Delhi K.C.,2296,Naveen Kumar,338,186,55.03,True
+8,Dabang Delhi K.C.,,Vijay Jaglan,285,121,42.46,True
+8,Dabang Delhi K.C.,4947,Ashu Malik,138,41,29.71,True
+8,Dabang Delhi K.C.,3038,Neeraj Narwal,97,33,34.02,True
+8,Dabang Delhi K.C.,142,Sandeep Narwal,68,18,26.47,True
+8,Dabang Delhi K.C.,3965,Manjeet,17,6,35.29,True
+8,Dabang Delhi K.C.,26,Ajay Thakur,13,3,23.08,True
+8,Dabang Delhi K.C.,69,Manjeet Chhillar,5,1,20.0,True
+8,Dabang Delhi K.C.,3235,Sushant Sail,4,1,25.0,True
+8,Dabang Delhi K.C.,3152,Nitin Panwar,4,2,50.0,True
+8,Dabang Delhi K.C.,3222,Balram,4,0,0.0,True
+8,Dabang Delhi K.C.,194,Joginder Narwal,1,0,0.0,True
+8,Puneri Paltan,,Asalam Inamdar,355,140,39.44,True
+8,Puneri Paltan,4022,Mohit Goyat,305,139,45.57,True
+8,Puneri Paltan,320,Nitin Tomar,103,37,35.92,True
+8,Puneri Paltan,3233,Pankaj Mohite,64,17,26.56,True
+8,Puneri Paltan,81,Rahul Chaudhari,35,10,28.57,True
+8,Puneri Paltan,4757,Vishwas S,26,10,38.46,True
+8,Puneri Paltan,4961,Shubham Shelke,15,2,13.33,True
+8,Puneri Paltan,,Pawan Kumar,12,3,25.0,True
+8,Puneri Paltan,4959,Akash Shinde,11,9,81.82,True
+8,Puneri Paltan,4192,Abinesh Nadarajan,9,2,22.22,True
+8,Puneri Paltan,3083,Vishal Bhardwaj,5,0,0.0,True
+8,Puneri Paltan,,Victor Obiero,1,0,0.0,True
+8,Puneri Paltan,3000,Sombir,1,0,0.0,True
+8,Puneri Paltan,3234,Sanket Sawant,1,0,0.0,True
+8,Puneri Paltan,3162,Karamvir,1,0,0.0,True
+8,Puneri Paltan,621,Baldev Singh,1,0,0.0,True
+8,Gujarat Giants,,Rakesh Sungroya,297,118,39.73,True
+8,Gujarat Giants,389,Ajay Kumar,163,61,37.42,True
+8,Gujarat Giants,4939,Pardeep Kumar,148,55,37.16,True
+8,Gujarat Giants,204,Rakesh Narwal,147,57,38.78,True
+8,Gujarat Giants,163,Mahendra Rajput,119,47,39.5,True
+8,Gujarat Giants,3472,Rathan K,21,3,14.29,True
+8,Gujarat Giants,249,Hadi Oshtorak,16,3,18.75,True
+8,Gujarat Giants,368,Sunil Kumar,15,1,6.67,True
+8,Gujarat Giants,2315,Bhuvneshwar Gaur,5,2,40.0,True
+8,Gujarat Giants,,Sonu Singh,4,0,0.0,True
+8,Gujarat Giants,743,Maninder Singh,4,1,25.0,True
+8,Gujarat Giants,,Harmanjit Singh,1,0,0.0,True
+8,Gujarat Giants,161,Girish Maruti Ernak,1,0,0.0,True
+8,Patna Pirates,,Sachin Tanwar,381,144,37.8,True
+8,Patna Pirates,3032,Guman Singh,200,76,38.0,True
+8,Patna Pirates,388,Monu Goyat,165,62,37.58,True
+8,Patna Pirates,155,Prashanth Kumar Rai,163,73,44.79,True
+8,Patna Pirates,,Monu Sandhu,31,9,29.03,True
+8,Patna Pirates,,Shadloui Chianeh,21,5,23.81,True
+8,Patna Pirates,3036,Mohit,14,3,21.43,True
+8,Patna Pirates,264,Selvamani K,10,4,40.0,True
+8,Patna Pirates,3107,Neeraj Kumar,9,0,0.0,True
+8,Patna Pirates,,Daniel Omondi Odhiambo,7,2,28.57,True
+8,Patna Pirates,3103,Shubham Shinde,6,1,16.67,True
+8,Patna Pirates,4958,Rohit,5,1,20.0,True
+8,Patna Pirates,,C Sajin,1,0,0.0,True
+8,Patna Pirates,4978,Balaji D,1,0,0.0,True
+8,Bengal Warriors,143,Maninder Singh,401,197,49.13,True
+8,Bengal Warriors,,Esmaeil Nabibakhsh,185,67,36.22,True
+8,Bengal Warriors,111,Sukesh Hegde,128,43,33.59,True
+8,Bengal Warriors,4675,Akash Pikalmunde,39,12,30.77,True
+8,Bengal Warriors,3151,Manoj Gowda,37,10,27.03,True
+8,Bengal Warriors,4723,Rohit,36,12,33.33,True
+8,Bengal Warriors,,Ravindra Kumawat,33,7,21.21,True
+8,Bengal Warriors,2021,Anand V,12,2,16.67,True
+8,Bengal Warriors,160,Ran Singh,9,2,22.22,True
+8,Bengal Warriors,94,Rishank Devadiga,8,1,12.5,True
+8,Bengal Warriors,3084,Rinku Narwal,1,0,0.0,True
+8,Bengal Warriors,3100,Parveen Satpal,1,0,0.0,True
+8,Bengal Warriors,3126,Amit Nirwal,1,0,0.0,True
+8,Bengal Warriors,,Abozar Mohajermighani,1,0,0.0,True
+8,Tamil Thalaivas,763,Manjeet,325,136,41.85,True
+8,Tamil Thalaivas,3097,Ajinkya Pawar,213,83,38.97,True
+8,Tamil Thalaivas,660,Bhavani Rajput,111,33,29.73,True
+8,Tamil Thalaivas,3161,Himanshu,78,30,38.46,True
+8,Tamil Thalaivas,376,Athul MS,73,21,28.77,True
+8,Tamil Thalaivas,,K Prapanjan,59,17,28.81,True
+8,Tamil Thalaivas,4963,Himanshu Singh,23,5,21.74,True
+8,Tamil Thalaivas,322,Surjeet Singh,18,1,5.56,True
+8,Tamil Thalaivas,,Sandaruwan Asiri,8,1,12.5,True
+8,Tamil Thalaivas,4964,Mohit,7,0,0.0,True
+8,Tamil Thalaivas,,Anwar Saheed Baba,2,0,0.0,True
+8,Tamil Thalaivas,347,Sagar Krishna,1,0,0.0,True
+8,Tamil Thalaivas,3236,Sagar,1,0,0.0,True
+8,Haryana Steelers,366,Vikash Kandola,356,147,41.29,True
+8,Haryana Steelers,4183,Meetu,192,67,34.9,True
+8,Haryana Steelers,3023,Rohit Gulia,113,43,38.05,True
+8,Haryana Steelers,3028,Ashish,102,43,42.16,True
+8,Haryana Steelers,3054,Vinay,96,48,50.0,True
+8,Haryana Steelers,4184,Jaideep,14,0,0.0,True
+8,Haryana Steelers,146,Surender Nada,12,2,16.67,True
+8,Haryana Steelers,,Mohammad Esmaeil,6,1,16.67,True
+8,Haryana Steelers,86,Rajesh Narwal,4,0,0.0,True
+8,Haryana Steelers,768,Vijay Kumar,1,1,100.0,True
+8,Haryana Steelers,240,Ravi Kumar,1,0,0.0,True
+8,Haryana Steelers,,Ajay Ghanghas,1,0,0.0,True
+8,Telugu Titans,2322,Ankit Beniwal,238,87,36.55,True
+8,Telugu Titans,2290,Rajnish,190,86,45.26,True
+8,Telugu Titans,3095,Adarsh T,147,55,37.41,True
+8,Telugu Titans,3031,Galla Raju,92,31,33.7,True
+8,Telugu Titans,3046,Rakesh Gowda,83,28,33.73,True
+8,Telugu Titans,2026,Siddharth Desai,49,22,44.9,True
+8,Telugu Titans,326,Rohit Kumar,49,12,24.49,True
+8,Telugu Titans,3086,Surinder Singh,15,0,0.0,True
+8,Telugu Titans,,Muhammed Shihas S,12,1,8.33,True
+8,Telugu Titans,3969,Prince D,10,2,20.0,True
+8,Telugu Titans,4932,Hyunsu Park,6,2,33.33,True
+8,Telugu Titans,,Amit Chauhan,5,0,0.0,True
+8,Telugu Titans,248,Sandeep Kandola,3,0,0.0,True
+8,Telugu Titans,2023,Ruturaj Koravi,3,0,0.0,True
+8,Telugu Titans,3004,Akash Choudhary,3,0,0.0,True
+8,Telugu Titans,191,C. Arun,2,0,0.0,True
+8,Bengaluru Bulls,318,Pawan Sehrawat,478,250,52.3,True
+8,Bengaluru Bulls,,Bharat Naresh,196,98,50.0,True
+8,Bengaluru Bulls,36,Chandran Ranjit,185,61,32.97,True
+8,Bengaluru Bulls,211,Deepak Narwal,45,12,26.67,True
+8,Bengaluru Bulls,,More GB,40,3,7.5,True
+8,Bengaluru Bulls,522,Dong Geon Lee,14,6,42.86,True
+8,Bengaluru Bulls,769,Mahender Singh,12,0,0.0,True
+8,Bengaluru Bulls,3019,Mohit Sehrawat,11,0,0.0,True
+8,Bengaluru Bulls,,Abolfazl Maghsodloumah..,6,2,33.33,True
+8,Bengaluru Bulls,4972,Aman,3,1,33.33,True
+8,Bengaluru Bulls,3228,Saurabh Nandal,2,0,0.0,True
+9,Jaipur Pink Panthers,2024,Arjun Deshwal,449,241,53.67,True
+9,Jaipur Pink Panthers,,Ajith V Kumar,182,72,39.56,True
+9,Jaipur Pink Panthers,81,Rahul Chaudhari,180,58,32.22,True
+9,Jaipur Pink Panthers,660,Bhavani Rajput,77,28,36.36,True
+9,Jaipur Pink Panthers,368,Sunil Kumar,29,1,3.45,True
+9,Jaipur Pink Panthers,3053,V Ajith Kumar,17,5,29.41,True
+9,Jaipur Pink Panthers,5106,Devank,11,2,18.18,True
+9,Jaipur Pink Panthers,3238,Navneet,10,4,40.0,True
+9,Jaipur Pink Panthers,4769,Sahul Kumar,8,1,12.5,True
+9,Jaipur Pink Panthers,,Nitin Panwar (JP),6,0,0.0,True
+9,Jaipur Pink Panthers,3152,Nitin Panwar,4,3,75.0,True
+9,Jaipur Pink Panthers,,Rahul Gorakh Dhanawade,1,0,0.0,True
+9,Jaipur Pink Panthers,5042,Lucky Sharma,1,0,0.0,True
+9,Haryana Steelers,,Meetu Mahender,318,116,36.48,True
+9,Haryana Steelers,,Manjeet Dahiya,185,81,43.78,True
+9,Haryana Steelers,204,Rakesh Narwal,110,33,30.0,True
+9,Haryana Steelers,763,Manjeet,89,39,43.82,True
+9,Haryana Steelers,,K Prapanjan,66,30,45.45,True
+9,Haryana Steelers,,Vinay Tevatia,35,15,42.86,True
+9,Haryana Steelers,3065,Nitin Rawal,29,4,13.79,True
+9,Haryana Steelers,4179,Sushil,27,17,62.96,True
+9,Haryana Steelers,5055,Manish Gulia,20,9,45.0,True
+9,Haryana Steelers,3054,Vinay,18,6,33.33,True
+9,Haryana Steelers,4157,Lovepreet Singh,15,6,40.0,True
+9,Haryana Steelers,4184,Jaideep Dahiya,4,1,25.0,True
+9,Haryana Steelers,4954,Mohit Nandal,1,0,0.0,True
+9,Haryana Steelers,,Mohit,1,0,0.0,True
+9,Haryana Steelers,,Joginder Singh Narwal,1,0,0.0,True
+9,Haryana Steelers,5103,Harsh,1,0,0.0,True
+9,Haryana Steelers,4928,Amirhossein Bastami,1,0,0.0,True
+9,Tamil Thalaivas,5093,Narender,371,184,49.6,True
+9,Tamil Thalaivas,,Ajinkya Ashok Pawar,282,90,31.91,True
+9,Tamil Thalaivas,3161,Himanshu,138,27,19.57,True
+9,Tamil Thalaivas,4963,Himanshu Singh,95,27,28.42,True
+9,Tamil Thalaivas,5046,Visvanath V,34,10,29.41,True
+9,Tamil Thalaivas,,Sachin Nehra,26,9,34.62,True
+9,Tamil Thalaivas,5093,Narender,11,6,54.55,True
+9,Tamil Thalaivas,3970,Himanshu Narwal,10,4,40.0,True
+9,Tamil Thalaivas,4964,Mohit,9,2,22.22,True
+9,Tamil Thalaivas,5130,Sachin,5,1,20.0,True
+9,Tamil Thalaivas,,Mohit Jakhar,4,0,0.0,True
+9,Tamil Thalaivas,,K Abhimanyu,3,1,33.33,True
+9,Tamil Thalaivas,318,Pawan Sehrawat,2,1,50.0,True
+9,Tamil Thalaivas,5003,Md. Arif Rabbani,2,0,0.0,True
+9,Tamil Thalaivas,4962,Aashish,2,1,50.0,True
+9,Dabang Delhi K.C.,2296,Naveen Kumar,439,223,50.8,True
+9,Dabang Delhi K.C.,4947,Ashu Malik,277,109,39.35,True
+9,Dabang Delhi K.C.,,Vijay Jaglan,114,53,46.49,True
+9,Dabang Delhi K.C.,3965,Manjeet,105,41,39.05,True
+9,Dabang Delhi K.C.,5100,Ashish Narwal,20,6,30.0,True
+9,Dabang Delhi K.C.,,Vishal Lather,6,0,0.0,True
+9,Dabang Delhi K.C.,,Vijay,6,1,16.67,True
+9,Dabang Delhi K.C.,,Tejas Maruti Patil,4,1,25.0,True
+9,Dabang Delhi K.C.,240,Ravi Kumar,2,0,0.0,True
+9,Dabang Delhi K.C.,3159,Vishal,1,0,0.0,True
+9,Puneri Paltan,,Aslam Mustafa Inamdar,268,118,44.03,True
+9,Puneri Paltan,4022,Mohit Goyat,257,100,38.91,True
+9,Puneri Paltan,,Akash Santosh Shinde,195,101,51.79,True
+9,Puneri Paltan,3233,Pankaj Mohite,110,48,43.64,True
+9,Puneri Paltan,,Mohammad Esmaeil Nabi..,62,11,17.74,True
+9,Puneri Paltan,4959,Akash Shinde,27,6,22.22,True
+9,Puneri Paltan,,Aditya Tushar Shinde,23,10,43.48,True
+9,Puneri Paltan,5129,Saurabh,16,7,43.75,True
+9,Puneri Paltan,3176,Mohammad Nabibakhsh,14,4,28.57,True
+9,Puneri Paltan,5116,Aditya Shinde,7,3,42.86,True
+9,Puneri Paltan,5128,Gaurav Khatri,6,1,16.67,True
+9,Puneri Paltan,4141,D Mahindraprasad,6,1,16.67,True
+9,Puneri Paltan,259,Fazel Atrachali,4,0,0.0,True
+9,Puneri Paltan,,Rakesh Bhalle Ram,3,0,0.0,True
+9,Puneri Paltan,4917,Govind Gurjar,3,1,33.33,True
+9,Puneri Paltan,4192,Abinesh Nadarajan,2,0,0.0,True
+9,Puneri Paltan,3234,Sanket Sawant,1,0,0.0,True
+9,Puneri Paltan,,Badal Taqdir Singh,1,0,0.0,True
+9,Puneri Paltan,,Ajinkya Ashok Pawar,1,0,0.0,True
+9,U Mumba,3032,Guman Singh,279,107,38.35,True
+9,U Mumba,,Ashish (Bubla),195,63,32.31,True
+9,U Mumba,5002,Jai Bhagwan,163,52,31.9,True
+9,U Mumba,5018,Heidarali Ekrami,64,21,32.81,True
+9,U Mumba,3028,Ashish,64,20,31.25,True
+9,U Mumba,,Pranay Vinay Rane,47,20,42.55,True
+9,U Mumba,4970,Shivam,26,8,30.77,True
+9,U Mumba,4186,Rahul Sethpal,26,1,3.85,True
+9,U Mumba,,Rinku H C,16,0,0.0,True
+9,U Mumba,,Ankush,12,0,0.0,True
+9,U Mumba,3086,Surinder Singh,8,0,0.0,True
+9,U Mumba,4032,Shivansh Thakur,6,0,0.0,True
+9,U Mumba,4968,Kamlesh,6,2,33.33,True
+9,U Mumba,3138,Harendra Kumar,6,0,0.0,True
+9,U Mumba,,Rupesh,2,0,0.0,True
+9,U Mumba,123,Vishal Mane,1,0,0.0,True
+9,U Mumba,,Sachin,1,0,0.0,True
+9,Patna Pirates,3023,Rohit Gulia,293,122,41.64,True
+9,Patna Pirates,,Sachin Tanwar,272,109,40.07,True
+9,Patna Pirates,757,Sachin,105,41,39.05,True
+9,Patna Pirates,,Monu Sandhu,96,12,12.5,True
+9,Patna Pirates,5107,Anuj Kumar,37,7,18.92,True
+9,Patna Pirates,,Ranjit Venkatramana Naik,33,14,42.42,True
+9,Patna Pirates,,Anand Surendra Tomar,24,14,58.33,True
+9,Patna Pirates,4757,Vishwas S,21,6,28.57,True
+9,Patna Pirates,,Shadloui Chianeh,20,4,20.0,True
+9,Patna Pirates,,Abdul Insamam S,18,5,27.78,True
+9,Patna Pirates,,Daniel Omondi Odhiambo,16,9,56.25,True
+9,Patna Pirates,3107,Neeraj Kumar,12,0,0.0,True
+9,Patna Pirates,3106,Sunil,2,0,0.0,True
+9,Patna Pirates,,Sukesh Hegde,2,0,0.0,True
+9,Patna Pirates,5090,Naveen Sharma,1,0,0.0,True
+9,Patna Pirates,4957,Manish,1,0,0.0,True
+9,Bengaluru Bulls,,Bharat Naresh,361,211,58.45,True
+9,Bengaluru Bulls,366,Vikash Kandola,306,106,34.64,True
+9,Bengaluru Bulls,3038,Neeraj Narwal,193,61,31.61,True
+9,Bengaluru Bulls,3154,Sachin Narwal,60,27,45.0,True
+9,Bengaluru Bulls,,Vikash Khandola,18,10,55.56,True
+9,Bengaluru Bulls,4944,Bharat,18,12,66.67,True
+9,Bengaluru Bulls,769,Mahender Singh,12,0,0.0,True
+9,Bengaluru Bulls,3225,Harmanjit Singh,10,0,0.0,True
+9,Bengaluru Bulls,772,More G B,5,0,0.0,True
+9,Bengaluru Bulls,3228,Saurabh Nandal,2,2,100.0,True
+9,Bengal Warriors,143,Maninder Singh,363,186,51.24,True
+9,Bengal Warriors,106,Shrikant Jadhav,250,99,39.6,True
+9,Bengal Warriors,41,Deepak Hooda,124,40,32.26,True
+9,Bengal Warriors,3151,Manoj Gowda,56,20,35.71,True
+9,Bengal Warriors,2025,Ajinkya Kapre,30,6,20.0,True
+9,Bengal Warriors,4935,Aslam Thambi,18,4,22.22,True
+9,Bengal Warriors,5120,R Guhan,14,7,50.0,True
+9,Bengal Warriors,4675,Akash Pikalmunde,14,6,42.86,True
+9,Bengal Warriors,5115,Suyog Gaikar,11,3,27.27,True
+9,Bengal Warriors,5097,Parshant Kumar,11,2,18.18,True
+9,Bengal Warriors,4723,Rohit,9,5,55.56,True
+9,Bengal Warriors,3103,Shubham Shinde,8,0,0.0,True
+9,Bengal Warriors,,Ashish Kumar,8,0,0.0,True
+9,Bengal Warriors,146,Surender Nada,5,0,0.0,True
+9,Bengal Warriors,764,Vinod Kumar,2,0,0.0,True
+9,Bengal Warriors,5114,Vaibhav Garje,1,0,0.0,True
+9,U.P. Yoddha,197,Pardeep Narwal,355,162,45.63,True
+9,U.P. Yoddha,3241,Surender Gill,206,101,49.03,True
+9,U.P. Yoddha,4222,Rohit Tomar,166,57,34.34,True
+9,U.P. Yoddha,5121,Anil Kumar,38,11,28.95,True
+9,U.P. Yoddha,142,Sandeep Narwal,35,8,22.86,True
+9,U.P. Yoddha,3973,Durgesh Kumar,29,7,24.14,True
+9,U.P. Yoddha,5118,Mahipal,26,8,30.77,True
+9,U.P. Yoddha,3239,Ashu Singh,14,0,0.0,True
+9,U.P. Yoddha,320,Nitin Tomar,11,2,18.18,True
+9,U.P. Yoddha,4933,James Kamweti,10,3,30.0,True
+9,U.P. Yoddha,,Aman Hooda,10,4,40.0,True
+9,U.P. Yoddha,3240,Sumit,7,1,14.29,True
+9,U.P. Yoddha,647,Gulveer Singh,7,0,0.0,True
+9,U.P. Yoddha,3472,Rathan K,6,2,33.33,True
+9,U.P. Yoddha,3039,Nitin Panwar,3,1,33.33,True
+9,U.P. Yoddha,,Jaideep,2,0,0.0,True
+9,U.P. Yoddha,,Nehal B Sawal Desai,1,0,0.0,True
+9,U.P. Yoddha,2041,Gurdeep,1,0,0.0,True
+9,U.P. Yoddha,726,Babu M,1,0,0.0,True
+9,Gujarat Giants,,Rakesh Sangroya,271,111,40.96,True
+9,Gujarat Giants,,Parteek Dhaiya,240,126,52.5,True
+9,Gujarat Giants,36,Chandran Ranjit,162,75,46.3,True
+9,Gujarat Giants,3128,Sonu,80,30,37.5,True
+9,Gujarat Giants,,Mahendra Ganesh Rajput,67,39,58.21,True
+9,Gujarat Giants,522,Dong Geon Lee,65,30,46.15,True
+9,Gujarat Giants,,Shankar Bhimraj Gadai,11,4,36.36,True
+9,Gujarat Giants,3075,Purna Singh,8,1,12.5,True
+9,Gujarat Giants,155,Prashanth Kumar Rai,7,2,28.57,True
+9,Gujarat Giants,2297,Arkam Shaikh,7,1,14.29,True
+9,Gujarat Giants,3084,Rinku Narwal,5,0,0.0,True
+9,Gujarat Giants,4939,Pardeep Kumar,5,0,0.0,True
+9,Gujarat Giants,326,Rohit Kumar,4,1,25.0,True
+9,Gujarat Giants,,Rohan Singh,1,0,0.0,True
+9,Gujarat Giants,5019,Mohammad Ghorbani,1,0,0.0,True
+9,Gujarat Giants,,Gaurav Chhikara,1,0,0.0,True
+9,Telugu Titans,,Siddharth Sirish Desai,224,114,50.89,True
+9,Telugu Titans,2028,Abhishek Singh,188,50,26.6,True
+9,Telugu Titans,,Mohsen Maghsoudlou Jaf..,111,20,18.02,True
+9,Telugu Titans,3095,Adarsh T,99,30,30.3,True
+9,Telugu Titans,5095,Vinay,95,28,29.47,True
+9,Telugu Titans,388,Monu Goyat,84,22,26.19,True
+9,Telugu Titans,4795,K Hanumanthu,57,21,36.84,True
+9,Telugu Titans,2290,Rajnish,23,8,34.78,True
+9,Telugu Titans,768,Vijay Kumar,15,1,6.67,True
+9,Telugu Titans,322,Surjeet Singh,11,1,9.09,True
+9,Telugu Titans,3083,Vishal Bhardwaj,10,0,0.0,True
+9,Telugu Titans,3969,Prince D,7,0,0.0,True
+9,Telugu Titans,357,Parvesh Bhainswal,7,0,0.0,True
+9,Telugu Titans,3227,Ankit,3,2,66.67,True
+9,Telugu Titans,5109,Mohit Pahal,2,0,0.0,True
+9,Telugu Titans,4967,Palla Ramakrishna,1,0,0.0,True
+9,Telugu Titans,5111,Nitin,1,0,0.0,True
+9,Telugu Titans,,Muhammed Shihas S,1,0,0.0,True
