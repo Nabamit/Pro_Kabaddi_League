@@ -4,200 +4,255 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pro Kabaddi League Dashboard | Nabamit Dutta</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%236b2d8f'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23ec6e13'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
 <style>
-/* Colours from the Pro Kabaddi artwork: purple mat, teal wall, green waves, orange jersey */
+/* ---------- Colour palette: the official colours of prokabaddi.com ---------- */
 :root {
-  --main: #6b2d8f; --main-dark: #34154f; --main-light: #d8c4e6; --main-pale: #f6effa;
-  --orange: #ee7623; --orange-light: #fad3b8; --green: #1f8a45; --teal: #139a90; --teal-dark: #0b6b68; --navy: #141c42;
-  --grey: #a5a0ae; --grey-light: #e6e3ea; --ink: #2a1b3d; --ink-soft: #62586e; --line: #e9e0d3; --paper: #fffdf8;
+  /* Purple family: page, panel, cards, borders */
+  --purple-900: #16001e; --purple-800: #25012f; --purple-700: #38083e; --purple-600: #4c0756; --purple-500: #63096f; --purple-400: #80198a;
+  --lilac: #dbb4e0; --lilac-soft: #b98fc2; --white: #fff7ff;
+  /* Orange family: the data and every active button */
+  --orange: #ec6e13; --orange-light: #ffa634; --orange-red: #e94837; --orange-dim: #7b3527;
+  /* Second data colour and grey, only for the chart with three groups */
+  --orchid: #b85fc6; --orchid-dim: #6a3176; --grey: #9494ab; --grey-dim: #5b4a66;
+  /* Colours of the drawings: only for the moving waves and lines */
+  --wave-teal: #139a90; --wave-green: #238a46; --wave-yellow: #edbb13;
+
+  --ink: var(--white); --ink-soft: var(--lilac); --line: rgba(219, 180, 224, .16);
   --title-font: "Bahnschrift", "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Arial, sans-serif;
   --team-logo: none;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
-body { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; color: var(--ink); background: var(--main);
-  display: grid; grid-template-rows: auto 1fr; height: 100vh; }
+html { color-scheme: dark; background: var(--purple-900); }
+body { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; color: var(--ink); display: grid; grid-template-columns: 216px 1fr; height: 100vh;
+  background: radial-gradient(90% 80% at 85% 0, #4a0a55 0, transparent 70%), linear-gradient(160deg, var(--purple-800), var(--purple-900)); background-attachment: fixed; }
 button, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
-:focus-visible { outline: 3px solid #ffd23f; outline-offset: 1px; }
+:focus-visible { outline: 2px solid var(--orange-light); outline-offset: 2px; }
+.paint { position: absolute; width: 0; height: 0; }
 
-/* Top bar: logo, tabs and the players */
-header { position: relative; display: flex; align-items: stretch; height: 92px; color: white; overflow: hidden; border-bottom: 4px solid white; background: var(--teal); }
-header .waves { position: absolute; inset: 0; width: 100%; height: 100%; }
-header .brand { position: relative; flex: none; width: 236px; background: var(--navy) url("assets/pro-kabaddi-logo.webp") 42% 50% / 178px auto no-repeat; clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
-header .middle { position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 9px 0 0 8px; }
-header h1 { font-family: var(--title-font); font-size: 23px; line-height: 1.1; margin: 0; font-weight: 700; white-space: nowrap; text-shadow: 0 2px 0 rgba(10,50,60,.45); }
-header h1 span { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; font-weight: 600; margin-left: 10px; text-shadow: none; }
-nav { display: flex; gap: 6px; }
-nav button { display: flex; align-items: center; gap: 7px; background: var(--main-dark); border: 0; border-radius: 8px 8px 0 0; color: white; padding: 0 18px; font-size: 14.5px; font-weight: 600; white-space: nowrap; height: 40px; }
-nav button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-nav button:hover { background: var(--main); }
-nav button[aria-selected=true] { background: white; color: var(--main); }
-nav button[aria-selected=true] svg { color: var(--orange); }
-header .art { position: relative; flex: none; width: 208px; margin-left: -22px; background-size: cover; clip-path: polygon(26px 0, 100% 0, calc(100% - 26px) 100%, 0 100%); }
-header .art.raid { background-image: url("assets/art-raid.webp"); background-position: 50% 60%; }
-header .art.tackle { background-image: url("assets/art-tackle.webp"); background-position: 60% 60%; margin-right: 0; clip-path: polygon(26px 0, 100% 0, 100% 100%, 0 100%); }
-
-/* Slicers: the purple mat */
-#layout { display: grid; grid-template-columns: 220px 1fr; min-height: 0; }
-aside { position: relative; isolation: isolate; color: white; padding: 10px 12px; overflow-y: auto; border-right: 4px solid white;
-  background: linear-gradient(165deg, #7d3aa3, var(--main) 45%, var(--main-dark)); }
-aside::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: 100%; background: var(--team-logo) 50% 50% / 190px auto no-repeat; opacity: .3; }
-aside h2 { font-family: var(--title-font); font-size: 17px; line-height: 1; margin: 0; }
+/* ---------- Left panel: logo and slicers ---------- */
+aside { position: relative; isolation: isolate; display: flex; flex-direction: column; padding: 8px 14px 10px; overflow: hidden auto; border-right: 1px solid var(--line);
+  background: repeating-linear-gradient(135deg, transparent 0 9px, rgba(219, 180, 224, .025) 9px 18px), linear-gradient(180deg, var(--purple-700), var(--purple-800)); }
+.brand { display: block; width: 142px; height: 65px; margin: 0 auto 4px; flex: none; }
 .slicer { border: 0; padding: 0; margin: 0 0 7px; min-width: 0; }
-.slicer legend, .slicer label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 3px; padding: 0; }
-.slicer select { width: 100%; height: 28px; border: 0; border-radius: 6px; background: var(--paper); color: var(--ink); }
-.slicer.off { opacity: .5; }
+.slicer legend, .slicer label { display: block; font-size: 11.5px; color: var(--lilac); margin-bottom: 3px; padding: 0; }
+.slicer select { width: 100%; height: 28px; border: 1px solid var(--purple-400); border-radius: 8px; background: var(--purple-600); color: var(--white); padding: 0 5px; transition: border-color .2s; }
+.slicer select:hover { border-color: var(--orange); }
+.slicer option { background: var(--purple-700); color: var(--white); }
+.slicer.off { opacity: .45; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-#season-buttons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
-#season-buttons button { border: 0; background: var(--paper); color: var(--ink); border-radius: 6px; height: 26px; padding: 0; font-weight: 600; }
-#season-buttons button:hover { background: var(--orange-light); }
-#season-buttons button[aria-pressed=true] { background: var(--orange); color: #1d0f2b; font-weight: 700; }
-#team-buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 5px; }
-#team-buttons button { border: 2px solid transparent; background: var(--paper); border-radius: 6px; height: 33px; padding: 1px; min-width: 0; }
+#season-buttons { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
+#season-buttons button { border: 0; background: var(--purple-600); border-radius: 8px; height: 26px; padding: 0; font-weight: 600; transition: background .2s, transform .2s; }
+#season-buttons button:hover { background: var(--purple-400); transform: translateY(-2px); }
+#season-buttons button[aria-pressed=true] { background: linear-gradient(135deg, var(--orange-light), var(--orange)); color: var(--purple-900); }
+#team-buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 6px; }
+#team-buttons button { border: 1px solid transparent; background: var(--purple-600); border-radius: 8px; height: 35px; padding: 2px; min-width: 0; transition: background .2s, transform .2s, opacity .2s; }
 #team-buttons img { width: 100%; height: 100%; object-fit: contain; display: block; }
-#team-buttons button:hover { border-color: var(--orange-light); }
-#team-buttons button[aria-pressed=true] { border-color: var(--orange); box-shadow: 0 0 0 2px var(--orange); }
-#team-buttons.chosen button[aria-pressed=false] img { opacity: .4; }
-#clear { width: 100%; height: 32px; border: 0; border-radius: 6px; background: var(--orange); color: #1d0f2b; font-weight: 700; }
-#clear:hover { background: #ff9142; }
-#active-filters { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 8px; }
-#active-filters button { border: 0; border-radius: 10px; background: var(--main-dark); color: white; font-size: 11px; padding: 3px 8px; text-align: left; }
-.hint { color: #efe3f7; font-size: 11.5px; line-height: 1.3; margin: 5px 0 0; }
+#team-buttons button:hover { background: var(--purple-400); transform: translateY(-2px) scale(1.06); opacity: 1; }
+#team-buttons button[aria-pressed=true] { border-color: var(--orange-light); background: var(--purple-400); box-shadow: 0 0 12px rgba(236, 110, 19, .75); }
+#team-buttons.chosen button[aria-pressed=false] { opacity: .45; }
+#clear { width: 100%; height: 32px; flex: none; margin-top: 2px; border: 0; border-radius: 9px; background: linear-gradient(135deg, var(--orange-light), var(--orange)); color: var(--purple-900); font-weight: 700; transition: filter .2s; }
+#clear:hover { filter: brightness(1.12); }
+#active-filters { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 6px; }
+#active-filters button { border: 1px solid var(--orange); border-radius: 10px; background: none; color: var(--orange-light); font-size: 11px; padding: 2px 8px; text-align: left; }
+.hint { color: var(--lilac-soft); font-size: 11.5px; line-height: 1.3; margin: 5px 0 0; }
 #slicer-toggle { display: none; }
 
-/* Page: the wall, the white line and the mat */
-main { position: relative; isolation: isolate; padding: 10px; display: grid; grid-template-rows: auto 1fr; gap: 10px; min-height: 0; min-width: 0;
-  background: linear-gradient(176deg, transparent 0 57.7%, white 57.8% 58.4%, transparent 58.5%), linear-gradient(176deg, #17a596 0, #1b9d6c 58%, #7d3aa3 58.1%, var(--main) 100%); }
+/* ---------- Top line: tabs ---------- */
+main { position: relative; padding: 11px 14px 13px; display: grid; grid-template-rows: auto auto 1fr; gap: 10px; min-height: 0; min-width: 0; }
+.top { display: flex; align-items: center; gap: 14px; }
+nav { display: flex; gap: 6px; }
+nav button { display: flex; align-items: center; gap: 7px; background: var(--purple-600); border: 0; border-radius: 10px; color: var(--lilac); padding: 0 16px; font-size: 13.5px; font-weight: 600; white-space: nowrap; height: 36px; transition: background .2s, color .2s; }
+nav button svg { width: 17px; height: 17px; }
+nav button:hover { background: var(--purple-500); color: var(--white); }
+nav button[aria-selected=true] { background: linear-gradient(135deg, var(--orange-light), var(--orange)); color: var(--purple-900); }
+.icon { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.author { margin-left: auto; color: var(--lilac); font-size: 12px; white-space: nowrap; }
+#motion { border: 1px solid var(--purple-400); background: none; color: var(--lilac); border-radius: 9px; font-size: 11.5px; height: 28px; padding: 0 10px; white-space: nowrap; }
+#motion:hover { border-color: var(--orange); color: var(--white); }
 
-/* Number cards */
-#cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
-.number { position: relative; isolation: isolate; overflow: hidden; background: var(--paper); border-radius: 9px; border-top: 5px solid var(--orange); padding: 4px 10px 5px; min-width: 0; text-align: center; box-shadow: 0 2px 5px rgba(30,10,50,.28); }
-.number:nth-child(3n+2) { border-top-color: var(--main); }
-.number:nth-child(3n) { border-top-color: var(--green); }
-.number::before { content: ""; position: absolute; z-index: -1; inset: 2px; background: var(--team-logo) 50% 50% / contain no-repeat; opacity: .17; }
-.number .name { font-size: 11.5px; font-weight: 700; color: var(--main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.number .value { font-family: var(--title-font); font-size: 27px; font-weight: 700; line-height: 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.number .value.long { font-size: 17px; }
-.number .note { font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.number .ornament { display: block; width: 92px; height: 7px; margin: 0 auto 1px; }
-.number.with-logo { display: grid; grid-template-columns: 50px 1fr; gap: 8px; align-items: center; text-align: left; }
-.number.with-logo img { width: 50px; height: 56px; object-fit: contain; }
-.number.with-logo .value { font-size: 16px; line-height: 17px; white-space: normal; min-height: 30px; display: flex; align-items: center; }
-.number.with-logo .words { min-width: 0; }
-.has-team .number.with-logo::before { display: none; }
+/* ---------- Picture of the page and the number cards ---------- */
+#front { display: grid; grid-template-columns: 41fr 59fr; gap: 10px; height: clamp(140px, 20vh, 230px); }
+#hero { position: relative; isolation: isolate; overflow: hidden; border-radius: 14px; background: var(--purple-600); border: 1px solid var(--line); }
+#hero .art { position: absolute; z-index: -3; inset: 0 0 0 33%; background-size: cover; -webkit-mask-image: linear-gradient(90deg, transparent, black 34%); mask-image: linear-gradient(90deg, transparent, black 34%); }
+#hero .lines { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; }
+#hero .words { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); width: 43%; }
+#hero h1 { font-family: var(--title-font); font-size: clamp(22px, 1.8vw, 34px); line-height: 1.08; font-weight: 700; margin: 0; text-shadow: 0 1px 10px var(--purple-700); }
+#hero h1 b { color: var(--orange-light); }
+#hero p { margin: 7px 0 0; font-size: 12px; color: var(--lilac); }
+#cards { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 10px; min-width: 0; }
+.number, .chart { background: linear-gradient(155deg, #520d5d, var(--purple-700) 70%); border: 1px solid var(--line); border-radius: 14px; }
+.number { position: relative; overflow: hidden; display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; padding: 2px 10px; min-width: 0; min-height: 65px; transition: transform .25s, border-color .25s; }
+.number:hover { transform: translateY(-3px); border-color: var(--orange); }
+.number .badge { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--orange-light), var(--orange-red)); color: var(--purple-900); }
+.number .badge svg { width: 20px; height: 20px; }
+.number img { width: 42px; height: 46px; object-fit: contain; }
+.number .words { min-width: 0; }
+.number .name { font-size: 11.5px; line-height: 15px; color: var(--lilac); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.number .value { font-family: var(--title-font); font-size: clamp(22px, 1.75vw, 32px); font-weight: 700; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.number .value.long { font-size: clamp(15px, 1.15vw, 22px); line-height: 1.5; }
+.number .note { font-size: 11px; line-height: 14px; color: var(--lilac-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-/* Chart cards */
-#charts { display: grid; gap: 10px; min-height: 0; grid-template-rows: 1fr 1fr; }
-#charts.overview { grid-template-columns: 1fr 1.1fr .95fr; grid-template-rows: 1fr 1.25fr; grid-template-areas: "a a c" "b d c"; }
-#charts.teams { grid-template-columns: .95fr 1.1fr .9fr; grid-template-areas: "a b b" "a c d"; grid-template-rows: 1.35fr 1fr; }
+/* ---------- Charts ---------- */
+#charts { position: relative; display: grid; gap: 10px; min-height: 0; grid-template-rows: 1fr 1fr; }
+#charts.overview { grid-template-columns: 1fr 1.1fr .95fr; grid-template-rows: 1fr 1.28fr; grid-template-areas: "a a c" "b d c"; }
+#charts.teams { grid-template-columns: .95fr 1.1fr .9fr; grid-template-areas: "a b b" "a c d"; grid-template-rows: 1.4fr 1fr; }
 #charts.players { grid-template-columns: 1.1fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
 #charts.wins { grid-template-columns: 1.05fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
-.chart { position: relative; isolation: isolate; overflow: hidden; background: var(--paper); border-radius: 9px; padding: 0 10px 7px; display: grid; grid-template-rows: auto auto 1fr; min-height: 0; min-width: 0; box-shadow: 0 2px 6px rgba(30,10,50,.3); }
-.chart::before { content: ""; position: absolute; z-index: -1; inset: 40px 12px 12px; background: var(--team-logo) 50% 50% / contain no-repeat; opacity: .13; }
-.chart .head { display: flex; gap: 8px; align-items: center; margin: 0 -10px; padding: 4px 8px 4px 10px; color: white; background: var(--main-dark) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='190' height='30' viewBox='0 0 190 30'><path d='M20 30C60 6 90 34 190 0V30Z' fill='%23139a90'/><path d='M70 30C110 14 130 34 190 12V30Z' fill='%231f8a45'/><path d='M5 26C60 30 90 2 185 5' fill='none' stroke='%23ee7623' stroke-width='1.6'/></svg>") right center / 96px 100% no-repeat; }
-.chart .head::before { content: ""; width: 11px; height: 11px; flex: none; border: 3px solid var(--orange); border-radius: 52% 48% 60% 40% / 42% 58% 42% 58%; background: #39b562; transform: rotate(18deg); }
-.chart h3 { font-size: 13.5px; margin: 0; flex: 1; font-weight: 600; line-height: 1.3; }
-.chart .head button { border: 0; background: var(--paper); border-radius: 10px; font-size: 11px; font-weight: 600; padding: 1px 9px; color: var(--main); }
-.chart .head button:hover { background: var(--orange-light); }
-.chart .sub { font-size: 11.5px; color: var(--ink-soft); min-height: 5px; padding: 3px 0; }
+/* The logo of the selected team lies over all charts, very transparent */
+#charts::after { content: ""; position: absolute; inset: 3%; pointer-events: none; background: var(--team-logo) 50% 50% / contain no-repeat; opacity: .17; }
+.chart { padding: 8px 12px 9px; display: grid; grid-template-rows: auto auto 1fr; min-height: 0; min-width: 0; transition: border-color .25s; }
+.chart:hover { border-color: var(--purple-400); }
+.chart .head { display: flex; gap: 8px; align-items: flex-start; }
+.chart h3 { position: relative; font-size: 13.5px; margin: 0; flex: 1; font-weight: 600; line-height: 1.35; }
+.chart .head button { border: 0; background: var(--purple-500); border-radius: 8px; font-size: 11px; padding: 2px 9px; color: var(--lilac); transition: background .2s; }
+.chart .head button:hover { background: var(--orange); color: var(--purple-900); }
+.chart .sub { font-size: 11.5px; color: var(--lilac-soft); min-height: 6px; padding-bottom: 3px; }
 .chart .body { min-height: 0; min-width: 0; overflow: hidden; position: relative; }
-.chart .body.scroll { overflow: auto; }
+.chart .body.scroll { overflow: auto; scrollbar-width: thin; scrollbar-color: var(--purple-400) transparent; }
 svg { display: block; }
-svg text { font-size: 11.5px; fill: var(--ink); font-family: "Segoe UI", Arial, sans-serif; }
-svg text.soft { fill: var(--ink-soft); }
+.chart svg text { font-size: 11.5px; fill: var(--ink); font-family: "Segoe UI", Arial, sans-serif; }
+.chart svg text.soft { fill: var(--ink-soft); }
 .click { cursor: pointer; }
-.click:hover { filter: brightness(.93); }
+.click:hover { filter: brightness(1.18); }
 table { border-collapse: collapse; width: 100%; font-size: 12px; }
-th { text-align: left; position: sticky; top: 0; background: var(--main-pale); color: var(--main); padding: 4px 6px; }
+th { text-align: left; position: sticky; top: 0; background: var(--purple-500); color: var(--white); padding: 4px 6px; }
 td { padding: 4px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 td:nth-child(2) { white-space: nowrap; }
-.answer { background: var(--main-pale); border-radius: 6px; padding: 7px 10px; margin-bottom: 8px; font-size: 12px; line-height: 1.42; }
+.answer { background: var(--purple-600); border-left: 3px solid var(--orange); border-radius: 8px; padding: 7px 10px; margin-bottom: 8px; font-size: 12px; line-height: 1.42; }
 .answer ul { margin: 3px 0 0; padding-left: 18px; }
-.legend { display: inline-flex; gap: 12px; flex-wrap: wrap; }
-.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
-.champions { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, 1fr); gap: 3px 6px; height: 100%; }
-.champions button { display: flex; align-items: center; gap: 5px; border: 0; background: color-mix(in srgb, var(--main-pale) 80%, transparent); border-radius: 6px; text-align: left; padding: 0 6px; min-width: 0; min-height: 20px; font-size: 11.5px; overflow: hidden; }
+.legend { display: inline-flex; gap: 12px; flex-wrap: wrap; color: var(--ink-soft); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+.champions { display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(5, 1fr); gap: 4px 6px; height: 100%; }
+.champions button { display: flex; align-items: center; gap: 6px; border: 1px solid transparent; background: var(--purple-600); border-radius: 8px; text-align: left; padding: 0 7px; min-width: 0; min-height: 20px; font-size: 11.5px; overflow: hidden; }
 .champions img { width: 24px; height: 100%; max-height: 34px; object-fit: contain; flex: none; }
 .champions span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.champions button.selected { background: var(--orange-light); font-weight: 600; }
-.champions button.dim { opacity: .4; }
-.champions b { width: 22px; flex: none; color: var(--main); }
-.squares { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; height: 100%; }
-.squares button { border: 0; border-radius: 6px; min-width: 0; padding: 4px; line-height: 1.25; font-size: 11.5px; }
-.squares strong { display: block; font-family: var(--title-font); font-size: 21px; font-weight: 700; }
+.champions button.selected { border-color: var(--orange); font-weight: 600; }
+.champions button.dim { opacity: .35; }
+.champions b { width: 22px; flex: none; color: var(--orange-light); }
+.squares { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; height: 100%; }
+.squares button { border: 0; border-radius: 9px; min-width: 0; padding: 4px; line-height: 1.25; font-size: 11.5px; }
+.squares strong { display: block; font-family: var(--title-font); font-size: 22px; font-weight: 700; }
 .squares button.dim { opacity: .35; }
 .empty { display: grid; place-items: center; height: 100%; color: var(--ink-soft); }
-#tooltip { position: fixed; pointer-events: none; background: var(--navy); color: white; border-left: 4px solid var(--orange); padding: 6px 10px; border-radius: 5px; font-size: 12px; line-height: 1.45; max-width: 270px; display: none; z-index: 10; white-space: pre-line; }
+#tooltip { position: fixed; pointer-events: none; background: var(--purple-900); color: var(--white); border: 1px solid var(--orange); padding: 7px 11px; border-radius: 9px; font-size: 12px; line-height: 1.45; max-width: 270px; display: none; z-index: 30; white-space: pre-line; box-shadow: 0 6px 18px rgba(0, 0, 0, .45); }
 
-/* Tall screens have room for a picture under the slicers */
+/* ---------- Animation: waves and speed lines, like in the drawings ---------- */
+.waves { position: absolute; z-index: -1; left: 0; bottom: 0; width: 200%; height: 190px; opacity: .5; animation: flow 26s linear infinite; }
+.waves.second { animation-duration: 17s; opacity: .55; }
+@keyframes flow { to { transform: translateX(-50%); } }
+.speed { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: .22 1.3; stroke-dashoffset: .22; animation: speed 5s ease-in-out infinite; }
+@keyframes speed { 60%, 100% { stroke-dashoffset: -1.08; } }
+#hero .art { animation: arrive .8s ease-out both, breathe 16s 1s ease-in-out infinite alternate; }
+@keyframes arrive { from { opacity: 0; translate: 60px 0; } }
+@keyframes breathe { to { scale: 1.05; } }
+#hero .words { animation: words .7s .15s ease-out both; }
+@keyframes words { from { opacity: 0; margin-left: -30px; } }
+
+/* A page change: three colour bands run across the page, like a raider */
+#sweep { position: fixed; z-index: 20; inset: 0 0 0 216px; overflow: hidden; pointer-events: none; }
+#sweep i { position: absolute; top: -10%; height: 120%; width: 13%; left: -40%; transform: skewX(-18deg); opacity: .9; animation: sweep .75s cubic-bezier(.5, 0, .3, 1) both; }
+#sweep i:nth-child(1) { background: var(--wave-teal); }
+#sweep i:nth-child(2) { background: var(--purple-400); animation-delay: .07s; }
+#sweep i:nth-child(3) { background: var(--orange); width: 4%; animation-delay: .14s; }
+@keyframes sweep { to { left: 140%; } }
+
+/* New charts grow into their place. "play" is only on while the charts are new */
+.play .number { animation: rise .45s ease-out both; }
+.play .chart { animation: rise .5s ease-out both; }
+.play > :nth-child(2) { animation-delay: .06s; } .play > :nth-child(3) { animation-delay: .12s; } .play > :nth-child(4) { animation-delay: .18s; }
+.play > :nth-child(5) { animation-delay: .24s; } .play > :nth-child(6) { animation-delay: .3s; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+.grow .bar { transform-box: fill-box; animation: bar .7s cubic-bezier(.2, .8, .3, 1) both; }
+.grow .bar.left { transform-origin: 100% 50%; }
+.grow .bar.right { transform-origin: 0 50%; }
+.grow .bar.up { transform-origin: 50% 100%; animation-name: column; }
+@keyframes bar { from { transform: scaleX(0); } }
+@keyframes column { from { transform: scaleY(0); } }
+.grow .path { stroke-dasharray: 1; animation: path 1.1s ease-out both; }
+@keyframes path { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.grow .pop { transform-box: fill-box; transform-origin: center; animation: pop .45s ease-out both; }
+.grow .area { animation: pop-in .9s .35s ease-out both; }
+@keyframes pop { from { opacity: 0; transform: scale(.3); } }
+@keyframes pop-in { from { opacity: 0; } }
+
+/* "Pause motion" button, and people who asked their computer for less motion */
+.still *, .still *::before, .still *::after { animation: none !important; transition: none !important; }
+.still #sweep { display: none; }
+
+/* ---------- Large screens ---------- */
 @media (min-height: 800px) and (min-width: 1001px) {
   #team-buttons button { height: 46px; }
-  aside { display: flex; flex-direction: column; }
-  aside::after { content: ""; margin: auto -12px -10px; flex: none; height: 108px; background: url("assets/art-raid.webp") 50% 100% / cover; -webkit-mask-image: linear-gradient(transparent, black 45%); mask-image: linear-gradient(transparent, black 45%); }
+  .slicer { margin-bottom: 11px; }
+  .brand { width: 172px; height: 79px; margin-bottom: 10px; }
+  .number { grid-template-columns: 48px 1fr; padding: 2px 16px; }
+  .number .badge { width: 46px; height: 46px; } .number img { width: 52px; height: 60px; }
 }
-@media (max-width: 1240px) and (min-width: 1001px) { header .art.tackle { display: none; } header .art.raid { clip-path: polygon(26px 0, 100% 0, 100% 100%, 0 100%); } }
 
-/* Small screens: the page scrolls and the cards are stacked */
+/* ---------- Small screens: the page scrolls and the cards are stacked ---------- */
+@media (max-width: 1240px) and (min-width: 1001px) { .author { display: none; } #motion { margin-left: auto; } .number { grid-template-columns: 32px 1fr; gap: 7px; padding: 2px 7px; } .number .badge { width: 32px; height: 32px; } .number img { width: 34px; } }
 @media (max-width: 1000px), (max-height: 540px) {
-  body { display: block; height: auto; }
+  body { height: auto; }
   main { display: block; }
-  #cards { margin-bottom: 10px; }
+  .top, #front { margin-bottom: 10px; }
   #charts, #charts.overview, #charts.teams, #charts.players, #charts.wins { display: flex; flex-direction: column; }
   .chart { height: 330px; }
   .chart.tall { height: 480px; }
   .chart:has(.answer) { height: auto; }
+  #charts::after { position: fixed; inset: 20% 5%; }
 }
 @media (max-width: 1000px) {
-  header { flex-wrap: wrap; height: auto; position: sticky; top: 0; z-index: 5; }
-  header .brand { width: 132px; height: 54px; background-size: 104px auto; clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
-  header .middle { display: contents; }
-  header h1 { position: relative; align-self: center; flex: 1; padding-left: 8px; font-size: 19px; }
-  header h1 span { display: block; margin: 2px 0 0; font-size: 11.5px; }
-  nav { position: relative; width: 100%; gap: 3px; padding: 4px 4px 0; }
-  nav button { flex: 1; justify-content: center; padding: 0 4px; font-size: 13px; gap: 5px; }
-  header .art { display: none; }
-  #layout { display: block; }
-  aside { border-right: 0; border-bottom: 4px solid white; }
-  #slicer-toggle { display: block; width: 100%; height: 38px; border: 0; background: var(--orange); color: #1d0f2b; border-radius: 6px; font-weight: 700; }
-  aside h2 { display: none; }
+  body { display: block; }
+  aside { display: block; z-index: 2; overflow: hidden; border-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+  .brand { width: 132px; height: 60px; }
+  #slicer-toggle { display: block; width: 100%; height: 40px; border: 1px solid var(--orange); background: var(--purple-600); color: var(--orange-light); border-radius: 10px; font-weight: 700; }
+  #active-filters { margin: 8px 0 0; }
   #slicers { display: none; margin-top: 10px; }
   aside.open #slicers { display: block; }
   #season-buttons button, .slicer select { height: 38px; }
   #team-buttons { grid-template-columns: repeat(6, 1fr); }
   #team-buttons button { height: 48px; }
-  main::before { content: ""; display: block; height: clamp(118px, 32vw, 270px); margin-bottom: 10px; border-radius: 9px; background: url("assets/art-tackle.webp") 50% 62% / cover; }
-  #cards { grid-template-columns: repeat(3, 1fr); }
+  .top { position: sticky; top: 0; z-index: 8; margin: 0 -14px 10px; padding: 8px 14px; background: var(--purple-800); }
+  .author { display: none; }
+  nav { flex: 1; }
+  nav button { flex: 1; justify-content: center; padding: 0 6px; }
+  #motion { display: none; }
+  #front { display: block; height: auto; }
+  #hero { height: clamp(150px, 34vw, 300px); margin-bottom: 10px; }
+  #hero h1 { font-size: clamp(21px, 4.6vw, 38px); }
+  #cards { grid-auto-rows: 72px; }
+  #sweep { left: 0; }
 }
 @media (max-width: 560px) {
-  #cards { grid-template-columns: 1fr 1fr; gap: 8px; }
-  #team-buttons { grid-template-columns: repeat(4, 1fr); }
+  main { padding: 0 10px 12px; }
+  .top { margin: 0 -10px 10px; padding: 8px 10px; }
+  nav { gap: 4px; }
+  nav button { font-size: 12.5px; padding: 0 2px; }
   nav button svg { display: none; }
+  #cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .number { grid-template-columns: 32px 1fr; gap: 7px; padding: 2px 8px; }
+  .number .badge { width: 32px; height: 32px; } .number img { width: 34px; }
+  .number .value.long { font-size: 12px; line-height: 20px; }
+  #team-buttons { grid-template-columns: repeat(4, 1fr); }
 }
 </style>
 </head>
 <body>
-<header>
-  <svg class="waves" viewBox="0 0 1000 92" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M150 92C300 20 420 100 560 40S820 10 1000 60V92Z" fill="#1f8a45"/>
-    <path d="M380 0C450 60 540 10 620 34S760 50 820 0Z" fill="#4a3296"/>
-    <path d="M160 30C330 90 470 0 690 62S900 20 1000 24" fill="none" stroke="#ffd23f" stroke-width="1.5"/>
-  </svg>
-  <div class="brand" role="img" aria-label="Pro Kabaddi"></div>
-  <div class="middle">
-    <h1>League Dashboard <span>Seasons 1 to 10 | By Nabamit Dutta</span></h1>
-    <nav role="tablist" id="tabs"></nav>
-  </div>
-  <div class="art raid" role="img" aria-label="Drawing of a raider and two defenders"></div>
-  <div class="art tackle" role="img" aria-label="Drawing of defenders stopping a raider"></div>
-</header>
-<div id="layout">
-  <aside id="panel">
-    <button id="slicer-toggle" aria-expanded="false">Show filters</button>
-    <h2>Filters</h2>
-    <div id="active-filters"></div>
+<!-- Colours for the bars and the area under the line -->
+<svg class="paint" aria-hidden="true"><defs>
+  <linearGradient id="bar-fill"><stop offset="0" stop-color="#e94837"/><stop offset="1" stop-color="#f98a24"/></linearGradient>
+  <linearGradient id="column-fill" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e94837"/><stop offset="1" stop-color="#f98a24"/></linearGradient>
+  <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ec6e13" stop-opacity=".5"/><stop offset="1" stop-color="#ec6e13" stop-opacity=".04"/></linearGradient>
+</defs></svg>
+<aside id="panel">
+  <svg class="waves" viewBox="0 0 1600 190" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90C120 20 260 30 400 90S680 160 800 90S1060 30 1200 90S1480 160 1600 90V190H0Z" fill="#63096f"/></svg>
+  <svg class="waves second" viewBox="0 0 1600 190" preserveAspectRatio="none" aria-hidden="true"><g transform="translate(0 45)"><path d="M0 90C120 20 260 30 400 90S680 160 800 90S1060 30 1200 90S1480 160 1600 90V190H0Z" fill="#80198a"/></g></svg>
+  <img class="brand" src="assets/pro-kabaddi-logo.webp" alt="Pro Kabaddi">
+  <button id="slicer-toggle" aria-expanded="false">Show filters</button>
+  <div id="active-filters"></div>
     <div id="slicers">
       <fieldset class="slicer"><legend>Season</legend><div id="season-buttons"></div></fieldset>
       <div class="slicer"><label for="team">Team</label><select id="team"></select><div id="team-buttons"></div></div>
@@ -211,12 +266,20 @@ td:nth-child(2) { white-space: nowrap; }
       <p class="hint" id="page-note"></p>
       <p class="hint">Click a chart to filter the others.</p>
     </div>
-  </aside>
-  <main>
+</aside>
+<main>
+  <div class="top">
+    <nav role="tablist" id="tabs"></nav>
+    <span class="author">By Nabamit Dutta</span>
+    <button id="motion">Pause motion</button>
+  </div>
+  <div id="front">
+    <section id="hero" aria-label="Page title"></section>
     <section id="cards" aria-label="Main numbers"></section>
-    <section id="charts" aria-label="Charts"></section>
-  </main>
-</div>
+  </div>
+  <section id="charts" aria-label="Charts"></section>
+</main>
+<div id="sweep" aria-hidden="true"></div>
 <div id="tooltip" role="status"></div>
 
 <script src="dashboard_data.js"></script>
@@ -225,11 +288,16 @@ td:nth-child(2) { white-space: nowrap; }
 
 /* ---------- 1. Pages, measures and filters ---------- */
 
+/* Every page has its own title and its own drawing */
 const PAGES = [
-  { key: "overview", name: "Overview", icon: "M3 5h18v14H3zM12 5v14M3 12h18" },
-  { key: "teams", name: "Teams", icon: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" },
-  { key: "players", name: "Players", icon: "M12 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6M5 21c0-5 3-8 7-8s7 3 7 8" },
-  { key: "wins", name: "What wins", icon: "M7 4h10v6a5 5 0 0 1-10 0zM7 6H4c0 3 1 5 3 5M17 6h3c0 3-1 5-3 5M12 15v5M8 20h8" },
+  { key: "overview", name: "Overview", title: "Ten seasons of <b>kabaddi</b>", picture: "art-raid", position: "50% 62%",
+    icon: "M3 5h18v14H3zM12 5v14M3 12h18" },
+  { key: "teams", name: "Teams", title: "Twelve teams, one <b>trophy</b>", picture: "art-tackle", position: "50% 45%",
+    icon: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z" },
+  { key: "players", name: "Players", title: "The stars of the <b>mat</b>", picture: "art-players", position: "50% 30%",
+    icon: "M12 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6M5 21c0-5 3-8 7-8s7 3 7 8" },
+  { key: "wins", name: "What wins", title: "What wins a <b>match?</b>", picture: "art-hold", position: "60% 60%",
+    icon: "M7 4h10v6a5 5 0 0 1-10 0zM7 6H4c0 3 1 5 3 5M17 6h3c0 3-1 5-3 5M12 15v5M8 20h8" },
 ];
 
 /* The logo file of each team */
@@ -241,15 +309,38 @@ const LOGOS = {
 };
 function logoFile(team) { return "assets/logos/" + LOGOS[team] + ".webp"; }
 function svgLogo(team, x, y, size) {
-  return '<image href="' + logoFile(team) + '" x="' + x + '" y="' + y + '" width="' + size + '" height="' + size + '"/>';
+  return '<image href="' + logoFile(team) + '" x="' + x + '" y="' + y + '" width="' + size + '" height="' + size + '" class="pop"/>';
 }
+
+/* The small icons of the number cards. A card with a team shows the team logo */
+const ICONS = {
+  calendar: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4",
+  points: "M4 20V10M10 20V4M16 20v-8M21 20H3",
+  distance: "M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4",
+  clock: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v5l3 3",
+  equal: "M5 9h14M5 15h14",
+  home: "M3 11l9-7 9 7M6 9v11h12V9",
+  shield: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z",
+  trophy: "M7 4h10v6a5 5 0 0 1-10 0zM7 6H4c0 3 1 5 3 5M17 6h3c0 3-1 5-3 5M12 15v5M8 20h8",
+  people: "M9 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6M3 20c0-4 2-7 6-7s6 3 6 7M16 6a3 3 0 0 1 0 5M18 14c2 1 3 3 3 6",
+  star: "M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.200L12 17l-5.6 3.1 1.2-6.200L3 9.6l6.300-.8z",
+  run: "M4 12h13M12 6l6 6-6 6M3 7h4M3 17h4",
+};
+const CARD_ICONS = {
+  "Matches": "calendar", "Average points": "points", "Middle winning margin": "distance", "Close games": "clock", "Ties": "equal", "Home win rate": "home",
+  "Teams": "shield", "Different champions": "trophy", "Win %": "points", "Wins": "star", "Points scored": "run", "Points conceded": "shield", "Titles": "trophy",
+  "Players": "people", "Total points": "points", "Raid points": "run", "Tackle points": "shield", "Star share": "people",
+  "Team-seasons": "calendar", "Tackle success and win %": "shield", "Raid success and win %": "run",
+  "Strong at both": "trophy", "Only strong at tackling": "shield", "Only strong at raiding": "run",
+};
+function icon(path) { return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="' + path + '"/></svg>'; }
 
 const SEASONS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const STAGES = ["League", "Playoffs", "Super Playoffs", "Semi Final", "Final"];
 const ROLES = ["Raider", "Defender", "All Rounder", "Unknown"];
 const MARGIN_GROUPS = ["Tie", "1 to 3", "4 to 7", "8 to 14", "15 or more"];
-const GROUP_COLORS = { Defence: "var(--main)", Attack: "var(--orange)", Result: "var(--grey)" };
-const GROUP_COLORS_LIGHT = { Defence: "var(--main-light)", Attack: "var(--orange-light)", Result: "var(--grey-light)" };
+const GROUP_COLORS = { Defence: "var(--orange)", Attack: "var(--orchid)", Result: "var(--grey)" };
+const GROUP_COLORS_LIGHT = { Defence: "var(--orange-dim)", Attack: "var(--orchid-dim)", Result: "var(--grey-dim)" };
 
 const MEASURES = {
   overview: [
@@ -500,14 +591,14 @@ function horizontalBars(rows, width, height) {
     const length = Math.max(Math.abs(value) * scale, 1);
     const x = value < 0 ? zero - length : zero;
     const strong = !someSelected || row.selected;
-    const fill = strong ? (row.color || "var(--main)") : (row.lightColor || "var(--main-light)");
+    const fill = strong ? (row.color || "url(#bar-fill)") : (row.lightColor || "var(--orange-dim)");
     const maxLetters = Math.floor(labelWidth / 6.1);
     const label = row.label.length > maxLetters ? row.label.slice(0, maxLetters - 1) + "…" : row.label;
     svg += "<g" + interactive(row.tip, row.action) + ">"
       + '<rect x="0" y="' + (middle - rowHeight / 2) + '" width="' + width + '" height="' + rowHeight + '" fill="transparent"/>'
       + '<text x="' + (labelWidth - 6) + '" y="' + (middle + 4) + '" text-anchor="end"' + (row.selected ? ' font-weight="600"' : "") + ">" + safe(label) + "</text>"
       + (logoSize ? svgLogo(row.label, labelWidth - 2, middle - logoSize / 2, logoSize) : "")
-      + '<rect x="' + x + '" y="' + (middle - barHeight / 2) + '" width="' + length + '" height="' + barHeight + '" rx="2" fill="' + fill + '"/>'
+      + '<rect x="' + x + '" y="' + (middle - barHeight / 2) + '" width="' + length + '" height="' + barHeight + '" rx="4" class="bar ' + (value < 0 ? "left" : "right") + '" style="animation-delay:' + index * 30 + 'ms" fill="' + fill + '"/>'
       + '<text x="' + (value < 0 ? x - 5 : x + length + 5) + '" y="' + (middle + 4) + '"' + (value < 0 ? ' text-anchor="end"' : "") + ">" + row.text + "</text></g>";
   });
   svg += '<line x1="' + zero + '" x2="' + zero + '" y1="0" y2="' + rowHeight * rows.length + '" stroke="var(--grey)"/>';
@@ -525,9 +616,9 @@ function columns(rows, width, height) {
   rows.forEach(function (row, index) {
     const middle = step * (index + 0.5);
     const barHeight = (row.value || 0) / highest * (bottom - top);
-    const fill = !someSelected || row.selected ? "var(--main)" : "var(--main-light)";
+    const fill = !someSelected || row.selected ? "url(#column-fill)" : "var(--orange-dim)";
     svg += "<g" + interactive(row.tip, row.action) + '><rect x="' + step * index + '" y="0" width="' + step + '" height="' + height + '" fill="transparent"/>'
-      + '<rect x="' + (middle - barWidth / 2) + '" y="' + (bottom - barHeight) + '" width="' + barWidth + '" height="' + barHeight + '" rx="2" fill="' + fill + '"/>'
+      + '<rect x="' + (middle - barWidth / 2) + '" y="' + (bottom - barHeight) + '" width="' + barWidth + '" height="' + barHeight + '" rx="4" class="bar up" style="animation-delay:' + index * 40 + 'ms" fill="' + fill + '"/>'
       + '<text x="' + middle + '" y="' + (bottom - barHeight - 5) + '" text-anchor="middle">' + row.text + "</text>"
       + '<text class="soft" x="' + middle + '" y="' + (height - 5) + '" text-anchor="middle">' + safe(row.label) + "</text></g>";
   });
@@ -556,14 +647,19 @@ function line(rows, width, height) {
     path += (penDown ? "L" : "M") + getX(index) + " " + getY(row.value);
     penDown = true;
   });
-  svg += '<path d="' + path + '" fill="none" stroke="var(--main)" stroke-width="2.5" stroke-linejoin="round"/>';
+  /* The light area under the line: one closed shape for each unbroken part */
+  for (const part of path.split("M").slice(1)) {
+    const xs = part.split("L").map(function (point) { return point.split(" ")[0]; });
+    svg += '<path class="area" d="M' + part + "L" + xs[xs.length - 1] + " " + bottom + "L" + xs[0] + " " + bottom + 'Z" fill="url(#area-fill)"/>';
+  }
+  svg += '<path class="path" pathLength="1" d="' + path + '" fill="none" stroke="var(--orange)" stroke-width="3" stroke-linejoin="round"/>';
   rows.forEach(function (row, index) {
     const x = getX(index);
     svg += "<g" + interactive(row.tip, row.action) + '><rect x="' + (x - step / 2) + '" y="0" width="' + step + '" height="' + height + '" fill="transparent"/>'
       + '<text class="soft" x="' + x + '" y="' + (bottom + 15) + '" text-anchor="middle"' + (row.selected ? ' font-weight="600"' : "") + ">" + row.label + "</text>";
     if (row.value !== null) {
-      const fill = !someSelected || row.selected ? "var(--main)" : "var(--main-light)";
-      svg += '<circle cx="' + x + '" cy="' + getY(row.value) + '" r="5" fill="' + fill + '" stroke="white" stroke-width="1.5"/>'
+      const fill = !someSelected || row.selected ? "var(--orange-light)" : "var(--orange-dim)";
+      svg += '<circle cx="' + x + '" cy="' + getY(row.value) + '" r="5" class="pop" style="animation-delay:' + index * 90 + 'ms" fill="' + fill + '" stroke="var(--purple-700)" stroke-width="2"/>'
         + '<text x="' + x + '" y="' + (getY(row.value) - 10) + '" text-anchor="middle">' + row.text + "</text>";
     }
     svg += "</g>";
@@ -615,7 +711,7 @@ function scatter(rows, width, height, options) {
       continue;
     }
     svg += "<g" + interactive(row.tip, row.action) + '><circle cx="' + getX(row.x) + '" cy="' + getY(row.y) + '" r="11" fill="transparent"/>'
-      + '<circle cx="' + getX(row.x) + '" cy="' + getY(row.y) + '" r="5" fill="' + (strong ? options.color : options.lightColor) + '" fill-opacity="' + (strong ? 0.8 : 1) + '" stroke="white"/></g>';
+      + '<circle cx="' + getX(row.x) + '" cy="' + getY(row.y) + '" r="5" fill="' + (strong ? options.color : options.lightColor) + '" fill-opacity="' + (strong ? 0.8 : 1) + '" stroke="var(--purple-700)" class="pop"/></g>';
     if (row.label) {
       const nearRight = getX(row.x) > width - 90;
       svg += '<text pointer-events="none" x="' + (getX(row.x) + (nearRight ? -8 : 8)) + '" y="' + (getY(row.y) + 4) + '"' + (nearRight ? ' text-anchor="end"' : "") + ">" + safe(row.label) + "</text>";
@@ -624,11 +720,14 @@ function scatter(rows, width, height, options) {
   return svg + "</svg>";
 }
 
+/* Low values are dark, high values are bright orange. share goes from 0 to 1 */
+function heatColor(share) { return "color-mix(in oklch, #ffa634 " + Math.round(share * 100) + "%, #6b1238)"; }
+
 /* cells: Map "team|season" -> {value, text, tip} */
 function heatmap(teams, cells, width, height) {
   const nameWidth = Math.min(132, width * 0.3), headHeight = 16;
   const cellHeight = Math.min((height - headHeight) / teams.length, 40);
-  const logoSize = cellHeight >= 14 ? Math.min(cellHeight - 1, 30) : 0;
+  const logoSize = cellHeight >= 12 ? Math.min(cellHeight, 30) : 0;
   const labelWidth = nameWidth + logoSize + 4;
   const cellWidth = (width - labelWidth) / SEASONS.length;
   const values = Array.from(cells.values()).map(function (cell) { return cell.value; });
@@ -649,9 +748,9 @@ function heatmap(teams, cells, width, height) {
       if (!cell) return;
       const share = highest > lowest ? (cell.value - lowest) / (highest - lowest) : 0.5;
       const selected = seasonFits(season, []) && (!filters.team || filters.team === team);
-      const color = "color-mix(in srgb, #4f1b72 " + Math.round(share * 100) + "%, #f1e6f7)";
-      svg += "<g" + interactive(cell.tip, function () { toggleTeamAndSeason(team, season); }) + (selected ? "" : ' opacity=".45"') + '><rect x="' + (labelWidth + cellWidth * i + 1) + '" y="' + (y + 1) + '" width="' + (cellWidth - 2) + '" height="' + (cellHeight - 2) + '" rx="2" fill="' + color + '"/>'
-        + '<text x="' + (labelWidth + cellWidth * (i + 0.5)) + '" y="' + (y + cellHeight / 2 + 4) + '" text-anchor="middle" style="fill:' + (share > 0.45 && selected ? "white" : "var(--ink)") + '">' + cell.text + "</text></g>";
+      const color = heatColor(share);
+      svg += "<g" + interactive(cell.tip, function () { toggleTeamAndSeason(team, season); }) + (selected ? "" : ' opacity=".3"') + '><rect x="' + (labelWidth + cellWidth * i + 1) + '" y="' + (y + 1) + '" width="' + (cellWidth - 2) + '" height="' + (cellHeight - 2) + '" rx="4" class="pop" style="animation-delay:' + i * 40 + 'ms" fill="' + color + '"/>'
+        + '<text x="' + (labelWidth + cellWidth * (i + 0.5)) + '" y="' + (y + cellHeight / 2 + 4) + '" text-anchor="middle" style="fill:' + (share > 0.5 && selected ? "var(--purple-900)" : "var(--white)") + '">' + cell.text + "</text></g>";
     });
   });
   return svg + "</svg>";
@@ -812,7 +911,7 @@ function teamsPage() {
   return { cards: cards, charts: [
     { id: "teambars", area: "a", tall: true, title: measure.label + " by team", draw: function (w, h) { return horizontalBars(bars, w, h); },
       table: [["Team", measure.label, "Matches"], bars.map(function (r) { return [r.label, r.value, r.count]; })] },
-    { id: "heat", area: "b", tall: true, title: measure.label + " by team and season", sub: "Darker = higher. Empty = no match", draw: function (w, h) { return heatmap(bars.map(function (r) { return r.label; }), cells, w, h); },
+    { id: "heat", area: "b", tall: true, title: measure.label + " by team and season", sub: "Brighter = higher. Empty = no match", draw: function (w, h) { return heatmap(bars.map(function (r) { return r.label; }), cells, w, h); },
       table: [["Team"].concat(SEASONS.map(function (s) { return "S" + s; })), heatTable] },
     { id: "attack", area: "c", title: "Attack and defence of each team", sub: "Bottom right is best: scores more, concedes less", draw: function (w, h) {
         return scatter(dots, w, h, { xLabel: "Points scored per match", yLabel: "Conceded", logos: true }); },
@@ -940,7 +1039,7 @@ function winsPage() {
       const share = value === null ? 0 : Math.max(0, Math.min(1, (value - 25) / 35));
       const dim = filters.skillGroup && filters.skillGroup !== name;
       html += "<button" + interactive(name + "\nAverage win %: " + show(value, 1, "%") + "\n" + groupCount(name), function () { toggleFilter("skillGroup", name); }).replace('class="click"', 'class="click' + (dim ? " dim" : "") + '"')
-        + ' style="background:color-mix(in srgb, #5d2480 ' + Math.round(share * 100) + '%, #f1e6f7);color:' + (share > 0.45 ? "white" : "var(--ink)") + '"><strong>' + show(value, 1, "%") + "</strong>" + name + "</button>";
+        + ' style="background:' + heatColor(share) + ";color:" + (share > 0.5 ? "var(--purple-900)" : "var(--white)") + '"><strong>' + show(value, 1, "%") + "</strong>" + name + "</button>";
     }
     return html + "</div>";
   };
@@ -948,11 +1047,11 @@ function winsPage() {
   const testTable = function () { return ANSWER + makeTable(["Question", "p-value", "Effect", "Answer"], testRows); };
 
   return { cards: cards, charts: [
-    { id: "links", area: "a", tall: true, title: "Which measures go together with winning?", subHtml: '<span class="legend"><span><i style="background:var(--main)"></i>Defence</span><span><i style="background:var(--orange)"></i>Attack</span><span><i style="background:var(--grey)"></i>Result</span></span><br>Correlation with season win %, from -1 to 1', draw: function (w, h) { return horizontalBars(links, w, h); },
+    { id: "links", area: "a", tall: true, title: "Which measures go together with winning?", subHtml: '<span class="legend"><span><i style="background:var(--orange)"></i>Defence</span><span><i style="background:var(--orchid)"></i>Attack</span><span><i style="background:var(--grey)"></i>Result</span></span><br>Correlation with season win %, from -1 to 1', draw: function (w, h) { return horizontalBars(links, w, h); },
       table: [["Measure", "Type", "r", "Team-seasons"], links.map(function (r) { return [r.label, r.group, r.value, r.count]; })] },
     { id: "dots", area: "b", title: measure.label + " and win %", sub: "All teams: r = " + show(dotLink, 2) + ", " + plural(dots.length, "team-season"), draw: function (w, h) {
         return scatter(dots, w, h, { xLabel: measure.label, yLabel: "Win %", trend: true,
-          color: measure.group === "Result" ? "#77717f" : GROUP_COLORS[measure.group], lightColor: GROUP_COLORS_LIGHT[measure.group] }); },
+          color: measure.group === "Result" ? "var(--grey)" : GROUP_COLORS[measure.group], lightColor: GROUP_COLORS_LIGHT[measure.group] }); },
       table: [["Team", "Season", measure.label, "Win %"], dots.map(function (d) { return [d.row.team, d.row.season, d.x, d.y]; })] },
     { id: "squares", area: "c", title: "Average win % by strength", sub: "Strong = at or above the average of the season", draw: squares,
       table: [["Group", "Win %", "Team-seasons"], Array.from(groups.keys(), function (name) { return [name, groupAverage(name), groups.get(name).length]; })] },
@@ -982,7 +1081,7 @@ function fillSelect(id, options, firstText, value) {
 }
 function drawSlicers() {
   byId("tabs").innerHTML = PAGES.map(function (item) {
-    return '<button role="tab" data-page="' + item.key + '" aria-selected="' + (item.key === page) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + item.icon + '"/></svg>' + item.name + "</button>";
+    return '<button role="tab" data-page="' + item.key + '" aria-selected="' + (item.key === page) + '">' + icon(item.icon) + item.name + "</button>";
   }).join("");
   byId("season-buttons").innerHTML = SEASONS.map(function (season) {
     return '<button data-season="' + season + '" aria-pressed="' + filters.seasons.includes(season) + '" aria-label="Season ' + season + '">' + season + "</button>";
@@ -992,8 +1091,7 @@ function drawSlicers() {
   byId("team-buttons").innerHTML = PKL_DATA.teams.map(function (team) {
     return '<button data-team="' + team + '" data-tip="' + team + '" aria-label="' + team + '" aria-pressed="' + (filters.team === team) + '"><img src="' + logoFile(team) + '" alt=""></button>';
   }).join("");
-  /* The logo of the selected team goes behind the slicers, cards and charts (see --team-logo in the styles) */
-  document.body.classList.toggle("has-team", filters.team !== "");
+  /* The logo of the selected team lies over the charts, very transparent (see --team-logo in the styles) */
   document.documentElement.style.setProperty("--team-logo", filters.team ? 'url("' + logoFile(filters.team) + '")' : "none");
   fillSelect("stage", STAGES, "All stages", filters.stage);
   fillSelect("city", PKL_DATA.cities, "All cities", filters.city);
@@ -1035,26 +1133,74 @@ function drawCharts() {
     body.innerHTML = asTable ? makeTable(chart.table[0], chart.table[1]) : chart.draw(body.clientWidth, body.clientHeight);
   }
 }
-/* The small drawing under the number of a card */
-const ORNAMENT = '<svg class="ornament" viewBox="0 0 92 7" aria-hidden="true"><path d="M2 4C16 0 24 7 38 3.5M90 3C76 7 68 0 54 3.5" fill="none" stroke="var(--orange)" stroke-width="1.6" stroke-linecap="round"/><circle cx="46" cy="3.5" r="2.6" fill="var(--green)"/></svg>';
+/* The title and the drawing of the page. Every drawing is used on one page only */
+function drawHero() {
+  const item = PAGES.find(function (entry) { return entry.key === page; });
+  byId("hero").innerHTML = '<div class="art" role="img" aria-label="Drawing of kabaddi players" style="background-image:url(assets/' + item.picture + ".webp);background-position:" + item.position + '"></div>'
+    + '<svg class="lines" viewBox="0 0 460 140" preserveAspectRatio="none" aria-hidden="true">'
+    + '<path class="speed" pathLength="1" stroke="var(--wave-yellow)" d="M-20 118C90 60 170 150 280 84S400 40 490 62"/>'
+    + '<path class="speed" pathLength="1" stroke="var(--orange)" style="animation-delay:1.6s" d="M-20 20C80 60 190 -10 300 34S420 90 490 30"/>'
+    + '<path class="speed" pathLength="1" stroke="var(--wave-teal)" style="animation-delay:3s" d="M-20 134C120 128 200 96 320 122S430 110 490 120"/></svg>'
+    + '<div class="words"><h1>' + item.title + "</h1><p>Pro Kabaddi League<br>Seasons 1 to 10</p></div>";
+}
+/* Three colour bands run over the page when a new page opens */
+function playSweep() {
+  byId("sweep").innerHTML = "<i></i><i></i><i></i>";
+  setTimeout(function () { byId("sweep").innerHTML = ""; }, 1000);
+}
+/* The numbers on the cards count up to their value. The right text is there from the start, so nothing is lost if the browser stops the animation */
+let countRun = 0;
+function countUp() {
+  if (document.body.classList.contains("still")) return;
+  countRun++;
+  const thisRun = countRun, start = performance.now();
+  const items = Array.from(document.querySelectorAll("#cards .value")).filter(function (box) { return /^[\d,.]+%?$/.test(box.textContent); }).map(function (box) {
+    const text = box.textContent;
+    return { box: box, text: text, end: Number(text.replace(/[,%]/g, "")), digits: (text.split(".")[1] || "").replace("%", "").length, unit: text.endsWith("%") ? "%" : "" };
+  });
+  function step(now) {
+    if (thisRun !== countRun) return;
+    const share = Math.max(0, Math.min(1, (now - start) / 650));
+    for (const item of items) item.box.textContent = share === 1 ? item.text : show(item.end * (1 - (1 - share) ** 3), item.digits, item.unit);
+    if (share < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+let playTimer = null;
+/* newPage is true when another page opens. Then everything moves in. After a filter only the bars grow again */
+function playCharts(newPage) {
+  for (const id of ["cards", "charts"]) byId(id).classList.toggle("play", newPage);
+  byId("charts").classList.add("grow");
+  clearTimeout(playTimer);
+  playTimer = setTimeout(function () {
+    byId("cards").classList.remove("play");
+    byId("charts").classList.remove("play", "grow");
+  }, 1600);
+}
 
+let shownPage = "";
 function drawPage() {
   hideTooltip();
   drawSlicers();
   pageContent = PAGE_BUILDERS[page]();
   byId("cards").innerHTML = pageContent.cards.map(function (card) {
     const long = card.value.length > 9 ? " long" : "";
-    const logo = card.team ? '<img src="' + logoFile(card.team) + '" alt="">' : "";
-    return '<div class="number' + (logo ? " with-logo" : "") + '" data-tip="' + safe(card.name + "\n" + card.value + "\n" + card.note) + '">' + logo
-      + '<div class="words"><div class="name">' + safe(card.name) + '</div><div class="value' + long + '">' + safe(card.value) + "</div>" + (logo ? "" : ORNAMENT)
-      + '<div class="note">' + safe(card.note) + "</div></div></div>";
+    const picture = card.team ? '<img src="' + logoFile(card.team) + '" alt="">' : '<div class="badge">' + icon(ICONS[CARD_ICONS[card.name] || "star"]) + "</div>";
+    return '<div class="number" data-tip="' + safe(card.name + "\n" + card.value + "\n" + card.note) + '">' + picture
+      + '<div class="words"><div class="name">' + safe(card.name) + '</div><div class="value' + long + '">' + safe(card.value) + '</div><div class="note">' + safe(card.note) + "</div></div></div>";
   }).join("");
   byId("charts").className = page;
   byId("charts").innerHTML = pageContent.charts.map(function (chart) {
     const button = chart.table ? '<button data-table="' + chart.id + '">' + (tableOpen[chart.id] ? "Chart" : "Table") + "</button>" : "";
     return '<article class="chart' + (chart.tall ? " tall" : "") + '" style="grid-area:' + chart.area + '"><div class="head"><h3>' + safe(chart.title) + "</h3>" + button + '</div><div class="sub">' + (chart.subHtml || safe(chart.sub || "")) + '</div><div class="body" id="body-' + chart.id + '"></div></article>';
   }).join("");
+  const newPage = shownPage !== page;
+  if (newPage) drawHero();
+  if (newPage && shownPage) playSweep();
+  shownPage = page;
+  playCharts(newPage);
   drawCharts();
+  countUp();
 }
 
 /* ---------- 8. Mouse, keyboard and tooltips ---------- */
@@ -1105,6 +1251,14 @@ byId("slicer-toggle").addEventListener("click", function (event) {
   event.target.textContent = open ? "Hide filters" : "Show filters";
   event.target.setAttribute("aria-expanded", open);
 });
+
+/* Pause or play all animation. It starts paused if the computer asks for less motion */
+function setMotion(on) {
+  document.body.classList.toggle("still", !on);
+  byId("motion").textContent = on ? "Pause motion" : "Play motion";
+}
+byId("motion").addEventListener("click", function () { setMotion(document.body.classList.contains("still")); });
+setMotion(!matchMedia("(prefers-reduced-motion: reduce)").matches);
 
 /* Draw again when the space for the charts changes */
 let resizeTimer = null;
