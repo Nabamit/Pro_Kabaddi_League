@@ -56,6 +56,7 @@ Pro_Kabaddi_League/
 │   ├── pkl_eda.ipynb                       Full story: cleaning log, EDA, tests, what wins
 │   ├── dashboard.html                      Interactive dashboard
 │   ├── dashboard_data.js                   Data used by the dashboard
+│   ├── assets/                             Logos and drawings used by the dashboard
 │   └── outputs/                            Every chart as PNG and HTML
 ├── Report/
 │   ├── What_Wins_Kabaddi_Matches.pdf       Two-page report for managers
@@ -165,6 +166,7 @@ The cleaning and analysis notebooks ran on Kaggle. The story notebook `pkl_eda.i
 
 - **Data:** [kabaddiPy](https://github.com/kabaddiPy/kabaddiPy), licence GPL-2.0. It holds public data of the Pro Kabaddi League, Seasons 1 to 10 (2014 to 2024).
 - **This repo:** see [LICENSE](LICENSE).
+- **Logos and drawings:** they belong to the Pro Kabaddi League, its teams and their artists. The licence of this repo does not cover them.
 - This is a study project. It is not connected with the Pro Kabaddi League.
 
 ## Author
