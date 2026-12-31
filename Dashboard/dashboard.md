@@ -36,7 +36,7 @@
 ## How to use it
 
 - Click a bar, point or cell to filter the other charts. Click it again to undo.
-- Click a team logo to see one team. Its logo then shows faintly over the charts.
+- Click a team logo to see one team.
 - Point at a chart to see the exact numbers.
 - Click **Table** to see the numbers of a chart as a table.
 - On a phone, touch **Show filters** to open the slicers.

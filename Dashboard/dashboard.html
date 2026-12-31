@@ -20,7 +20,6 @@
 
   --ink: var(--white); --ink-soft: var(--lilac); --line: rgba(219, 180, 224, .16);
   --title-font: "Bahnschrift", "DIN Condensed", "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Arial, sans-serif;
-  --team-logo: none;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
@@ -101,8 +100,6 @@ nav button[aria-selected=true] { background: linear-gradient(135deg, var(--orang
 #charts.teams { grid-template-columns: .95fr 1.1fr .9fr; grid-template-areas: "a b b" "a c d"; grid-template-rows: 1.4fr 1fr; }
 #charts.players { grid-template-columns: 1.1fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
 #charts.wins { grid-template-columns: 1.05fr 1fr 1fr; grid-template-areas: "a b d" "a c d"; }
-/* The logo of the selected team lies over all charts, very transparent */
-#charts::after { content: ""; position: absolute; inset: 3%; pointer-events: none; background: var(--team-logo) 50% 50% / contain no-repeat; opacity: .17; }
 .chart { padding: 8px 12px 9px; display: grid; grid-template-rows: auto auto 1fr; min-height: 0; min-width: 0; transition: border-color .25s; }
 .chart:hover { border-color: var(--purple-400); }
 .chart .head { display: flex; gap: 8px; align-items: flex-start; }
@@ -202,7 +199,6 @@ td:nth-child(2) { white-space: nowrap; }
   .chart { height: 330px; }
   .chart.tall { height: 480px; }
   .chart:has(.answer) { height: auto; }
-  #charts::after { position: fixed; inset: 20% 5%; }
 }
 @media (max-width: 1000px) {
   body { display: block; }
@@ -1091,8 +1087,6 @@ function drawSlicers() {
   byId("team-buttons").innerHTML = PKL_DATA.teams.map(function (team) {
     return '<button data-team="' + team + '" data-tip="' + team + '" aria-label="' + team + '" aria-pressed="' + (filters.team === team) + '"><img src="' + logoFile(team) + '" alt=""></button>';
   }).join("");
-  /* The logo of the selected team lies over the charts, very transparent (see --team-logo in the styles) */
-  document.documentElement.style.setProperty("--team-logo", filters.team ? 'url("' + logoFile(filters.team) + '")' : "none");
   fillSelect("stage", STAGES, "All stages", filters.stage);
   fillSelect("city", PKL_DATA.cities, "All cities", filters.city);
   fillSelect("role", ROLES, "All roles", filters.role);
